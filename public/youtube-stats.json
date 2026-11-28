@@ -27,12 +27,48 @@
   },
   "videos": [
     {
+      "id": "0qcGxWy3zsY",
+      "title": "J'améliore la sécurité de mon domicile, tout en restant connecté ! (Détecteurs X-SENSE)",
+      "publishedAt": "2026-11-28T16:00:18Z",
+      "viewCount": 830,
+      "likeCount": 26,
+      "commentCount": 5,
+      "duration": "PT20M54S",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/0qcGxWy3zsY/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/0qcGxWy3zsY/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/0qcGxWy3zsY/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/0qcGxWy3zsY/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/0qcGxWy3zsY/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      }
+    },
+    {
       "id": "7hC3MkdGQ8M",
       "title": "Sécurité maison : l'intro et le Hub Xsense",
       "publishedAt": "2026-11-28T15:55:53Z",
-      "viewCount": 1,
-      "likeCount": 0,
-      "commentCount": 0,
+      "viewCount": 80,
+      "likeCount": 4,
+      "commentCount": 2,
       "duration": "PT1M2S",
       "thumbnails": {
         "default": {
@@ -71,8 +107,8 @@
       "id": "do-7Bm6mL1g",
       "title": "Level8 20 pouces : toutes les features",
       "publishedAt": "2026-11-26T09:01:53Z",
-      "viewCount": 170,
-      "likeCount": 0,
+      "viewCount": 175,
+      "likeCount": 1,
       "commentCount": 0,
       "duration": "PT53S",
       "thumbnails": {
@@ -112,7 +148,7 @@
       "id": "dVAPjhlZ7vk",
       "title": "Ma valise cabine se compresse grâce à une fermeture ! (Level8 Adventure Carry-On 20\")",
       "publishedAt": "2026-11-25T16:00:28Z",
-      "viewCount": 1234,
+      "viewCount": 1248,
       "likeCount": 14,
       "commentCount": 7,
       "duration": "PT9M28S",
@@ -184,8 +220,8 @@
       "id": "zyS5HpjwoVE",
       "title": "Je remplace le WiFi de ma Box par du WiFi Mesh (TP-Link Deco BE68) : speed tests avant et après",
       "publishedAt": "2026-11-21T16:00:33Z",
-      "viewCount": 31028,
-      "likeCount": 211,
+      "viewCount": 31552,
+      "likeCount": 214,
       "commentCount": 50,
       "duration": "PT16M38S",
       "thumbnails": {
@@ -220,7 +256,7 @@
       "id": "J6G8-hsRFt0",
       "title": "Wi-Fi Mesh : fini les zones mortes ?",
       "publishedAt": "2026-11-21T15:56:09Z",
-      "viewCount": 868,
+      "viewCount": 872,
       "likeCount": 6,
       "commentCount": 0,
       "duration": "PT47S",
@@ -343,7 +379,7 @@
       "id": "_dRbFxcLUsg",
       "title": "Caméra extérieure sans fil, sans travaux : mon test Reolink Solar Floodlight",
       "publishedAt": "2026-11-18T16:00:19Z",
-      "viewCount": 2958,
+      "viewCount": 2961,
       "likeCount": 58,
       "commentCount": 11,
       "duration": "PT9M4S",
@@ -415,7 +451,7 @@
       "id": "NArAVtsL84s",
       "title": "[LIVE] Le choc des maisons connectées : Makernix vs AyLabs",
       "publishedAt": "2026-11-18T09:53:15Z",
-      "viewCount": 2966,
+      "viewCount": 2967,
       "likeCount": 25,
       "commentCount": 0,
       "duration": "PT2H57M41S",
@@ -451,7 +487,7 @@
       "id": "xrL3iN_bZ2w",
       "title": "Une caméra qui regarde par la fenêtre : Sonoff CAM GlassView !",
       "publishedAt": "2026-11-12T09:11:49Z",
-      "viewCount": 1097,
+      "viewCount": 1098,
       "likeCount": 8,
       "commentCount": 1,
       "duration": "PT57S",
@@ -492,7 +528,7 @@
       "id": "ihGFagaoNyM",
       "title": "Une caméra qui filme à travers la vitre, ça marche vraiment ? (Sonoff CAM GlassView)",
       "publishedAt": "2026-11-11T16:00:20Z",
-      "viewCount": 7511,
+      "viewCount": 7517,
       "likeCount": 101,
       "commentCount": 9,
       "duration": "PT10M37S",
@@ -692,7 +728,7 @@
       "id": "HUo2IEjUHx8",
       "title": "Ce petit robot est tout mignon ! (Eilik)",
       "publishedAt": "2026-11-04T15:59:32Z",
-      "viewCount": 848,
+      "viewCount": 855,
       "likeCount": 11,
       "commentCount": 1,
       "duration": "PT1M",
@@ -774,7 +810,7 @@
       "id": "PCyhYrQ64VI",
       "title": "Gladys Assistant : IA et MCP !",
       "publishedAt": "2026-11-02T09:04:55Z",
-      "viewCount": 907,
+      "viewCount": 908,
       "likeCount": 16,
       "commentCount": 5,
       "duration": "PT1M11S",
@@ -856,7 +892,7 @@
       "id": "O0nKMDDeQBE",
       "title": "Je construis une IA 100 % locale pour ma maison (Ayko #1)",
       "publishedAt": "2026-10-31T16:00:22Z",
-      "viewCount": 23572,
+      "viewCount": 23589,
       "likeCount": 451,
       "commentCount": 72,
       "duration": "PT24M23S",
@@ -892,7 +928,7 @@
       "id": "J6TI1CDf4sc",
       "title": "Je construis une IA 100 % locale pour ma maison (Ayko #1)",
       "publishedAt": "2026-10-31T15:58:14Z",
-      "viewCount": 1920,
+      "viewCount": 1921,
       "likeCount": 22,
       "commentCount": 1,
       "duration": "PT48S",
@@ -933,8 +969,8 @@
       "id": "gw3r1oDzNUU",
       "title": "Unboxing Robot Eilik",
       "publishedAt": "2026-10-30T09:04:52Z",
-      "viewCount": 514,
-      "likeCount": 10,
+      "viewCount": 516,
+      "likeCount": 11,
       "commentCount": 0,
       "duration": "PT1M32S",
       "thumbnails": {
@@ -1051,7 +1087,7 @@
       "id": "f8N0q_BaA3o",
       "title": "Ce que j'emporte quand je voyage (tech, bagages, accessoires...)",
       "publishedAt": "2026-10-24T15:00:15Z",
-      "viewCount": 4644,
+      "viewCount": 4646,
       "likeCount": 76,
       "commentCount": 2,
       "duration": "PT25M14S",
@@ -1364,7 +1400,7 @@
       "id": "On434-R2M5M",
       "title": "Mon HOMELAB Proxmox après 2 ans d'utilisation",
       "publishedAt": "2026-10-10T15:00:13Z",
-      "viewCount": 17676,
+      "viewCount": 17685,
       "likeCount": 347,
       "commentCount": 55,
       "duration": "PT27M32S",
@@ -1400,7 +1436,7 @@
       "id": "b_tAMePczRA",
       "title": "GRILLPLATS : la relève de l'INSPELNING ? (Oui, c'est IKEA)",
       "publishedAt": "2026-10-03T15:11:59Z",
-      "viewCount": 2752,
+      "viewCount": 2754,
       "likeCount": 29,
       "commentCount": 1,
       "duration": "PT58S",
@@ -1559,7 +1595,7 @@
       "id": "KvrQyt4JIu8",
       "title": "ECOVACS DEEBOT X12S OMNICYCLONE",
       "publishedAt": "2026-09-24T15:04:28Z",
-      "viewCount": 1621,
+      "viewCount": 1637,
       "likeCount": 15,
       "commentCount": 2,
       "duration": "PT2M57S",
@@ -1600,7 +1636,7 @@
       "id": "G0AwmWlu1zg",
       "title": "La face cachée de la #domotique",
       "publishedAt": "2026-09-23T15:08:51Z",
-      "viewCount": 891,
+      "viewCount": 893,
       "likeCount": 21,
       "commentCount": 1,
       "duration": "PT37S",
@@ -1641,7 +1677,7 @@
       "id": "-uoKow2kLtk",
       "title": "La FACE CACHÉE de la DOMOTIQUE",
       "publishedAt": "2026-09-23T15:00:18Z",
-      "viewCount": 35446,
+      "viewCount": 35469,
       "likeCount": 471,
       "commentCount": 79,
       "duration": "PT17M30S",
@@ -1800,7 +1836,7 @@
       "id": "W2xMWF4JC7c",
       "title": "GLADYS ASSISTANT - Appliquée à l'éclairage connecté",
       "publishedAt": "2026-09-18T12:18:50Z",
-      "viewCount": 1746,
+      "viewCount": 1748,
       "likeCount": 27,
       "commentCount": 2,
       "duration": "PT2M",
@@ -1882,8 +1918,8 @@
       "id": "5nVj0SXp9_w",
       "title": "J’ai testé 4 SPOTS CONNECTÉS : lequel est le meilleur ?",
       "publishedAt": "2026-09-17T15:00:06Z",
-      "viewCount": 18481,
-      "likeCount": 240,
+      "viewCount": 18528,
+      "likeCount": 241,
       "commentCount": 35,
       "duration": "PT18M54S",
       "thumbnails": {
@@ -1918,7 +1954,7 @@
       "id": "3Vwg8SWktUc",
       "title": "Oakley #Meta HSTN Clear",
       "publishedAt": "2026-09-16T15:06:32Z",
-      "viewCount": 1032,
+      "viewCount": 1034,
       "likeCount": 6,
       "commentCount": 3,
       "duration": "PT42S",
@@ -1954,50 +1990,9 @@
           "height": 1672
         }
       }
-    },
-    {
-      "id": "uxsZkPHHwlY",
-      "title": "J’ai amélioré l’éclairage de mon studio !",
-      "publishedAt": "2026-09-15T10:47:52Z",
-      "viewCount": 2030,
-      "likeCount": 21,
-      "commentCount": 0,
-      "duration": "PT53S",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/uxsZkPHHwlY/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/uxsZkPHHwlY/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/uxsZkPHHwlY/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/uxsZkPHHwlY/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/uxsZkPHHwlY/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        },
-        "shortsAspectRatio": {
-          "url": "https://i.ytimg.com/vi/uxsZkPHHwlY/sardefault.jpg",
-          "width": 941,
-          "height": 1672
-        }
-      }
     }
   ],
-  "averageViews": 3961,
-  "engagementRate": 1.5,
-  "recentVideosCount": 24
+  "averageViews": 3953,
+  "engagementRate": 1.6,
+  "recentVideosCount": 25
 }
