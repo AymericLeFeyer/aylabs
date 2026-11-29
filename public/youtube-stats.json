@@ -1,8 +1,8 @@
 {
   "stats": {
-    "subscriberCount": 14900,
+    "subscriberCount": 15000,
     "viewCount": 1338013,
-    "videoCount": 156,
+    "videoCount": 157,
     "channelTitle": "AyLabs",
     "channelDescription": "Informatique, Domotique, Développement, Homelab, Impression 3D...  🤓\nJ'aime découvrir de nouvelles choses et les partager sur cette chaîne ✨\n",
     "thumbnails": {
@@ -27,12 +27,53 @@
   },
   "videos": [
     {
+      "id": "FQhVpCzgpko",
+      "title": "Xsense : CO, fuite d'eau et mini capteur",
+      "publishedAt": "2026-11-29T09:01:09Z",
+      "viewCount": 324,
+      "likeCount": 4,
+      "commentCount": 0,
+      "duration": "PT40S",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/FQhVpCzgpko/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/FQhVpCzgpko/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/FQhVpCzgpko/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/FQhVpCzgpko/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/FQhVpCzgpko/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        "qhd": {
+          "url": "https://i.ytimg.com/vi/FQhVpCzgpko/qhddefault.jpg",
+          "width": 2560,
+          "height": 1440
+        }
+      }
+    },
+    {
       "id": "0qcGxWy3zsY",
       "title": "J'améliore la sécurité de mon domicile, tout en restant connecté ! (Détecteurs X-SENSE)",
       "publishedAt": "2026-11-28T16:00:18Z",
-      "viewCount": 2524,
-      "likeCount": 44,
-      "commentCount": 5,
+      "viewCount": 3226,
+      "likeCount": 57,
+      "commentCount": 6,
       "duration": "PT20M54S",
       "thumbnails": {
         "default": {
@@ -66,7 +107,7 @@
       "id": "7hC3MkdGQ8M",
       "title": "Sécurité maison : l'intro et le Hub Xsense",
       "publishedAt": "2026-11-28T15:55:53Z",
-      "viewCount": 150,
+      "viewCount": 170,
       "likeCount": 5,
       "commentCount": 2,
       "duration": "PT1M2S",
@@ -148,7 +189,7 @@
       "id": "dVAPjhlZ7vk",
       "title": "Ma valise cabine se compresse grâce à une fermeture ! (Level8 Adventure Carry-On 20\")",
       "publishedAt": "2026-11-25T16:00:28Z",
-      "viewCount": 1290,
+      "viewCount": 1300,
       "likeCount": 14,
       "commentCount": 7,
       "duration": "PT9M28S",
@@ -220,8 +261,8 @@
       "id": "zyS5HpjwoVE",
       "title": "Je remplace le WiFi de ma Box par du WiFi Mesh (TP-Link Deco BE68) : speed tests avant et après",
       "publishedAt": "2026-11-21T16:00:33Z",
-      "viewCount": 32279,
-      "likeCount": 216,
+      "viewCount": 32837,
+      "likeCount": 218,
       "commentCount": 50,
       "duration": "PT16M38S",
       "thumbnails": {
@@ -338,7 +379,7 @@
       "id": "TEdjZxKFLjI",
       "title": "Reolink Floodlight : sans fil, solaire et lumineuse",
       "publishedAt": "2026-11-19T09:01:09Z",
-      "viewCount": 409,
+      "viewCount": 410,
       "likeCount": 7,
       "commentCount": 2,
       "duration": "PT49S",
@@ -379,7 +420,7 @@
       "id": "_dRbFxcLUsg",
       "title": "Caméra extérieure sans fil, sans travaux : mon test Reolink Solar Floodlight",
       "publishedAt": "2026-11-18T16:00:19Z",
-      "viewCount": 2995,
+      "viewCount": 3000,
       "likeCount": 58,
       "commentCount": 11,
       "duration": "PT9M4S",
@@ -451,7 +492,7 @@
       "id": "NArAVtsL84s",
       "title": "[LIVE] Le choc des maisons connectées : Makernix vs AyLabs",
       "publishedAt": "2026-11-18T09:53:15Z",
-      "viewCount": 2971,
+      "viewCount": 2974,
       "likeCount": 25,
       "commentCount": 0,
       "duration": "PT2H57M41S",
@@ -528,7 +569,7 @@
       "id": "ihGFagaoNyM",
       "title": "Une caméra qui filme à travers la vitre, ça marche vraiment ? (Sonoff CAM GlassView)",
       "publishedAt": "2026-11-11T16:00:20Z",
-      "viewCount": 7535,
+      "viewCount": 7540,
       "likeCount": 102,
       "commentCount": 9,
       "duration": "PT10M37S",
@@ -646,7 +687,7 @@
       "id": "S4NJOWU29EY",
       "title": "Comment domotiser sa pompe à chaleur ? (Heatzy Cool)",
       "publishedAt": "2026-11-07T15:57:19Z",
-      "viewCount": 1440,
+      "viewCount": 1441,
       "likeCount": 13,
       "commentCount": 1,
       "duration": "PT30S",
@@ -810,7 +851,7 @@
       "id": "PCyhYrQ64VI",
       "title": "Gladys Assistant : IA et MCP !",
       "publishedAt": "2026-11-02T09:04:55Z",
-      "viewCount": 909,
+      "viewCount": 911,
       "likeCount": 16,
       "commentCount": 5,
       "duration": "PT1M11S",
@@ -851,7 +892,7 @@
       "id": "wY1vPVkXaXg",
       "title": "Biloute Corporation pour vulgariser les assistants vocaux",
       "publishedAt": "2026-11-01T09:04:46Z",
-      "viewCount": 1507,
+      "viewCount": 1508,
       "likeCount": 35,
       "commentCount": 5,
       "duration": "PT1M59S",
@@ -892,7 +933,7 @@
       "id": "O0nKMDDeQBE",
       "title": "Je construis une IA 100 % locale pour ma maison (Ayko #1)",
       "publishedAt": "2026-10-31T16:00:22Z",
-      "viewCount": 23652,
+      "viewCount": 23672,
       "likeCount": 452,
       "commentCount": 72,
       "duration": "PT24M23S",
@@ -928,7 +969,7 @@
       "id": "J6TI1CDf4sc",
       "title": "Je construis une IA 100 % locale pour ma maison (Ayko #1)",
       "publishedAt": "2026-10-31T15:58:14Z",
-      "viewCount": 1923,
+      "viewCount": 1924,
       "likeCount": 22,
       "commentCount": 1,
       "duration": "PT48S",
@@ -1087,7 +1128,7 @@
       "id": "f8N0q_BaA3o",
       "title": "Ce que j'emporte quand je voyage (tech, bagages, accessoires...)",
       "publishedAt": "2026-10-24T15:00:15Z",
-      "viewCount": 4652,
+      "viewCount": 4653,
       "likeCount": 76,
       "commentCount": 2,
       "duration": "PT25M14S",
@@ -1400,7 +1441,7 @@
       "id": "On434-R2M5M",
       "title": "Mon HOMELAB Proxmox après 2 ans d'utilisation",
       "publishedAt": "2026-10-10T15:00:13Z",
-      "viewCount": 17727,
+      "viewCount": 17735,
       "likeCount": 347,
       "commentCount": 55,
       "duration": "PT27M32S",
@@ -1595,7 +1636,7 @@
       "id": "KvrQyt4JIu8",
       "title": "ECOVACS DEEBOT X12S OMNICYCLONE",
       "publishedAt": "2026-09-24T15:04:28Z",
-      "viewCount": 1648,
+      "viewCount": 1651,
       "likeCount": 15,
       "commentCount": 2,
       "duration": "PT2M57S",
@@ -1677,7 +1718,7 @@
       "id": "-uoKow2kLtk",
       "title": "La FACE CACHÉE de la DOMOTIQUE",
       "publishedAt": "2026-09-23T15:00:18Z",
-      "viewCount": 35589,
+      "viewCount": 35594,
       "likeCount": 471,
       "commentCount": 79,
       "duration": "PT17M30S",
@@ -1795,7 +1836,7 @@
       "id": "h8Pv8snkrK8",
       "title": "Une idée de modélisation en tête ? Essayer MESHY",
       "publishedAt": "2026-09-19T10:00:15Z",
-      "viewCount": 2126,
+      "viewCount": 2129,
       "likeCount": 13,
       "commentCount": 2,
       "duration": "PT1M30S",
@@ -1836,7 +1877,7 @@
       "id": "W2xMWF4JC7c",
       "title": "GLADYS ASSISTANT - Appliquée à l'éclairage connecté",
       "publishedAt": "2026-09-18T12:18:50Z",
-      "viewCount": 1751,
+      "viewCount": 1752,
       "likeCount": 27,
       "commentCount": 2,
       "duration": "PT2M",
@@ -1918,7 +1959,7 @@
       "id": "5nVj0SXp9_w",
       "title": "J’ai testé 4 SPOTS CONNECTÉS : lequel est le meilleur ?",
       "publishedAt": "2026-09-17T15:00:06Z",
-      "viewCount": 18607,
+      "viewCount": 18625,
       "likeCount": 242,
       "commentCount": 35,
       "duration": "PT18M54S",
@@ -1949,50 +1990,9 @@
           "height": 720
         }
       }
-    },
-    {
-      "id": "3Vwg8SWktUc",
-      "title": "Oakley #Meta HSTN Clear",
-      "publishedAt": "2026-09-16T15:06:32Z",
-      "viewCount": 1037,
-      "likeCount": 6,
-      "commentCount": 3,
-      "duration": "PT42S",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/3Vwg8SWktUc/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/3Vwg8SWktUc/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/3Vwg8SWktUc/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/3Vwg8SWktUc/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/3Vwg8SWktUc/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        },
-        "shortsAspectRatio": {
-          "url": "https://i.ytimg.com/vi/3Vwg8SWktUc/sardefault.jpg",
-          "width": 941,
-          "height": 1672
-        }
-      }
     }
   ],
-  "averageViews": 4013,
+  "averageViews": 4026,
   "engagementRate": 1.6,
   "recentVideosCount": 25
 }
