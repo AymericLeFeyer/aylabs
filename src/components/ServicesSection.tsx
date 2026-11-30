@@ -1,6 +1,7 @@
 import React from "react";
-import { Link } from "react-router-dom";
 import { ArrowRight, Check, MapPin, Video, Wrench } from "lucide-react";
+import { SERVICES_URL } from "../utils/links";
+import { trackExternalLinkClick } from "../utils/trackEvents";
 
 const points = [
   "Conseil et choix du matériel",
@@ -26,8 +27,13 @@ export const ServicesSection: React.FC = () => (
             voulez la monter sans vous tromper, je peux vous accompagner : sur place autour
             de Lille, ou en visio.
           </p>
-          <Link
-            to="/services"
+          <a
+            href={SERVICES_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={() =>
+              trackExternalLinkClick({ url: SERVICES_URL, label: "Découvrir le service", placement: "services" })
+            }
             className="group mt-7 inline-flex items-center gap-2 rounded-xl bg-brand px-6 py-3 font-semibold text-white transition-colors hover:bg-brand-deep focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-bright"
           >
             Découvrir le service
@@ -35,7 +41,7 @@ export const ServicesSection: React.FC = () => (
               className="h-4 w-4 transition-transform group-hover:translate-x-1"
               aria-hidden="true"
             />
-          </Link>
+          </a>
         </div>
 
         <div className="lg:col-span-2">

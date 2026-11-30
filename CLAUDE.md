@@ -145,20 +145,16 @@ fuseau, écran, thème, connexion…).
   clic n'est pas suivi (aucune détection automatique).
 - Les lecteurs YouTube intégrés (iframe) ne sont pas suivis, seulement les liens.
 
-## Services — `/services`
+## Services — `services.aylabs.fr`
 
-Page « Conseil domotique » (`src/pages/Services.tsx`), ajoutée le 2026-11-26 : aide aux
-abonnés sur place autour de Lille ou en visio, payante, **tarifs non affichés** (envoyés
-par mail après lecture du besoin). Pas de formulaire : un bouton `mailto:` à
-`CONTACT_EMAIL` avec objet et corps préremplis, suivi par `trackContactClick`
-(`placement: "services"`). Forfaits (avec ou sans SAV) et mention « pas responsable en
-cas de panne » dans la page. **Depuis le 2026-11-30 le service vit sur un site à part**
-(`services.aylabs.fr`, dépôt privé `aylabs-services`) : dans le menu, **Services** est
-une entrée directe (`standaloneItems`, `external: true`, `SERVICES_URL` dans
-`utils/links.ts`) qui ouvre ce site dans un nouvel onglet, plus un volet. La page
-`/services` d'ici et `ServicesSection` (accueil, avant le Media Kit) existent encore
-en attendant la redirection vers le nouveau site. Le menu burger s'affiche jusqu'à
-1024 px (`lg:`) : avec les icônes de volet, la barre ne tient plus en dessous.
+Le conseil domotique (aide aux abonnés sur place dans le nord de la France ou en visio,
+payant) vit sur un **site à part**, `services.aylabs.fr` (dépôt privé `aylabs-services`).
+Ici : l'entrée **Services** du menu (`standaloneItems`, `external: true`, `SERVICES_URL`
+dans `utils/links.ts`), l'encart `ServicesSection` de l'accueil (avant le Media Kit, lien
+externe suivi en `placement: "services"`) et une redirection 301 `/services` →
+`services.aylabs.fr` dans `docker/nginx.conf`. La page `/services` locale a été
+supprimée le 2026-11-30. Le menu burger s'affiche jusqu'à 1024 px (`lg:`) : avec les
+icônes de volet, la barre ne tient plus en dessous.
 
 ## Évènements — `/events`
 
