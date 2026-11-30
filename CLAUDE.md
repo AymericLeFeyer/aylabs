@@ -152,10 +152,13 @@ abonnés sur place autour de Lille ou en visio, payante, **tarifs non affichés*
 par mail après lecture du besoin). Pas de formulaire : un bouton `mailto:` à
 `CONTACT_EMAIL` avec objet et corps préremplis, suivi par `trackContactClick`
 (`placement: "services"`). Forfaits (avec ou sans SAV) et mention « pas responsable en
-cas de panne » dans la page. Menu : groupe **Services** dans `navGroups` (une entrée
-pour l'instant, d'autres services s'ajoutent comme `NavItem`). `ServicesSection`
-(accueil, avant le Media Kit) y renvoie. Le menu burger s'affiche jusqu'à 1024 px
-(`lg:`) : avec les icônes de volet, la barre ne tient plus en dessous.
+cas de panne » dans la page. **Depuis le 2026-11-30 le service vit sur un site à part**
+(`services.aylabs.fr`, dépôt privé `aylabs-services`) : dans le menu, **Services** est
+une entrée directe (`standaloneItems`, `external: true`, `SERVICES_URL` dans
+`utils/links.ts`) qui ouvre ce site dans un nouvel onglet, plus un volet. La page
+`/services` d'ici et `ServicesSection` (accueil, avant le Media Kit) existent encore
+en attendant la redirection vers le nouveau site. Le menu burger s'affiche jusqu'à
+1024 px (`lg:`) : avec les icônes de volet, la barre ne tient plus en dessous.
 
 ## Évènements — `/events`
 
@@ -536,10 +539,10 @@ tous été convertis le 2026-09-08.
 **Source unique** des entrées de menu : la navbar desktop, le menu mobile et le
 footer se construisent tous depuis `navGroups` et `standaloneItems`. Trois volets :
 **Contenu** (Vidéos, Tutoriels), **Produits** (Produits testés, Bonnes affaires),
-**Plus** (Docs, Setup). `standaloneItems` (**Réseaux**, **Me soutenir**) reste hors
-des volets, visible en permanence — c'est voulu, ne pas les replier dans un menu.
+**Plus** (Évènements, Docs, Setup). `standaloneItems` (**Services**, lien externe vers
+`services.aylabs.fr` ; **Réseaux** ; **Me soutenir**) reste hors des volets, visible en permanence — c'est voulu, ne pas les replier dans un menu.
 
-Ordre voulu dans la barre : `Contenu ▾  Produits ▾  Réseaux  Me soutenir  Plus ▾
+Ordre voulu dans la barre : `Contenu ▾  Produits ▾  Services  Réseaux  Me soutenir  Plus ▾
 [recherche]`. Il vient du drapeau `trailing: true` sur le groupe **Plus**, qui le
 rend après les entrées directes (desktop comme mobile). Ajouter une entrée = un objet `NavItem`,
 rien d'autre à toucher.

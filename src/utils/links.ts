@@ -2,6 +2,8 @@
 
 export const CHANNEL_URL = "https://youtube.com/@ay_labs";
 export const MEMBERSHIP_URL = "https://www.youtube.com/channel/UClCAe7FyrIwpkt9H56XRndA/join";
+/** Site de la prestation de conseil et d'installation domotique. */
+export const SERVICES_URL = "https://services.aylabs.fr";
 export const CONTACT_EMAIL = "contact@aylabs.fr";
 
 export const SOCIAL_LINKS = {

@@ -10,10 +10,10 @@ import {
   Wrench,
   Clapperboard,
   ShoppingBag,
-  Radio,
   CalendarDays,
   type LucideIcon,
 } from "lucide-react";
+import { SERVICES_URL } from "../utils/links";
 
 export interface NavItem {
   label: string;
@@ -81,19 +81,6 @@ export const navGroups: NavGroup[] = [
     ],
   },
   {
-    label: "Services",
-    icon: Wrench,
-    items: [
-      {
-        label: "Conseil domotique",
-        hint: "Un coup de main pour votre installation",
-        to: "/services",
-        icon: Radio,
-        match: ["/services"],
-      },
-    ],
-  },
-  {
     label: "Plus",
     trailing: true,
     items: [
@@ -127,6 +114,13 @@ export const navGroups: NavGroup[] = [
  * barre, entre le dernier volet et la recherche.
  */
 export const standaloneItems: NavItem[] = [
+  {
+    label: "Services",
+    hint: "Conseil et installation domotique",
+    to: SERVICES_URL,
+    icon: Wrench,
+    external: true,
+  },
   {
     label: "Réseaux",
     hint: "Où me retrouver et m'écrire",

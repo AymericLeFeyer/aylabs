@@ -13,18 +13,42 @@ import {
   Link2,
 } from "lucide-react";
 import { NavDropdown } from "./NavDropdown";
-import { navGroups, standaloneItems, isItemActive } from "./navigation";
+import { navGroups, standaloneItems, isItemActive, type NavItem } from "./navigation";
 import { CHANNEL_URL, CONTACT_EMAIL, SOCIAL_LINKS } from "../utils/links";
 import {
   trackContactClick,
   trackNavItemClick,
   trackSocialClick,
   trackYoutubeClick,
+  type Placement,
 } from "../utils/trackEvents";
 
 interface LayoutProps {
   children: React.ReactNode;
 }
+
+/** Entrée de menu directe : <a> dans un nouvel onglet pour un lien externe, <Link> sinon. */
+const ItemLink: React.FC<{
+  item: NavItem;
+  placement: Placement;
+  className: string;
+  children: React.ReactNode;
+}> = ({ item, placement, className, children }) =>
+  item.external ? (
+    <a
+      href={item.to}
+      target="_blank"
+      rel="noopener noreferrer"
+      className={className}
+      onClick={() => trackNavItemClick(item, placement)}
+    >
+      {children}
+    </a>
+  ) : (
+    <Link to={item.to} className={className}>
+      {children}
+    </Link>
+  );
 
 export const Layout: React.FC<LayoutProps> = ({ children }) => {
   const location = useLocation();
@@ -111,9 +135,10 @@ export const Layout: React.FC<LayoutProps> = ({ children }) => {
                   const Icon = item.icon;
                   const active = isItemActive(item, location.pathname);
                   return (
-                    <Link
+                    <ItemLink
                       key={item.label}
-                      to={item.to}
+                      item={item}
+                      placement="nav"
                       className={`flex items-center gap-1.5 whitespace-nowrap rounded-lg px-2 py-2 xl:px-3 text-sm font-medium transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-bright ${
                         active
                           ? "bg-brand text-white"
@@ -122,7 +147,7 @@ export const Layout: React.FC<LayoutProps> = ({ children }) => {
                     >
                       <Icon className="h-4 w-4" aria-hidden="true" />
                       <span>{item.label}</span>
-                    </Link>
+                    </ItemLink>
                   );
                 })}
 
@@ -319,9 +344,10 @@ export const Layout: React.FC<LayoutProps> = ({ children }) => {
                     const Icon = item.icon;
                     const active = isItemActive(item, location.pathname);
                     return (
-                      <Link
+                      <ItemLink
                         key={item.label}
-                        to={item.to}
+                        item={item}
+                        placement="mobile-nav"
                         className={`flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-medium transition-colors ${
                           active
                             ? "bg-brand text-white"
@@ -330,7 +356,7 @@ export const Layout: React.FC<LayoutProps> = ({ children }) => {
                       >
                         <Icon className="h-4 w-4" aria-hidden="true" />
                         <span>{item.label}</span>
-                      </Link>
+                      </ItemLink>
                     );
                   })}
                 </div>
@@ -504,13 +530,14 @@ export const Layout: React.FC<LayoutProps> = ({ children }) => {
                           const Icon = item.icon;
                           return (
                             <li key={item.label}>
-                              <Link
-                                to={item.to}
+                              <ItemLink
+                                item={item}
+                                placement="footer"
                                 className="flex items-center gap-2 text-sm text-gray-400 transition-colors hover:text-brand-bright"
                               >
                                 <Icon className="h-4 w-4" aria-hidden="true" />
                                 <span>{item.label}</span>
-                              </Link>
+                              </ItemLink>
                             </li>
                           );
                         })}
