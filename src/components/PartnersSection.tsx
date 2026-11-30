@@ -51,14 +51,12 @@ const partners: Partner[] = [
     logo: "https://proton.me/favicons/apple-touch-icon.png"
   },
   {
-    name: "Sonoff",
-    url: "https://itead.cc/ref/312/",
-    description: "Solutions IoT & domotique",
-    perk: "Les modules SONOFF, à la source",
-    color: "#dfa403",
-    logo: "https:///sonoff.tech/cdn/shop/files/SONOFF-favicon.png?v=1747725092&width=180"
+    name: "X-SENSE",
+    url: "https://www.awin1.com/cread.php?awinmid=91325&awinaffid=3020305&ued=https%3A%2F%2Ffr.x-sense.com%2Fproducts%2Fkit-de-detecteurs-de-fumee-et-de-monoxyde-de-carbone-avec-station-de-base-incluse-sc07-mr11",
+    description: "Détecteurs de fumée connectés",
+    perk: "Détecteurs interconnectés, compatibles Home Assistant",
+    color: "#e8412c",
   },
-  
   {
     name: "iGraal",
     url: "https://fr.igraal.com/parrainage?parrain=AG_59d219b78f2e3&utm_medium=raf&utm_source=refer_friend",
