@@ -53,9 +53,10 @@ const partners: Partner[] = [
   {
     name: "X-SENSE",
     url: "https://www.awin1.com/cread.php?awinmid=91325&awinaffid=3020305&ued=https%3A%2F%2Ffr.x-sense.com%2Fproducts%2Fkit-de-detecteurs-de-fumee-et-de-monoxyde-de-carbone-avec-station-de-base-incluse-sc07-mr11",
-    description: "Détecteurs de fumée connectés",
-    perk: "Détecteurs interconnectés, compatibles Home Assistant",
-    color: "#e8412c",
+    description: "Sécurité connectée du domicile",
+    perk: "Détecteurs de fumée, chaleur, fuite d'eau… compatibles Home Assistant",
+    color: "#BA0020",
+    logo: "/partners/x-sense.svg",
   },
   {
     name: "iGraal",
