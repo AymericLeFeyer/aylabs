@@ -2,7 +2,7 @@
   "stats": {
     "subscriberCount": 15000,
     "viewCount": 1357641,
-    "videoCount": 158,
+    "videoCount": 160,
     "channelTitle": "AyLabs",
     "channelDescription": "Informatique, Domotique, Développement, Homelab, Impression 3D...  🤓\nJ'aime découvrir de nouvelles choses et les partager sur cette chaîne ✨\n",
     "thumbnails": {
@@ -27,10 +27,92 @@
   },
   "videos": [
     {
+      "id": "WaOD7FNAFyA",
+      "title": "Mon tout premier salon",
+      "publishedAt": "2026-12-02T15:56:06Z",
+      "viewCount": 1,
+      "likeCount": 0,
+      "commentCount": 0,
+      "duration": "PT1M48S",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/WaOD7FNAFyA/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/WaOD7FNAFyA/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/WaOD7FNAFyA/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/WaOD7FNAFyA/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/WaOD7FNAFyA/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        "qhd": {
+          "url": "https://i.ytimg.com/vi/WaOD7FNAFyA/qhddefault.jpg",
+          "width": 2560,
+          "height": 1440
+        }
+      }
+    },
+    {
+      "id": "HBYySegxy0M",
+      "title": "UGREEN MagFlow Pro : une batterie fine qui chauffe beaucoup moins",
+      "publishedAt": "2026-12-02T14:02:51Z",
+      "viewCount": 409,
+      "likeCount": 14,
+      "commentCount": 0,
+      "duration": "PT1M4S",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/HBYySegxy0M/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/HBYySegxy0M/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/HBYySegxy0M/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/HBYySegxy0M/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/HBYySegxy0M/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        "shortsAspectRatio": {
+          "url": "https://i.ytimg.com/vi/HBYySegxy0M/sardefault.jpg",
+          "width": 864,
+          "height": 1536
+        }
+      }
+    },
+    {
       "id": "FQhVpCzgpko",
       "title": "Xsense : CO, fuite d'eau et mini capteur",
       "publishedAt": "2026-11-29T09:01:09Z",
-      "viewCount": 842,
+      "viewCount": 853,
       "likeCount": 7,
       "commentCount": 0,
       "duration": "PT40S",
@@ -71,7 +153,7 @@
       "id": "0qcGxWy3zsY",
       "title": "J'améliore la sécurité de mon domicile, tout en restant connecté ! (Détecteurs X-SENSE)",
       "publishedAt": "2026-11-28T16:00:18Z",
-      "viewCount": 5947,
+      "viewCount": 5975,
       "likeCount": 91,
       "commentCount": 18,
       "duration": "PT20M54S",
@@ -148,7 +230,7 @@
       "id": "do-7Bm6mL1g",
       "title": "Level8 20 pouces : toutes les features",
       "publishedAt": "2026-11-26T09:01:53Z",
-      "viewCount": 200,
+      "viewCount": 202,
       "likeCount": 1,
       "commentCount": 0,
       "duration": "PT53S",
@@ -189,7 +271,7 @@
       "id": "dVAPjhlZ7vk",
       "title": "Ma valise cabine se compresse grâce à une fermeture ! (Level8 Adventure Carry-On 20\")",
       "publishedAt": "2026-11-25T16:00:28Z",
-      "viewCount": 1429,
+      "viewCount": 1435,
       "likeCount": 14,
       "commentCount": 7,
       "duration": "PT9M28S",
@@ -261,7 +343,7 @@
       "id": "zyS5HpjwoVE",
       "title": "Je remplace le WiFi de ma Box par du WiFi Mesh (TP-Link Deco BE68) : speed tests avant et après",
       "publishedAt": "2026-11-21T16:00:33Z",
-      "viewCount": 38080,
+      "viewCount": 38329,
       "likeCount": 233,
       "commentCount": 50,
       "duration": "PT16M38S",
@@ -420,7 +502,7 @@
       "id": "_dRbFxcLUsg",
       "title": "Caméra extérieure sans fil, sans travaux : mon test Reolink Solar Floodlight",
       "publishedAt": "2026-11-18T16:00:19Z",
-      "viewCount": 3115,
+      "viewCount": 3120,
       "likeCount": 60,
       "commentCount": 11,
       "duration": "PT9M4S",
@@ -492,7 +574,7 @@
       "id": "NArAVtsL84s",
       "title": "[LIVE] Le choc des maisons connectées : Makernix vs AyLabs",
       "publishedAt": "2026-11-18T09:53:15Z",
-      "viewCount": 3021,
+      "viewCount": 3022,
       "likeCount": 25,
       "commentCount": 0,
       "duration": "PT2H57M41S",
@@ -569,7 +651,7 @@
       "id": "ihGFagaoNyM",
       "title": "Une caméra qui filme à travers la vitre, ça marche vraiment ? (Sonoff CAM GlassView)",
       "publishedAt": "2026-11-11T16:00:20Z",
-      "viewCount": 7601,
+      "viewCount": 7602,
       "likeCount": 103,
       "commentCount": 9,
       "duration": "PT10M37S",
@@ -605,7 +687,7 @@
       "id": "bYk6-yy3_qc",
       "title": "Une caméra qui filme à travers la vitre, ça marche vraiment ? (Sonoff CAM GlassView)",
       "publishedAt": "2026-11-11T15:57:41Z",
-      "viewCount": 851,
+      "viewCount": 852,
       "likeCount": 5,
       "commentCount": 1,
       "duration": "PT53S",
@@ -646,7 +728,7 @@
       "id": "I0ImdKVqfRA",
       "title": "Heatzy Cool, pour domotiser ses clims !",
       "publishedAt": "2026-11-08T09:06:25Z",
-      "viewCount": 1263,
+      "viewCount": 1264,
       "likeCount": 14,
       "commentCount": 1,
       "duration": "PT32S",
@@ -769,7 +851,7 @@
       "id": "HUo2IEjUHx8",
       "title": "Ce petit robot est tout mignon ! (Eilik)",
       "publishedAt": "2026-11-04T15:59:32Z",
-      "viewCount": 903,
+      "viewCount": 913,
       "likeCount": 13,
       "commentCount": 1,
       "duration": "PT1M",
@@ -810,7 +892,7 @@
       "id": "FxgULXEhqtk",
       "title": "Unboxing de la valise LEVEL8 Adventure Carry-on",
       "publishedAt": "2026-11-03T09:08:33Z",
-      "viewCount": 1161,
+      "viewCount": 1163,
       "likeCount": 10,
       "commentCount": 2,
       "duration": "PT2M",
@@ -933,8 +1015,8 @@
       "id": "O0nKMDDeQBE",
       "title": "Je construis une IA 100 % locale pour ma maison (Ayko #1)",
       "publishedAt": "2026-10-31T16:00:22Z",
-      "viewCount": 24025,
-      "likeCount": 460,
+      "viewCount": 24043,
+      "likeCount": 461,
       "commentCount": 72,
       "duration": "PT24M23S",
       "thumbnails": {
@@ -969,7 +1051,7 @@
       "id": "J6TI1CDf4sc",
       "title": "Je construis une IA 100 % locale pour ma maison (Ayko #1)",
       "publishedAt": "2026-10-31T15:58:14Z",
-      "viewCount": 1935,
+      "viewCount": 1937,
       "likeCount": 22,
       "commentCount": 1,
       "duration": "PT48S",
@@ -1282,7 +1364,7 @@
       "id": "chg3vM7dLBs",
       "title": "2 semaines au JAPON : ce que j'en ai pensé",
       "publishedAt": "2026-10-17T15:00:02Z",
-      "viewCount": 2587,
+      "viewCount": 2588,
       "likeCount": 34,
       "commentCount": 8,
       "duration": "PT2H2M9S",
@@ -1359,7 +1441,7 @@
       "id": "BLq3BfRxGp8",
       "title": "GLADYS ASSISTANT - Intégrations externes et personnalisées",
       "publishedAt": "2026-10-11T15:03:53Z",
-      "viewCount": 1285,
+      "viewCount": 1288,
       "likeCount": 28,
       "commentCount": 2,
       "duration": "PT2M28S",
@@ -1441,7 +1523,7 @@
       "id": "On434-R2M5M",
       "title": "Mon HOMELAB Proxmox après 2 ans d'utilisation",
       "publishedAt": "2026-10-10T15:00:13Z",
-      "viewCount": 17930,
+      "viewCount": 17939,
       "likeCount": 353,
       "commentCount": 53,
       "duration": "PT27M32S",
@@ -1636,7 +1718,7 @@
       "id": "KvrQyt4JIu8",
       "title": "ECOVACS DEEBOT X12S OMNICYCLONE",
       "publishedAt": "2026-09-24T15:04:28Z",
-      "viewCount": 1717,
+      "viewCount": 1722,
       "likeCount": 17,
       "commentCount": 2,
       "duration": "PT2M57S",
@@ -1718,7 +1800,7 @@
       "id": "-uoKow2kLtk",
       "title": "La FACE CACHÉE de la DOMOTIQUE",
       "publishedAt": "2026-09-23T15:00:18Z",
-      "viewCount": 36125,
+      "viewCount": 36127,
       "likeCount": 471,
       "commentCount": 79,
       "duration": "PT17M30S",
@@ -1836,7 +1918,7 @@
       "id": "h8Pv8snkrK8",
       "title": "Une idée de modélisation en tête ? Essayer MESHY",
       "publishedAt": "2026-09-19T10:00:15Z",
-      "viewCount": 2777,
+      "viewCount": 2797,
       "likeCount": 14,
       "commentCount": 2,
       "duration": "PT1M30S",
@@ -1913,86 +1995,9 @@
           "height": 1672
         }
       }
-    },
-    {
-      "id": "BUS6gqoMX98",
-      "title": "J’ai testé 4 SPOTS CONNECTÉS : lequel est le meilleur ? #domotique #lights",
-      "publishedAt": "2026-09-17T17:01:14Z",
-      "viewCount": 1258,
-      "likeCount": 18,
-      "commentCount": 2,
-      "duration": "PT48S",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/BUS6gqoMX98/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/BUS6gqoMX98/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/BUS6gqoMX98/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/BUS6gqoMX98/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/BUS6gqoMX98/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        },
-        "shortsAspectRatio": {
-          "url": "https://i.ytimg.com/vi/BUS6gqoMX98/sardefault.jpg",
-          "width": 987,
-          "height": 1755
-        }
-      }
-    },
-    {
-      "id": "5nVj0SXp9_w",
-      "title": "J’ai testé 4 SPOTS CONNECTÉS : lequel est le meilleur ?",
-      "publishedAt": "2026-09-17T15:00:06Z",
-      "viewCount": 18957,
-      "likeCount": 243,
-      "commentCount": 35,
-      "duration": "PT18M54S",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/5nVj0SXp9_w/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/5nVj0SXp9_w/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/5nVj0SXp9_w/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/5nVj0SXp9_w/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/5nVj0SXp9_w/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      }
     }
   ],
-  "averageViews": 4253,
+  "averageViews": 3864,
   "engagementRate": 1.5,
-  "recentVideosCount": 21
+  "recentVideosCount": 23
 }
