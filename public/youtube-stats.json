@@ -1,7 +1,7 @@
 {
   "stats": {
     "subscriberCount": 15000,
-    "viewCount": 1359084,
+    "viewCount": 1365415,
     "videoCount": 160,
     "channelTitle": "AyLabs",
     "channelDescription": "Informatique, Domotique, Développement, Homelab, Impression 3D...  🤓\nJ'aime découvrir de nouvelles choses et les partager sur cette chaîne ✨\n",
@@ -30,9 +30,9 @@
       "id": "7BuA2QcNQlQ",
       "title": "Mon premier salon : je vous raconte mes galères (Salon Robotik 2026)",
       "publishedAt": "2026-12-02T16:00:02Z",
-      "viewCount": 1956,
-      "likeCount": 44,
-      "commentCount": 13,
+      "viewCount": 1995,
+      "likeCount": 47,
+      "commentCount": 14,
       "duration": "PT23M58S",
       "thumbnails": {
         "default": {
@@ -66,8 +66,8 @@
       "id": "WaOD7FNAFyA",
       "title": "Mon tout premier salon",
       "publishedAt": "2026-12-02T15:56:06Z",
-      "viewCount": 194,
-      "likeCount": 4,
+      "viewCount": 195,
+      "likeCount": 5,
       "commentCount": 0,
       "duration": "PT1M48S",
       "thumbnails": {
@@ -107,7 +107,7 @@
       "id": "HBYySegxy0M",
       "title": "UGREEN MagFlow Pro : une batterie fine qui chauffe beaucoup moins",
       "publishedAt": "2026-12-02T14:02:51Z",
-      "viewCount": 1637,
+      "viewCount": 1648,
       "likeCount": 31,
       "commentCount": 0,
       "duration": "PT1M4S",
@@ -148,7 +148,7 @@
       "id": "FQhVpCzgpko",
       "title": "Xsense : CO, fuite d'eau et mini capteur",
       "publishedAt": "2026-11-29T09:01:09Z",
-      "viewCount": 885,
+      "viewCount": 890,
       "likeCount": 7,
       "commentCount": 0,
       "duration": "PT40S",
@@ -189,7 +189,7 @@
       "id": "0qcGxWy3zsY",
       "title": "J'améliore la sécurité de mon domicile, tout en restant connecté ! (Détecteurs X-SENSE)",
       "publishedAt": "2026-11-28T16:00:18Z",
-      "viewCount": 6138,
+      "viewCount": 6139,
       "likeCount": 95,
       "commentCount": 20,
       "duration": "PT20M54S",
@@ -218,47 +218,6 @@
           "url": "https://i.ytimg.com/vi/0qcGxWy3zsY/maxresdefault.jpg",
           "width": 1280,
           "height": 720
-        }
-      }
-    },
-    {
-      "id": "7hC3MkdGQ8M",
-      "title": "Sécurité maison : l'intro et le Hub Xsense",
-      "publishedAt": "2026-11-28T15:55:53Z",
-      "viewCount": 247,
-      "likeCount": 5,
-      "commentCount": 2,
-      "duration": "PT1M2S",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/7hC3MkdGQ8M/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/7hC3MkdGQ8M/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/7hC3MkdGQ8M/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/7hC3MkdGQ8M/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/7hC3MkdGQ8M/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        },
-        "qhd": {
-          "url": "https://i.ytimg.com/vi/7hC3MkdGQ8M/qhddefault.jpg",
-          "width": 2560,
-          "height": 1440
         }
       }
     },
@@ -307,7 +266,7 @@
       "id": "dVAPjhlZ7vk",
       "title": "Ma valise cabine se compresse grâce à une fermeture ! (Level8 Adventure Carry-On 20\")",
       "publishedAt": "2026-11-25T16:00:28Z",
-      "viewCount": 1453,
+      "viewCount": 1454,
       "likeCount": 14,
       "commentCount": 7,
       "duration": "PT9M28S",
@@ -379,8 +338,8 @@
       "id": "zyS5HpjwoVE",
       "title": "Je remplace le WiFi de ma Box par du WiFi Mesh (TP-Link Deco BE68) : speed tests avant et après",
       "publishedAt": "2026-11-21T16:00:33Z",
-      "viewCount": 39267,
-      "likeCount": 240,
+      "viewCount": 39305,
+      "likeCount": 241,
       "commentCount": 50,
       "duration": "PT16M38S",
       "thumbnails": {
@@ -687,7 +646,7 @@
       "id": "ihGFagaoNyM",
       "title": "Une caméra qui filme à travers la vitre, ça marche vraiment ? (Sonoff CAM GlassView)",
       "publishedAt": "2026-11-11T16:00:20Z",
-      "viewCount": 7623,
+      "viewCount": 7624,
       "likeCount": 103,
       "commentCount": 9,
       "duration": "PT10M37S",
@@ -1051,7 +1010,7 @@
       "id": "O0nKMDDeQBE",
       "title": "Je construis une IA 100 % locale pour ma maison (Ayko #1)",
       "publishedAt": "2026-10-31T16:00:22Z",
-      "viewCount": 24097,
+      "viewCount": 24104,
       "likeCount": 462,
       "commentCount": 72,
       "duration": "PT24M23S",
@@ -1559,7 +1518,7 @@
       "id": "On434-R2M5M",
       "title": "Mon HOMELAB Proxmox après 2 ans d'utilisation",
       "publishedAt": "2026-10-10T15:00:13Z",
-      "viewCount": 17989,
+      "viewCount": 17991,
       "likeCount": 353,
       "commentCount": 53,
       "duration": "PT27M32S",
@@ -1836,8 +1795,8 @@
       "id": "-uoKow2kLtk",
       "title": "La FACE CACHÉE de la DOMOTIQUE",
       "publishedAt": "2026-09-23T15:00:18Z",
-      "viewCount": 36141,
-      "likeCount": 471,
+      "viewCount": 36142,
+      "likeCount": 472,
       "commentCount": 79,
       "duration": "PT17M30S",
       "thumbnails": {
@@ -1954,7 +1913,7 @@
       "id": "h8Pv8snkrK8",
       "title": "Une idée de modélisation en tête ? Essayer MESHY",
       "publishedAt": "2026-09-19T10:00:15Z",
-      "viewCount": 3058,
+      "viewCount": 3114,
       "likeCount": 14,
       "commentCount": 2,
       "duration": "PT1M30S",
@@ -1990,9 +1949,50 @@
           "height": 1672
         }
       }
+    },
+    {
+      "id": "W2xMWF4JC7c",
+      "title": "GLADYS ASSISTANT - Appliquée à l'éclairage connecté",
+      "publishedAt": "2026-09-18T12:18:50Z",
+      "viewCount": 1775,
+      "likeCount": 27,
+      "commentCount": 2,
+      "duration": "PT2M",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/W2xMWF4JC7c/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/W2xMWF4JC7c/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/W2xMWF4JC7c/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/W2xMWF4JC7c/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/W2xMWF4JC7c/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        "shortsAspectRatio": {
+          "url": "https://i.ytimg.com/vi/W2xMWF4JC7c/sardefault.jpg",
+          "width": 941,
+          "height": 1672
+        }
+      }
     }
   ],
-  "averageViews": 3930,
+  "averageViews": 3963,
   "engagementRate": 1.5,
-  "recentVideosCount": 24
+  "recentVideosCount": 23
 }
