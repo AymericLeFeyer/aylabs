@@ -1,7 +1,7 @@
 {
   "stats": {
     "subscriberCount": 15100,
-    "viewCount": 1377436,
+    "viewCount": 1379126,
     "videoCount": 163,
     "channelTitle": "AyLabs",
     "channelDescription": "Informatique, Domotique, Développement, Homelab, Impression 3D...  🤓\nJ'aime découvrir de nouvelles choses et les partager sur cette chaîne ✨\n",
@@ -27,11 +27,47 @@
   },
   "videos": [
     {
+      "id": "-ZNnSusIAYI",
+      "title": "Une sirène Zigbee à 25 € pour Home Assistant : ce que j'en pense vraiment",
+      "publishedAt": "2026-12-05T16:00:18Z",
+      "viewCount": 985,
+      "likeCount": 46,
+      "commentCount": 9,
+      "duration": "PT9M18S",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/-ZNnSusIAYI/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/-ZNnSusIAYI/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/-ZNnSusIAYI/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/-ZNnSusIAYI/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/-ZNnSusIAYI/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      }
+    },
+    {
       "id": "frAHMx77DYc",
       "title": "Une sirène qui crache vraiment ?",
       "publishedAt": "2026-12-05T15:56:06Z",
-      "viewCount": 0,
-      "likeCount": 0,
+      "viewCount": 212,
+      "likeCount": 3,
       "commentCount": 0,
       "duration": "PT53S",
       "thumbnails": {
@@ -71,7 +107,7 @@
       "id": "BE4B7mhgZB0",
       "title": "Je découvre le Wi-Fi Mesh : speed tests avant et après, pièce par pièce (TP-Link Deco BE68)",
       "publishedAt": "2026-12-03T12:01:37Z",
-      "viewCount": 876,
+      "viewCount": 899,
       "likeCount": 14,
       "commentCount": 2,
       "duration": "PT1M24S",
@@ -112,7 +148,7 @@
       "id": "7BuA2QcNQlQ",
       "title": "Mon premier salon : je vous raconte mes galères (Salon Robotik 2026)",
       "publishedAt": "2026-12-02T16:00:02Z",
-      "viewCount": 3591,
+      "viewCount": 3604,
       "likeCount": 80,
       "commentCount": 20,
       "duration": "PT23M58S",
@@ -189,7 +225,7 @@
       "id": "HBYySegxy0M",
       "title": "UGREEN MagFlow Pro : une batterie fine qui chauffe beaucoup moins",
       "publishedAt": "2026-12-02T14:02:51Z",
-      "viewCount": 2794,
+      "viewCount": 2824,
       "likeCount": 40,
       "commentCount": 0,
       "duration": "PT1M4S",
@@ -271,7 +307,7 @@
       "id": "0qcGxWy3zsY",
       "title": "J'améliore la sécurité de mon domicile, tout en restant connecté ! (Détecteurs X-SENSE)",
       "publishedAt": "2026-11-28T16:00:18Z",
-      "viewCount": 6480,
+      "viewCount": 6513,
       "likeCount": 103,
       "commentCount": 22,
       "duration": "PT20M54S",
@@ -307,7 +343,7 @@
       "id": "7hC3MkdGQ8M",
       "title": "Sécurité maison : l'intro et le Hub Xsense",
       "publishedAt": "2026-11-28T15:55:53Z",
-      "viewCount": 271,
+      "viewCount": 273,
       "likeCount": 5,
       "commentCount": 2,
       "duration": "PT1M2S",
@@ -389,7 +425,7 @@
       "id": "dVAPjhlZ7vk",
       "title": "Ma valise cabine se compresse grâce à une fermeture ! (Level8 Adventure Carry-On 20\")",
       "publishedAt": "2026-11-25T16:00:28Z",
-      "viewCount": 1511,
+      "viewCount": 1516,
       "likeCount": 14,
       "commentCount": 7,
       "duration": "PT9M28S",
@@ -461,8 +497,8 @@
       "id": "zyS5HpjwoVE",
       "title": "Je remplace le WiFi de ma Box par du WiFi Mesh (TP-Link Deco BE68) : speed tests avant et après",
       "publishedAt": "2026-11-21T16:00:33Z",
-      "viewCount": 42404,
-      "likeCount": 243,
+      "viewCount": 42890,
+      "likeCount": 245,
       "commentCount": 50,
       "duration": "PT16M38S",
       "thumbnails": {
@@ -620,7 +656,7 @@
       "id": "_dRbFxcLUsg",
       "title": "Caméra extérieure sans fil, sans travaux : mon test Reolink Solar Floodlight",
       "publishedAt": "2026-11-18T16:00:19Z",
-      "viewCount": 3175,
+      "viewCount": 3176,
       "likeCount": 63,
       "commentCount": 11,
       "duration": "PT9M4S",
@@ -692,7 +728,7 @@
       "id": "NArAVtsL84s",
       "title": "[LIVE] Le choc des maisons connectées : Makernix vs AyLabs",
       "publishedAt": "2026-11-18T09:53:15Z",
-      "viewCount": 3047,
+      "viewCount": 3050,
       "likeCount": 26,
       "commentCount": 0,
       "duration": "PT2H57M41S",
@@ -969,7 +1005,7 @@
       "id": "HUo2IEjUHx8",
       "title": "Ce petit robot est tout mignon ! (Eilik)",
       "publishedAt": "2026-11-04T15:59:32Z",
-      "viewCount": 973,
+      "viewCount": 979,
       "likeCount": 15,
       "commentCount": 1,
       "duration": "PT1M",
@@ -1092,7 +1128,7 @@
       "id": "wY1vPVkXaXg",
       "title": "Biloute Corporation pour vulgariser les assistants vocaux",
       "publishedAt": "2026-11-01T09:04:46Z",
-      "viewCount": 1512,
+      "viewCount": 1514,
       "likeCount": 35,
       "commentCount": 5,
       "duration": "PT1M59S",
@@ -1133,7 +1169,7 @@
       "id": "O0nKMDDeQBE",
       "title": "Je construis une IA 100 % locale pour ma maison (Ayko #1)",
       "publishedAt": "2026-10-31T16:00:22Z",
-      "viewCount": 24395,
+      "viewCount": 24417,
       "likeCount": 464,
       "commentCount": 74,
       "duration": "PT24M23S",
@@ -1328,7 +1364,7 @@
       "id": "f8N0q_BaA3o",
       "title": "Ce que j'emporte quand je voyage (tech, bagages, accessoires...)",
       "publishedAt": "2026-10-24T15:00:15Z",
-      "viewCount": 4698,
+      "viewCount": 4699,
       "likeCount": 76,
       "commentCount": 2,
       "duration": "PT25M14S",
@@ -1559,7 +1595,7 @@
       "id": "BLq3BfRxGp8",
       "title": "GLADYS ASSISTANT - Intégrations externes et personnalisées",
       "publishedAt": "2026-10-11T15:03:53Z",
-      "viewCount": 1307,
+      "viewCount": 1308,
       "likeCount": 28,
       "commentCount": 2,
       "duration": "PT2M28S",
@@ -1600,7 +1636,7 @@
       "id": "_LRE-npVcuE",
       "title": "Mon HOMELAB Proxmox après 2 ans d'utilisation",
       "publishedAt": "2026-10-10T15:03:12Z",
-      "viewCount": 1132,
+      "viewCount": 1133,
       "likeCount": 16,
       "commentCount": 0,
       "duration": "PT41S",
@@ -1641,7 +1677,7 @@
       "id": "On434-R2M5M",
       "title": "Mon HOMELAB Proxmox après 2 ans d'utilisation",
       "publishedAt": "2026-10-10T15:00:13Z",
-      "viewCount": 18205,
+      "viewCount": 18222,
       "likeCount": 355,
       "commentCount": 53,
       "duration": "PT27M32S",
@@ -1677,7 +1713,7 @@
       "id": "b_tAMePczRA",
       "title": "GRILLPLATS : la relève de l'INSPELNING ? (Oui, c'est IKEA)",
       "publishedAt": "2026-10-03T15:11:59Z",
-      "viewCount": 2780,
+      "viewCount": 2784,
       "likeCount": 29,
       "commentCount": 1,
       "duration": "PT58S",
@@ -1836,7 +1872,7 @@
       "id": "KvrQyt4JIu8",
       "title": "ECOVACS DEEBOT X12S OMNICYCLONE",
       "publishedAt": "2026-09-24T15:04:28Z",
-      "viewCount": 1786,
+      "viewCount": 1798,
       "likeCount": 18,
       "commentCount": 2,
       "duration": "PT2M57S",
@@ -1949,50 +1985,9 @@
           "height": 720
         }
       }
-    },
-    {
-      "id": "5ds8UGX94ig",
-      "title": "1.000.000 de vues 🤯",
-      "publishedAt": "2026-09-22T18:07:04Z",
-      "viewCount": 605,
-      "likeCount": 19,
-      "commentCount": 9,
-      "duration": "PT2M48S",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/5ds8UGX94ig/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/5ds8UGX94ig/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/5ds8UGX94ig/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/5ds8UGX94ig/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/5ds8UGX94ig/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        },
-        "shortsAspectRatio": {
-          "url": "https://i.ytimg.com/vi/5ds8UGX94ig/sardefault.jpg",
-          "width": 941,
-          "height": 1672
-        }
-      }
     }
   ],
-  "averageViews": 4005,
+  "averageViews": 4030,
   "engagementRate": 1.5,
-  "recentVideosCount": 23
+  "recentVideosCount": 24
 }
