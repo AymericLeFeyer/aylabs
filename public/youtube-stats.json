@@ -2,7 +2,7 @@
   "stats": {
     "subscriberCount": 15100,
     "viewCount": 1385230,
-    "videoCount": 163,
+    "videoCount": 164,
     "channelTitle": "AyLabs",
     "channelDescription": "Informatique, Domotique, Développement, Homelab, Impression 3D...  🤓\nJ'aime découvrir de nouvelles choses et les partager sur cette chaîne ✨\n",
     "thumbnails": {
@@ -27,12 +27,53 @@
   },
   "videos": [
     {
+      "id": "MObAN5qwi80",
+      "title": "La sirène SenseGuard en 50 s",
+      "publishedAt": "2026-12-06T09:01:04Z",
+      "viewCount": 128,
+      "likeCount": 4,
+      "commentCount": 0,
+      "duration": "PT54S",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/MObAN5qwi80/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/MObAN5qwi80/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/MObAN5qwi80/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/MObAN5qwi80/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/MObAN5qwi80/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        "qhd": {
+          "url": "https://i.ytimg.com/vi/MObAN5qwi80/qhddefault.jpg",
+          "width": 2560,
+          "height": 1440
+        }
+      }
+    },
+    {
       "id": "-ZNnSusIAYI",
       "title": "Une sirène Zigbee à 25 € pour Home Assistant : ce que j'en pense vraiment",
       "publishedAt": "2026-12-05T16:00:18Z",
-      "viewCount": 4477,
-      "likeCount": 107,
-      "commentCount": 14,
+      "viewCount": 5777,
+      "likeCount": 128,
+      "commentCount": 21,
       "duration": "PT9M18S",
       "thumbnails": {
         "default": {
@@ -66,7 +107,7 @@
       "id": "frAHMx77DYc",
       "title": "Une sirène qui crache vraiment ?",
       "publishedAt": "2026-12-05T15:56:06Z",
-      "viewCount": 493,
+      "viewCount": 506,
       "likeCount": 6,
       "commentCount": 0,
       "duration": "PT53S",
@@ -107,7 +148,7 @@
       "id": "BE4B7mhgZB0",
       "title": "Je découvre le Wi-Fi Mesh : speed tests avant et après, pièce par pièce (TP-Link Deco BE68)",
       "publishedAt": "2026-12-03T12:01:37Z",
-      "viewCount": 908,
+      "viewCount": 913,
       "likeCount": 15,
       "commentCount": 2,
       "duration": "PT1M24S",
@@ -148,8 +189,8 @@
       "id": "7BuA2QcNQlQ",
       "title": "Mon premier salon : je vous raconte mes galères (Salon Robotik 2026)",
       "publishedAt": "2026-12-02T16:00:02Z",
-      "viewCount": 3665,
-      "likeCount": 82,
+      "viewCount": 3683,
+      "likeCount": 83,
       "commentCount": 20,
       "duration": "PT23M58S",
       "thumbnails": {
@@ -225,8 +266,8 @@
       "id": "HBYySegxy0M",
       "title": "UGREEN MagFlow Pro : une batterie fine qui chauffe beaucoup moins",
       "publishedAt": "2026-12-02T14:02:51Z",
-      "viewCount": 2858,
-      "likeCount": 40,
+      "viewCount": 2875,
+      "likeCount": 41,
       "commentCount": 0,
       "duration": "PT1M4S",
       "thumbnails": {
@@ -266,7 +307,7 @@
       "id": "FQhVpCzgpko",
       "title": "Xsense : CO, fuite d'eau et mini capteur",
       "publishedAt": "2026-11-29T09:01:09Z",
-      "viewCount": 921,
+      "viewCount": 923,
       "likeCount": 7,
       "commentCount": 0,
       "duration": "PT40S",
@@ -307,7 +348,7 @@
       "id": "0qcGxWy3zsY",
       "title": "J'améliore la sécurité de mon domicile, tout en restant connecté ! (Détecteurs X-SENSE)",
       "publishedAt": "2026-11-28T16:00:18Z",
-      "viewCount": 6563,
+      "viewCount": 6575,
       "likeCount": 103,
       "commentCount": 22,
       "duration": "PT20M54S",
@@ -343,7 +384,7 @@
       "id": "7hC3MkdGQ8M",
       "title": "Sécurité maison : l'intro et le Hub Xsense",
       "publishedAt": "2026-11-28T15:55:53Z",
-      "viewCount": 278,
+      "viewCount": 282,
       "likeCount": 5,
       "commentCount": 2,
       "duration": "PT1M2S",
@@ -425,7 +466,7 @@
       "id": "dVAPjhlZ7vk",
       "title": "Ma valise cabine se compresse grâce à une fermeture ! (Level8 Adventure Carry-On 20\")",
       "publishedAt": "2026-11-25T16:00:28Z",
-      "viewCount": 1544,
+      "viewCount": 1545,
       "likeCount": 14,
       "commentCount": 7,
       "duration": "PT9M28S",
@@ -497,8 +538,8 @@
       "id": "zyS5HpjwoVE",
       "title": "Je remplace le WiFi de ma Box par du WiFi Mesh (TP-Link Deco BE68) : speed tests avant et après",
       "publishedAt": "2026-11-21T16:00:33Z",
-      "viewCount": 43401,
-      "likeCount": 247,
+      "viewCount": 43874,
+      "likeCount": 249,
       "commentCount": 50,
       "duration": "PT16M38S",
       "thumbnails": {
@@ -656,7 +697,7 @@
       "id": "_dRbFxcLUsg",
       "title": "Caméra extérieure sans fil, sans travaux : mon test Reolink Solar Floodlight",
       "publishedAt": "2026-11-18T16:00:19Z",
-      "viewCount": 3197,
+      "viewCount": 3204,
       "likeCount": 64,
       "commentCount": 11,
       "duration": "PT9M4S",
@@ -805,8 +846,8 @@
       "id": "ihGFagaoNyM",
       "title": "Une caméra qui filme à travers la vitre, ça marche vraiment ? (Sonoff CAM GlassView)",
       "publishedAt": "2026-11-11T16:00:20Z",
-      "viewCount": 7687,
-      "likeCount": 104,
+      "viewCount": 7689,
+      "likeCount": 105,
       "commentCount": 9,
       "duration": "PT10M37S",
       "thumbnails": {
@@ -923,7 +964,7 @@
       "id": "S4NJOWU29EY",
       "title": "Comment domotiser sa pompe à chaleur ? (Heatzy Cool)",
       "publishedAt": "2026-11-07T15:57:19Z",
-      "viewCount": 1474,
+      "viewCount": 1476,
       "likeCount": 13,
       "commentCount": 1,
       "duration": "PT30S",
@@ -1005,7 +1046,7 @@
       "id": "HUo2IEjUHx8",
       "title": "Ce petit robot est tout mignon ! (Eilik)",
       "publishedAt": "2026-11-04T15:59:32Z",
-      "viewCount": 985,
+      "viewCount": 987,
       "likeCount": 15,
       "commentCount": 1,
       "duration": "PT1M",
@@ -1128,7 +1169,7 @@
       "id": "wY1vPVkXaXg",
       "title": "Biloute Corporation pour vulgariser les assistants vocaux",
       "publishedAt": "2026-11-01T09:04:46Z",
-      "viewCount": 1514,
+      "viewCount": 1515,
       "likeCount": 35,
       "commentCount": 5,
       "duration": "PT1M59S",
@@ -1169,7 +1210,7 @@
       "id": "O0nKMDDeQBE",
       "title": "Je construis une IA 100 % locale pour ma maison (Ayko #1)",
       "publishedAt": "2026-10-31T16:00:22Z",
-      "viewCount": 24479,
+      "viewCount": 24492,
       "likeCount": 465,
       "commentCount": 74,
       "duration": "PT24M23S",
@@ -1205,7 +1246,7 @@
       "id": "J6TI1CDf4sc",
       "title": "Je construis une IA 100 % locale pour ma maison (Ayko #1)",
       "publishedAt": "2026-10-31T15:58:14Z",
-      "viewCount": 1943,
+      "viewCount": 1944,
       "likeCount": 22,
       "commentCount": 1,
       "duration": "PT48S",
@@ -1436,7 +1477,7 @@
       "id": "CoYkW3YuLas",
       "title": "Création de magnet avec l'impression 3D",
       "publishedAt": "2026-10-23T09:15:06Z",
-      "viewCount": 1802,
+      "viewCount": 1801,
       "likeCount": 21,
       "commentCount": 0,
       "duration": "PT38S",
@@ -1677,7 +1718,7 @@
       "id": "On434-R2M5M",
       "title": "Mon HOMELAB Proxmox après 2 ans d'utilisation",
       "publishedAt": "2026-10-10T15:00:13Z",
-      "viewCount": 18284,
+      "viewCount": 18296,
       "likeCount": 356,
       "commentCount": 53,
       "duration": "PT27M32S",
@@ -1836,7 +1877,7 @@
       "id": "_hJALI5aLOw",
       "title": "24h dans ma vie de créateur de contenu",
       "publishedAt": "2026-09-30T15:00:36Z",
-      "viewCount": 9871,
+      "viewCount": 9870,
       "likeCount": 114,
       "commentCount": 23,
       "duration": "PT16M13S",
@@ -1872,7 +1913,7 @@
       "id": "KvrQyt4JIu8",
       "title": "ECOVACS DEEBOT X12S OMNICYCLONE",
       "publishedAt": "2026-09-24T15:04:28Z",
-      "viewCount": 1802,
+      "viewCount": 1803,
       "likeCount": 18,
       "commentCount": 2,
       "duration": "PT2M57S",
@@ -1949,45 +1990,9 @@
           "height": 1755
         }
       }
-    },
-    {
-      "id": "-uoKow2kLtk",
-      "title": "La FACE CACHÉE de la DOMOTIQUE",
-      "publishedAt": "2026-09-23T15:00:18Z",
-      "viewCount": 36200,
-      "likeCount": 473,
-      "commentCount": 79,
-      "duration": "PT17M30S",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/-uoKow2kLtk/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/-uoKow2kLtk/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/-uoKow2kLtk/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/-uoKow2kLtk/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/-uoKow2kLtk/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        }
-      }
     }
   ],
-  "averageViews": 4124,
+  "averageViews": 3440,
   "engagementRate": 1.5,
-  "recentVideosCount": 24
+  "recentVideosCount": 25
 }
