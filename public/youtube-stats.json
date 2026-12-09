@@ -1,7 +1,7 @@
 {
   "stats": {
     "subscriberCount": 15200,
-    "viewCount": 1409494,
+    "viewCount": 1411395,
     "videoCount": 166,
     "channelTitle": "AyLabs",
     "channelDescription": "Informatique, Domotique, Développement, Homelab, Impression 3D...  🤓\nJ'aime découvrir de nouvelles choses et les partager sur cette chaîne ✨\n",
@@ -27,12 +27,48 @@
   },
   "videos": [
     {
+      "id": "UH6sC1qN5WU",
+      "title": "Mon dashboard Home Assistant refait par l'IA (juju35)",
+      "publishedAt": "2026-12-09T16:00:13Z",
+      "viewCount": 1667,
+      "likeCount": 79,
+      "commentCount": 22,
+      "duration": "PT27M6S",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/UH6sC1qN5WU/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/UH6sC1qN5WU/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/UH6sC1qN5WU/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/UH6sC1qN5WU/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/UH6sC1qN5WU/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      }
+    },
+    {
       "id": "0VDOY_4c3PE",
       "title": "Ton Home Assistant mérite mieux",
       "publishedAt": "2026-12-09T15:56:03Z",
-      "viewCount": 4,
-      "likeCount": 1,
-      "commentCount": 0,
+      "viewCount": 447,
+      "likeCount": 5,
+      "commentCount": 3,
       "duration": "PT45S",
       "thumbnails": {
         "default": {
@@ -71,7 +107,7 @@
       "id": "MObAN5qwi80",
       "title": "La sirène SenseGuard en 50 s",
       "publishedAt": "2026-12-06T09:01:04Z",
-      "viewCount": 566,
+      "viewCount": 570,
       "likeCount": 8,
       "commentCount": 0,
       "duration": "PT54S",
@@ -112,8 +148,8 @@
       "id": "-ZNnSusIAYI",
       "title": "Une sirène Zigbee à 25 € pour Home Assistant : ce que j'en pense vraiment",
       "publishedAt": "2026-12-05T16:00:18Z",
-      "viewCount": 11997,
-      "likeCount": 200,
+      "viewCount": 12148,
+      "likeCount": 203,
       "commentCount": 32,
       "duration": "PT9M18S",
       "thumbnails": {
@@ -148,7 +184,7 @@
       "id": "frAHMx77DYc",
       "title": "Une sirène qui gueule vraiment ?",
       "publishedAt": "2026-12-05T15:56:06Z",
-      "viewCount": 842,
+      "viewCount": 845,
       "likeCount": 8,
       "commentCount": 0,
       "duration": "PT53S",
@@ -189,7 +225,7 @@
       "id": "BE4B7mhgZB0",
       "title": "Je découvre le Wi-Fi Mesh : speed tests avant et après, pièce par pièce (TP-Link Deco BE68)",
       "publishedAt": "2026-12-03T12:01:37Z",
-      "viewCount": 1004,
+      "viewCount": 1013,
       "likeCount": 15,
       "commentCount": 2,
       "duration": "PT1M24S",
@@ -230,7 +266,7 @@
       "id": "7BuA2QcNQlQ",
       "title": "Mon premier salon : je vous raconte mes galères (Salon Robotik 2026)",
       "publishedAt": "2026-12-02T16:00:02Z",
-      "viewCount": 3877,
+      "viewCount": 3889,
       "likeCount": 85,
       "commentCount": 20,
       "duration": "PT23M58S",
@@ -266,7 +302,7 @@
       "id": "WaOD7FNAFyA",
       "title": "Mon tout premier salon",
       "publishedAt": "2026-12-02T15:56:06Z",
-      "viewCount": 363,
+      "viewCount": 370,
       "likeCount": 9,
       "commentCount": 2,
       "duration": "PT1M48S",
@@ -307,7 +343,7 @@
       "id": "HBYySegxy0M",
       "title": "UGREEN MagFlow Pro : une batterie fine qui chauffe beaucoup moins",
       "publishedAt": "2026-12-02T14:02:51Z",
-      "viewCount": 3468,
+      "viewCount": 3509,
       "likeCount": 42,
       "commentCount": 0,
       "duration": "PT1M4S",
@@ -389,8 +425,8 @@
       "id": "0qcGxWy3zsY",
       "title": "J'améliore la sécurité de mon domicile, tout en restant connecté ! (Détecteurs X-SENSE)",
       "publishedAt": "2026-11-28T16:00:18Z",
-      "viewCount": 6885,
-      "likeCount": 106,
+      "viewCount": 6897,
+      "likeCount": 107,
       "commentCount": 22,
       "duration": "PT20M54S",
       "thumbnails": {
@@ -425,7 +461,7 @@
       "id": "7hC3MkdGQ8M",
       "title": "Sécurité maison : l'intro et le Hub Xsense",
       "publishedAt": "2026-11-28T15:55:53Z",
-      "viewCount": 300,
+      "viewCount": 303,
       "likeCount": 5,
       "commentCount": 2,
       "duration": "PT1M2S",
@@ -507,7 +543,7 @@
       "id": "dVAPjhlZ7vk",
       "title": "Ma valise cabine se compresse grâce à une fermeture ! (Level8 Adventure Carry-On 20\")",
       "publishedAt": "2026-11-25T16:00:28Z",
-      "viewCount": 1645,
+      "viewCount": 1648,
       "likeCount": 14,
       "commentCount": 7,
       "duration": "PT9M28S",
@@ -579,8 +615,8 @@
       "id": "zyS5HpjwoVE",
       "title": "Je remplace le WiFi de ma Box par du WiFi Mesh (TP-Link Deco BE68) : speed tests avant et après",
       "publishedAt": "2026-11-21T16:00:33Z",
-      "viewCount": 48190,
-      "likeCount": 261,
+      "viewCount": 48551,
+      "likeCount": 262,
       "commentCount": 50,
       "duration": "PT16M38S",
       "thumbnails": {
@@ -738,7 +774,7 @@
       "id": "_dRbFxcLUsg",
       "title": "Caméra extérieure sans fil, sans travaux : mon test Reolink Solar Floodlight",
       "publishedAt": "2026-11-18T16:00:19Z",
-      "viewCount": 3252,
+      "viewCount": 3254,
       "likeCount": 65,
       "commentCount": 11,
       "duration": "PT9M4S",
@@ -1005,7 +1041,7 @@
       "id": "S4NJOWU29EY",
       "title": "Comment domotiser sa pompe à chaleur ? (Heatzy Cool)",
       "publishedAt": "2026-11-07T15:57:19Z",
-      "viewCount": 1489,
+      "viewCount": 1490,
       "likeCount": 13,
       "commentCount": 1,
       "duration": "PT30S",
@@ -1087,7 +1123,7 @@
       "id": "HUo2IEjUHx8",
       "title": "Ce petit robot est tout mignon ! (Eilik)",
       "publishedAt": "2026-11-04T15:59:32Z",
-      "viewCount": 1017,
+      "viewCount": 1018,
       "likeCount": 15,
       "commentCount": 1,
       "duration": "PT1M",
@@ -1169,7 +1205,7 @@
       "id": "PCyhYrQ64VI",
       "title": "Gladys Assistant : IA et MCP !",
       "publishedAt": "2026-11-02T09:04:55Z",
-      "viewCount": 941,
+      "viewCount": 943,
       "likeCount": 16,
       "commentCount": 5,
       "duration": "PT1M11S",
@@ -1251,7 +1287,7 @@
       "id": "O0nKMDDeQBE",
       "title": "Je construis une IA 100 % locale pour ma maison (Ayko #1)",
       "publishedAt": "2026-10-31T16:00:22Z",
-      "viewCount": 24963,
+      "viewCount": 25007,
       "likeCount": 469,
       "commentCount": 74,
       "duration": "PT24M23S",
@@ -1328,7 +1364,7 @@
       "id": "gw3r1oDzNUU",
       "title": "Unboxing Robot Eilik",
       "publishedAt": "2026-10-30T09:04:52Z",
-      "viewCount": 563,
+      "viewCount": 564,
       "likeCount": 11,
       "commentCount": 0,
       "duration": "PT1M32S",
@@ -1446,7 +1482,7 @@
       "id": "f8N0q_BaA3o",
       "title": "Ce que j'emporte quand je voyage (tech, bagages, accessoires...)",
       "publishedAt": "2026-10-24T15:00:15Z",
-      "viewCount": 4727,
+      "viewCount": 4729,
       "likeCount": 76,
       "commentCount": 2,
       "duration": "PT25M14S",
@@ -1677,7 +1713,7 @@
       "id": "BLq3BfRxGp8",
       "title": "GLADYS ASSISTANT - Intégrations externes et personnalisées",
       "publishedAt": "2026-10-11T15:03:53Z",
-      "viewCount": 1331,
+      "viewCount": 1332,
       "likeCount": 28,
       "commentCount": 2,
       "duration": "PT2M28S",
@@ -1759,7 +1795,7 @@
       "id": "On434-R2M5M",
       "title": "Mon HOMELAB Proxmox après 2 ans d'utilisation",
       "publishedAt": "2026-10-10T15:00:13Z",
-      "viewCount": 18619,
+      "viewCount": 18628,
       "likeCount": 361,
       "commentCount": 53,
       "duration": "PT27M32S",
@@ -1795,7 +1831,7 @@
       "id": "b_tAMePczRA",
       "title": "GRILLPLATS : la relève de l'INSPELNING ? (Oui, c'est IKEA)",
       "publishedAt": "2026-10-03T15:11:59Z",
-      "viewCount": 2830,
+      "viewCount": 2831,
       "likeCount": 29,
       "commentCount": 1,
       "duration": "PT58S",
@@ -1949,50 +1985,9 @@
           "height": 720
         }
       }
-    },
-    {
-      "id": "KvrQyt4JIu8",
-      "title": "ECOVACS DEEBOT X12S OMNICYCLONE",
-      "publishedAt": "2026-09-24T15:04:28Z",
-      "viewCount": 1860,
-      "likeCount": 18,
-      "commentCount": 2,
-      "duration": "PT2M57S",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/KvrQyt4JIu8/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/KvrQyt4JIu8/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/KvrQyt4JIu8/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/KvrQyt4JIu8/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/KvrQyt4JIu8/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        },
-        "shortsAspectRatio": {
-          "url": "https://i.ytimg.com/vi/KvrQyt4JIu8/sardefault.jpg",
-          "width": 941,
-          "height": 1672
-        }
-      }
     }
   ],
-  "averageViews": 3700,
+  "averageViews": 3718,
   "engagementRate": 1.5,
-  "recentVideosCount": 24
+  "recentVideosCount": 25
 }
