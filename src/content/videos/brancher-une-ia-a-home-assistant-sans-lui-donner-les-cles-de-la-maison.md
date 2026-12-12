@@ -1,7 +1,7 @@
 ---
 title: "Brancher une IA à Home Assistant sans lui donner les clés de la maison"
 description: "Je branche une IA directement sur mon Home Assistant, et je vous montre les vrais risques, comment configurer le serveur MCP ha-mcp pour limiter ce qu'elle peut faire, puis je teste en direct si mes garde-fous tiennent. Après une semaine d'utilisation, je vous raconte aussi le moment où l'outil l'a arrêtée alors qu'elle voulait supprimer 480 entités d'un coup."
-pubDate: "Dec 16 2026"
+pubDate: "Dec 13 2026"
 pubTime: "17:00"
 code: "qBpf_PXGuxk"
 duration: "20:52"
