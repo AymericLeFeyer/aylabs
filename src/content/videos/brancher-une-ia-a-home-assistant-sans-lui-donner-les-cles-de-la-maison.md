@@ -53,7 +53,7 @@ dans les cartes juju35, branchée sur des entités réelles de ma maison.
 Ne touche pas à mes autres dashboards.
 ```
 
-**Une petite modif (oui, ça marche aussi à la voix)**
+**Une petite modif**
 
 ```text
 Déplace la carte « Séjour » de la vue Accueil et mets-la tout à la fin.
@@ -180,3 +180,4 @@ Dans mon cas, l'IA ne pouvait plus ouvrir la porte. En revanche, alors que j'ava
 
 1. **Lecture seule d'abord**, full access seulement quand vous êtes à l'aise.
 2. **Cachez le sensible** : l'appareil entier, pas une seule entité.
+3. **Validez chaque action** : l'IA propose, c'est vous qui décidez.
