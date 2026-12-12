@@ -12,6 +12,8 @@ import {
   X,
 } from "lucide-react";
 import { useProduct, useProducts } from "../hooks/useMarkdownContent";
+import { formatReleaseDate, isUpcoming } from "../utils/publishDate";
+import { UpcomingBadge } from "../components/UpcomingBadge";
 import { MarkdownRenderer } from "../utils/markdownRenderer";
 import { SEO } from "../components/SEO";
 import { PageHeader } from "../components/PageHeader";
@@ -194,9 +196,18 @@ export const ProductDetail: React.FC = () => {
           <span className="rounded-full bg-brand/15 px-3 py-1 font-semibold text-brand-bright">
             {product.category}
           </span>
-          <span className="text-gray-400">
-            Testé le {formatDate(product.testedDate)}
-          </span>
+          {isUpcoming(product.testedDate) ? (
+            <>
+              <UpcomingBadge />
+              <span className="text-gray-400">
+                Test publié le {formatReleaseDate(product.testedDate)}
+              </span>
+            </>
+          ) : (
+            <span className="text-gray-400">
+              Testé le {formatDate(product.testedDate)}
+            </span>
+          )}
         </div>
       </PageHeader>
 

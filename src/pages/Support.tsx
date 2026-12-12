@@ -11,7 +11,10 @@ import {
   Video,
   Spotlight,
   Laugh,
+  Clock,
+  Timer,
 } from "lucide-react";
+import { Link } from "react-router-dom";
 import { SEO } from "../components/SEO";
 import { PageHeader } from "../components/PageHeader";
 import { MEMBERSHIP_URL } from "../utils/links";
@@ -114,7 +117,10 @@ export const Support: React.FC = () => {
         </div>
 
         {/* AyLaber */}
-        <div className="relative mb-16 overflow-hidden rounded-2xl bg-ink p-8 text-center text-white">
+        <div
+          id="membres"
+          className="relative mb-16 scroll-mt-24 overflow-hidden rounded-2xl bg-ink p-8 text-center text-white"
+        >
           <div className="pointer-events-none absolute inset-0 bg-grid" aria-hidden="true" />
           <div
             className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-brand/25 blur-[100px]"
@@ -198,6 +204,74 @@ export const Support: React.FC = () => {
             <span>Devenir membre — 2,99 € par mois</span>
           </a>
         </div>
+
+        {/* Avant-premières : cible des liens « Comment ça marche ? » des vidéos programmées */}
+        <section
+          id="avant-premieres"
+          className="scroll-mt-24 rounded-2xl border border-gray-200 bg-white p-8 shadow-lg"
+        >
+          <h2 className="font-display text-3xl font-bold text-[#141414]">
+            Les avant-premières, comment ça marche ?
+          </h2>
+          <p className="mt-3 text-lg text-gray-600">
+            Chaque vidéo sort d'abord pour les membres de la chaîne, puis pour
+            tout le monde.
+          </p>
+
+          <ol className="mt-8 grid gap-6 md:grid-cols-3">
+            <li className="rounded-xl bg-gray-50 p-5">
+              <Video className="h-6 w-6 text-brand" aria-hidden="true" />
+              <h3 className="mt-3 font-bold text-[#141414]">
+                1. Les membres d'abord
+              </h3>
+              <p className="mt-1 text-sm text-gray-600">
+                Dès qu'une vidéo est prête, les membres peuvent la regarder sur
+                YouTube, au moins 24 h avant sa sortie publique.
+              </p>
+            </li>
+            <li className="rounded-xl bg-gray-50 p-5">
+              <Clock className="h-6 w-6 text-brand" aria-hidden="true" />
+              <h3 className="mt-3 font-bold text-[#141414]">
+                2. Annoncée sur le site
+              </h3>
+              <p className="mt-1 text-sm text-gray-600">
+                En attendant, elle apparaît déjà dans les vidéos et les produits
+                testés, avec une horloge « Bientôt » sur sa vignette.
+              </p>
+            </li>
+            <li className="rounded-xl bg-gray-50 p-5">
+              <Timer className="h-6 w-6 text-brand" aria-hidden="true" />
+              <h3 className="mt-3 font-bold text-[#141414]">
+                3. Compte à rebours
+              </h3>
+              <p className="mt-1 text-sm text-gray-600">
+                Sa page affiche le temps restant avant la sortie publique. Une
+                fois membre, le bouton « Déjà membre ? Regarder » l'ouvre
+                directement sur YouTube.
+              </p>
+            </li>
+          </ol>
+
+          <p className="mt-8 text-sm text-gray-600">
+            Envie de voir les prochaines vidéos avant tout le monde ?{" "}
+            <a
+              href={MEMBERSHIP_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() =>
+                trackYoutubeClick({ target: "membership", url: MEMBERSHIP_URL, placement: "support" })
+              }
+              className="font-semibold text-brand hover:underline"
+            >
+              Devenir membre
+            </a>{" "}
+            ou{" "}
+            <Link to="/videos" className="font-semibold text-brand hover:underline">
+              voir les vidéos à venir
+            </Link>
+            .
+          </p>
+        </section>
       </div>
     </div>
   );

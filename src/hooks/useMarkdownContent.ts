@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { loadTutorials, loadProducts, loadVideos } from '../utils/markdownLoader';
+import { loadTutorials, loadProducts, loadVideos, LoadVideosOptions } from '../utils/markdownLoader';
 import { Tutorial, Product, Video } from '../types';
 
 export const useTutorials = () => {
@@ -100,7 +100,7 @@ export const useProduct = (slug: string) => {
   return { product, loading, error };
 };
 
-export const useVideos = () => {
+export const useVideos = ({ includeScheduled = false }: LoadVideosOptions = {}) => {
   const [videos, setVideos] = useState<Video[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -109,7 +109,7 @@ export const useVideos = () => {
     const fetchVideos = async () => {
       try {
         setLoading(true);
-        const data = await loadVideos();
+        const data = await loadVideos({ includeScheduled });
         setVideos(data);
       } catch (err) {
         setError(err instanceof Error ? err.message : 'Erreur lors du chargement des vidéos');
@@ -119,7 +119,7 @@ export const useVideos = () => {
     };
 
     fetchVideos();
-  }, []);
+  }, [includeScheduled]);
 
   return { videos, loading, error };
 };

@@ -3,6 +3,7 @@ import { useState, useMemo } from "react";
 import { ProductCard } from "../components/ProductCard";
 import { FilterSection } from "../components/FilterSection";
 import { useProducts } from "../hooks/useMarkdownContent";
+import { resolvePublishDate } from "../utils/publishDate";
 import { SEO } from "../components/SEO";
 import { PageHeader } from "../components/PageHeader";
 
@@ -69,7 +70,9 @@ export const ProductsTested: React.FC = () => {
   }, [products]);
 
   const filteredProducts = useMemo(() => {
-    let filtered = products.filter((p) => new Date(p.testedDate) <= new Date());
+    // Les fiches programmées restent listées (horloge « Bientôt » sur la carte) ;
+    // seules les dates illisibles sont écartées.
+    let filtered = products.filter((p) => resolvePublishDate(p.testedDate) !== null);
 
     // Filtrage par catégories
     if (selectedCategories.length > 0) {

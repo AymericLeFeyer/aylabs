@@ -1,6 +1,6 @@
 # AyLabs — instructions projet
 
-> Dernière mise à jour : 2026-10-30
+> Dernière mise à jour : 2026-12-12
 
 Site vitrine de la chaîne AyLabs (domotique, homelab, impression 3D) : vidéos,
 produits testés, tutoriels. **React 18 + Vite + TypeScript + Tailwind**, contenu en
@@ -212,7 +212,8 @@ optionnel, rendu sous la vidéo.
 
 `pubTime` est l'**heure de mise en ligne** (heure locale du visiteur), au format
 `HH:MM`. Absente, la fiche sort à minuit — le comportement d'avant son ajout.
-Elle n'est **jamais affichée** : elle ne sert qu'à décider de la visibilité.
+Elle n'est affichée que tant que la fiche est programmée (« Sort le … à 18:00 »,
+compte à rebours), via `formatReleaseDate`.
 
 ### Frontmatter produit (`src/content/products/<slug>.md`)
 
@@ -231,20 +232,30 @@ Sans le troisième, le lien part quand même dans `otherLinks`, en bouton noir.
 
 ### Points d'attention
 
-- **Mise en ligne différée** : `loadVideos()` (`src/utils/markdownLoader.ts`)
-  écarte les fiches dont `pubDate` + `pubTime` ne sont pas passées, via
-  `isPublished` de `src/utils/publishDate.ts`. Le filtre est **à la source** :
-  listes, recherche, hero, blocs de rebond et accès direct à `/video/<slug>`
-  répondent tous « vidéo introuvable ». Ne pas refiltrer dans les pages.
-  - Une `pubDate` illisible vaut « non publiée » (fail-closed) : une faute de
-    frappe fait disparaître la fiche du site plutôt que de la sortir en avance.
-  - Le tri de `loadContentFromFiles` passe aussi par `publishTimestamp`, donc
-    deux vidéos du même jour sont ordonnées par leur heure.
-  - **Ce filtre est côté client** : le markdown de la fiche programmée est quand
-    même dans le bundle JS (`import.meta.glob` eager). Il masque la fiche, il ne
-    la protège pas — ne rien commiter qui doive rester secret.
-  - Comme le filtre est évalué au chargement, un onglet resté ouvert ne voit
-    apparaître la vidéo qu'après rechargement.
+- **Fiches programmées (« Bientôt »)** — depuis le 2026-12-12, une fiche dont
+  `pubDate` (+ `pubTime`) n'est pas passée est **annoncée**, plus cachée :
+  - `isUpcoming` / `formatReleaseDate` (`src/utils/publishDate.ts`) décident et
+    formatent. Une `pubDate` illisible n'est jamais « à venir » : elle reste
+    écartée (fail-closed).
+  - `loadVideos()` écarte toujours les vidéos programmées **par défaut** (hero,
+    recherche, rebonds « À voir ensuite ») ; `loadVideos({ includeScheduled: true })`
+    / `useVideos({ includeScheduled: true })` les garde : seules la liste `/videos`
+    et la page `/video/<slug>` le demandent. Le tri les met en tête (date future).
+  - `VideoCard` / `ProductCard` : pastille `UpcomingBadge` (horloge « Bientôt »)
+    en haut à droite de la vignette et « Sort le … » au lieu de la date.
+    `/produits-testes` liste les produits programmés (avant : masqués) ; l'encart
+    produits de l'accueil ne garde que les produits sortis.
+  - `/video/<slug>` programmée : `ReleaseCountdown` remplace le lecteur (compte à
+    rebours, « les membres la voient en avance », boutons « Devenir membre » et
+    « Déjà membre ? Regarder » suivis en `placement: "video-countdown"`, lien
+    « Comment ça marche ? » vers `/support#avant-premieres`). À zéro, le lecteur
+    s'affiche sans rechargement.
+  - `/support#avant-premieres` explique le principe ; `ScrollToTop` suit désormais
+    les ancres (`#…`) au lieu de toujours remonter en haut.
+  - Le tri de `loadContentFromFiles` passe par `publishTimestamp`, donc deux
+    vidéos du même jour sont ordonnées par leur heure.
+  - Le markdown d'une fiche programmée est dans le bundle **et** désormais
+    affiché : ne rien commiter qui doive rester secret avant la sortie.
 
 - Le **slug vient du nom de fichier**, pas du frontmatter. Une clé `slug` dans le
   frontmatter est ignorée (elle traîne encore dans `roller-shade-driver-e1.md`).
@@ -567,7 +578,7 @@ et `aria-controls` posés. Un seul volet ouvert à la fois (état `openGroup` da
 Deux colonnes (5/7) sur fond `ink` : identité et CTA à gauche, **pile des 5
 dernières vidéos** à droite (`VideoStack`). Les vidéos viennent de `useVideos()`
 (déjà trié du plus récent au plus ancien et débarrassé des fiches programmées
-par `loadVideos`). Les stats (abonnés / vues / vidéos) viennent de
+par `loadVideos`, appelé sans `includeScheduled`). Les stats (abonnés / vues / vidéos) viennent de
 `useYouTubeStats`.
 
 La zone titre sous la pile réserve la hauteur de deux lignes (`min-h` + 

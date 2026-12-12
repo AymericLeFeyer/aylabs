@@ -32,6 +32,7 @@ export type Placement =
   | "services"
   | "event"
   | "video-header"
+  | "video-countdown"
   | "views-chart"
   | "article";
 

@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useCallback, useState } from "react";
 import { useParams, Link } from "react-router-dom";
 import { ArrowLeft, ArrowRight, Calendar, Clock, Play } from "lucide-react";
 import { useProducts, useVideos } from "../hooks/useMarkdownContent";
@@ -6,15 +6,26 @@ import { MarkdownRenderer } from "../utils/markdownRenderer";
 import { SEO } from "../components/SEO";
 import { VideoCard } from "../components/VideoCard";
 import { trackYoutubeClick } from "../utils/trackEvents";
+import { ReleaseCountdown } from "../components/ReleaseCountdown";
+import { UpcomingBadge } from "../components/UpcomingBadge";
+import {
+  formatReleaseDate,
+  isUpcoming,
+  resolvePublishDate,
+} from "../utils/publishDate";
 
 const videoCodeOf = (url: string) =>
   url.split("v=")[1] || url.split("/").pop() || "";
 
 export const VideoDetail: React.FC = () => {
   const { id } = useParams<{ id: string }>();
-  const { videos, loading: videosLoading } = useVideos();
+  // La page d'une vidéo programmée reste accessible, avec un compte à rebours.
+  const { videos, loading: videosLoading } = useVideos({ includeScheduled: true });
   const { products } = useProducts();
   const video = videos.find((v) => v.id === id);
+  // Incrémenté à la fin du compte à rebours pour réévaluer `upcoming`.
+  const [, setReleaseTick] = useState(0);
+  const handleReleased = useCallback(() => setReleaseTick((t) => t + 1), []);
 
   if (videosLoading) {
     return (
@@ -49,6 +60,9 @@ export const VideoDetail: React.FC = () => {
   }
 
   const code = videoCodeOf(video.url);
+  const upcoming = isUpcoming(video.publishedAt, video.publishedTime);
+  const releaseAt = resolvePublishDate(video.publishedAt, video.publishedTime);
+  const releaseLabel = formatReleaseDate(video.publishedAt, video.publishedTime);
 
   const formatDate = (dateString: string) => {
     const date = new Date(dateString);
@@ -63,7 +77,10 @@ export const VideoDetail: React.FC = () => {
   // Les fiches produit portent le code de la vidéo où elles ont été testées.
   const testedProducts = products.filter((p) => p.videoCode === code);
 
-  const published = videos.filter((v) => v.id !== video.id);
+  // Les rebonds ne proposent que des vidéos déjà sorties.
+  const published = videos.filter(
+    (v) => v.id !== video.id && !isUpcoming(v.publishedAt, v.publishedTime)
+  );
   const related = published
     .filter((v) => v.tags?.some((tag) => video.tags?.includes(tag)))
     .slice(0, 3);
@@ -98,16 +115,27 @@ export const VideoDetail: React.FC = () => {
             Toutes les vidéos
           </Link>
 
-          <div className="aspect-video overflow-hidden rounded-2xl border border-ink-line bg-black shadow-2xl shadow-black/50">
-            <iframe
-              src={`https://www.youtube.com/embed/${code}`}
-              title={video.title}
-              className="h-full w-full"
-              frameBorder="0"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              allowFullScreen
+          {upcoming && releaseAt ? (
+            <ReleaseCountdown
+              releaseAt={releaseAt}
+              releaseLabel={releaseLabel}
+              videoUrl={video.url}
+              videoTitle={video.title}
+              thumbnail={`https://img.youtube.com/vi/${code}/hqdefault.jpg`}
+              onReleased={handleReleased}
             />
-          </div>
+          ) : (
+            <div className="aspect-video overflow-hidden rounded-2xl border border-ink-line bg-black shadow-2xl shadow-black/50">
+              <iframe
+                src={`https://www.youtube.com/embed/${code}`}
+                title={video.title}
+                className="h-full w-full"
+                frameBorder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+              />
+            </div>
+          )}
         </div>
       </div>
 
@@ -117,16 +145,27 @@ export const VideoDetail: React.FC = () => {
         </h1>
 
         <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-3 text-sm text-gray-500">
-          <span className="flex items-center gap-1.5">
-            <Calendar className="h-4 w-4" aria-hidden="true" />
-            {formatDate(video.publishedAt)}
-          </span>
+          {upcoming ? (
+            <>
+              <UpcomingBadge />
+              <span className="flex items-center gap-1.5 font-medium text-brand">
+                <Calendar className="h-4 w-4" aria-hidden="true" />
+                Sort le {releaseLabel}
+              </span>
+            </>
+          ) : (
+            <span className="flex items-center gap-1.5">
+              <Calendar className="h-4 w-4" aria-hidden="true" />
+              {formatDate(video.publishedAt)}
+            </span>
+          )}
           {video.duration && video.duration !== "0:00" && (
             <span className="flex items-center gap-1.5">
               <Clock className="h-4 w-4" aria-hidden="true" />
               {video.duration}
             </span>
           )}
+          {!upcoming && (
           <a
             href={video.url}
             target="_blank"
@@ -144,6 +183,7 @@ export const VideoDetail: React.FC = () => {
             <Play className="h-4 w-4" aria-hidden="true" />
             Regarder sur YouTube
           </a>
+          )}
         </div>
 
         {video.tags && video.tags.length > 0 && (

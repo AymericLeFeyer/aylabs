@@ -48,3 +48,35 @@ export const isPublished = (
   const date = resolvePublishDate(pubDate, pubTime);
   return date !== null && date.getTime() <= now.getTime();
 };
+
+/**
+ * `true` pour une fiche programmée : date lisible et pas encore passée. Les
+ * listes vidéos et produits l'affichent avec une horloge « Bientôt », la page
+ * de la vidéo avec un compte à rebours.
+ */
+export const isUpcoming = (
+  pubDate?: string | null,
+  pubTime?: string | null,
+  now: Date = new Date()
+): boolean => {
+  const date = resolvePublishDate(pubDate, pubTime);
+  return date !== null && date.getTime() > now.getTime();
+};
+
+/** "samedi 14 décembre à 18:00" (l'heure seulement si `pubTime` est renseignée). */
+export const formatReleaseDate = (
+  pubDate?: string | null,
+  pubTime?: string | null
+): string => {
+  const date = resolvePublishDate(pubDate, pubTime);
+  if (!date) return String(pubDate ?? "");
+  const day = date.toLocaleDateString("fr-FR", {
+    weekday: "long",
+    day: "numeric",
+    month: "long",
+  });
+  const hasTime = TIME_RE.test(String(pubTime ?? "").trim());
+  if (!hasTime) return day;
+  const time = date.toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" });
+  return `${day} à ${time}`;
+};

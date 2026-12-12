@@ -6,7 +6,8 @@ import { SEO } from "../components/SEO";
 import { PageHeader } from "../components/PageHeader";
 
 export const Videos: React.FC = () => {
-  const { videos, loading, error } = useVideos();
+  // Les vidéos programmées y figurent, en tête, avec une horloge « Bientôt ».
+  const { videos, loading, error } = useVideos({ includeScheduled: true });
   const [selectedTags, setSelectedTags] = useState<string[]>([]);
   const [searchQuery, setSearchQuery] = useState("");
 

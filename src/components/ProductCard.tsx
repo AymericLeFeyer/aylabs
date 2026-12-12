@@ -2,12 +2,15 @@ import React from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 import { Product } from "../types";
+import { formatReleaseDate, isUpcoming } from "../utils/publishDate";
+import { UpcomingBadge } from "./UpcomingBadge";
 
 interface ProductCardProps {
   product: Product;
 }
 
 export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
+  const upcoming = isUpcoming(product.testedDate);
   const formatDate = (dateString: string) => {
     const date = new Date(dateString);
     if (Number.isNaN(date.getTime())) return dateString;
@@ -32,6 +35,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
         <span className="absolute left-3 top-3 rounded-full bg-white/95 px-3 py-1 text-xs font-semibold text-[#141414] shadow-sm backdrop-blur">
           {product.category}
         </span>
+        {upcoming && <UpcomingBadge className="absolute right-3 top-3" />}
       </div>
 
       <div className="flex flex-1 flex-col p-5">
@@ -58,9 +62,15 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
                 {product.price} €
               </span>
             )}
-            <p className="mt-0.5 text-xs text-gray-500">
-              Testé en {formatDate(product.testedDate)}
-            </p>
+            {upcoming ? (
+              <p className="mt-0.5 text-xs font-medium text-brand">
+                Test publié le {formatReleaseDate(product.testedDate)}
+              </p>
+            ) : (
+              <p className="mt-0.5 text-xs text-gray-500">
+                Testé en {formatDate(product.testedDate)}
+              </p>
+            )}
           </div>
 
           <span className="flex h-8 w-8 items-center justify-center rounded-full bg-gray-100 text-brand transition-colors group-hover:bg-brand group-hover:text-white">

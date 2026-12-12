@@ -1,12 +1,15 @@
 import React from 'react';
-import { ArrowRight, Calendar, Play } from 'lucide-react';
+import { ArrowRight, Calendar, Clock, Play } from 'lucide-react';
 import { Video } from '../types';
+import { formatReleaseDate, isUpcoming } from '../utils/publishDate';
+import { UpcomingBadge } from './UpcomingBadge';
 
 interface VideoCardProps {
   video: Video;
 }
 
 export const VideoCard: React.FC<VideoCardProps> = ({ video }) => {
+  const upcoming = isUpcoming(video.publishedAt, video.publishedTime);
   const formatDate = (dateString: string) => {
     const date = new Date(dateString);
     if (Number.isNaN(date.getTime())) return dateString;
@@ -48,9 +51,12 @@ export const VideoCard: React.FC<VideoCardProps> = ({ video }) => {
             {video.tags[0]}
           </span>
         )}
-        <span className="absolute bottom-3 right-3 rounded bg-black/80 px-2 py-0.5 text-xs font-medium text-white">
-          {video.duration}
-        </span>
+        {upcoming && <UpcomingBadge className="absolute right-3 top-3" />}
+        {video.duration && video.duration !== '0:00' && (
+          <span className="absolute bottom-3 right-3 rounded bg-black/80 px-2 py-0.5 text-xs font-medium text-white">
+            {video.duration}
+          </span>
+        )}
       </div>
 
       <div className="flex flex-1 flex-col p-5">
@@ -62,10 +68,17 @@ export const VideoCard: React.FC<VideoCardProps> = ({ video }) => {
         </p>
 
         <div className="mt-4 flex items-center justify-between border-t border-gray-100 pt-4 text-sm text-gray-500">
-          <span className="flex items-center gap-1.5">
-            <Calendar className="h-4 w-4" aria-hidden="true" />
-            {formatDate(video.publishedAt)}
-          </span>
+          {upcoming ? (
+            <span className="flex items-center gap-1.5 font-medium text-brand">
+              <Clock className="h-4 w-4" aria-hidden="true" />
+              Sort le {formatReleaseDate(video.publishedAt, video.publishedTime)}
+            </span>
+          ) : (
+            <span className="flex items-center gap-1.5">
+              <Calendar className="h-4 w-4" aria-hidden="true" />
+              {formatDate(video.publishedAt)}
+            </span>
+          )}
           <span className="flex h-8 w-8 items-center justify-center rounded-full bg-gray-100 text-brand transition-colors group-hover:bg-brand group-hover:text-white">
             <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </span>

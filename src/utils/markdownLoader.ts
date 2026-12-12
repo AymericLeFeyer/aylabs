@@ -1,4 +1,4 @@
-import { isPublished, publishTimestamp } from './publishDate';
+import { isPublished, isUpcoming, publishTimestamp } from './publishDate';
 
 interface MarkdownFile {
   frontmatter: Record<string, any>;
@@ -180,7 +180,16 @@ export const loadProducts = async () => {
   });
 };
 
-export const loadVideos = async () => {
+export interface LoadVideosOptions {
+  /**
+   * Garde aussi les fiches programmées (date lisible, pas encore passée). Seules
+   * la liste `/videos` et la page `/video/<slug>` le demandent : hero,
+   * recherche et blocs de rebond n'affichent que des vidéos sorties.
+   */
+  includeScheduled?: boolean;
+}
+
+export const loadVideos = async ({ includeScheduled = false }: LoadVideosOptions = {}) => {
   const videos = await loadContentFromFiles('/videos/', (parsed, slug) => ({
     id: slug,
     title: parsed.frontmatter.title,
@@ -193,9 +202,13 @@ export const loadVideos = async () => {
     content: parsed.content
   }));
 
-  // Une fiche programmée reste invisible tant que sa date + heure de sortie ne
-  // sont pas passées : listes, recherche, hero et accès direct à /video/<slug>.
-  return videos.filter((video) => isPublished(video.publishedAt, video.publishedTime));
+  // Par défaut, une fiche programmée reste invisible tant que sa date + heure
+  // de sortie ne sont pas passées. Une date illisible est toujours écartée.
+  return videos.filter(
+    (video) =>
+      isPublished(video.publishedAt, video.publishedTime) ||
+      (includeScheduled && isUpcoming(video.publishedAt, video.publishedTime))
+  );
 };
 
 /**
