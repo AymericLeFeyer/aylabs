@@ -1,7 +1,7 @@
 import { createServer } from 'node:http';
 import { createReadStream } from 'node:fs';
 import { stat } from 'node:fs/promises';
-import { extname, join, normalize, resolve } from 'node:path';
+import { extname, join, normalize, resolve, sep } from 'node:path';
 import { getConfig } from './config';
 import { handleApi } from './handler';
 
@@ -45,8 +45,9 @@ const server = createServer(async (req, res) => {
           const ext = extname(candidate);
           res.writeHead(200, {
             'Content-Type': MIME[ext] ?? 'application/octet-stream',
-            // Les assets sont hashés par Vite ; l'index ne doit jamais être figé.
-            'Cache-Control': ext === '.html' ? 'no-cache' : 'public, max-age=31536000, immutable',
+            // Seuls les fichiers de /assets/ sont hashés par Vite : eux peuvent être figés.
+            // Le reste (index, logo, icônes) garde son nom d'une version à l'autre : revalidé.
+            'Cache-Control': candidate.includes(`${sep}assets${sep}`) && ext !== '.html' ? 'public, max-age=31536000, immutable' : 'no-cache',
             'X-Robots-Tag': 'noindex, nofollow',
             'X-Content-Type-Options': 'nosniff',
             'Referrer-Policy': 'no-referrer',

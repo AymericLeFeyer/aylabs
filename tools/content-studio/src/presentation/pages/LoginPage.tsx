@@ -22,7 +22,7 @@ export const LoginPage = ({ phase, session, error, onLogin, onLogout }: Props) =
       <ThemeToggle className="absolute right-4 top-4 z-10" />
       <div className="panel relative grid w-full max-w-sm gap-5 p-7">
         <div className="flex items-center gap-3">
-          <img src="/logo.svg" alt="" className="size-10" />
+          <img src="/logo.svg?v=2" alt="" className="size-10" />
           <div className="min-w-0">
             <h1 className="font-display text-2xl font-semibold uppercase leading-none tracking-tight glow">Content Studio</h1>
             <p className="label mt-1.5 truncate !text-[9.5px]">

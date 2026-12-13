@@ -43,7 +43,7 @@ export function Layout() {
 
   return (
     <AppShell
-      brand={{ name: 'Content Studio', tagline: 'fiches AyLabs', icon: '/logo.svg' }}
+      brand={{ name: 'Content Studio', tagline: 'fiches AyLabs', icon: '/logo.svg?v=2' }}
       nav={nav}
       actions={
         <>
