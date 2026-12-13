@@ -13,3 +13,4 @@ public/videos-assets
 **/.env
 **/.env.local
 **/*.log
+tools/content-studio/.github
