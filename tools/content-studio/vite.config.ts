@@ -1,5 +1,7 @@
 import { defineConfig, loadEnv, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
+import tailwindcss from '@tailwindcss/vite';
+import { vibeDesign } from 'vibe-design/vite';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { handleApi } from './server/handler';
@@ -39,7 +41,9 @@ export default defineConfig(({ mode }) => {
   loadServerEnv(mode);
 
   return {
-    plugins: [react(), studioApi()],
+    plugins: [react(), tailwindcss(), vibeDesign({ app: 'content-studio' }), studioApi()],
+    // le bundle embarque l'instantané des fiches (import.meta.glob) : il dépasse le seuil par défaut
+    build: { chunkSizeWarningLimit: 1500 },
     server: {
       port: 5180,
       strictPort: true,
@@ -47,6 +51,5 @@ export default defineConfig(({ mode }) => {
       // Autorise la lecture des .md du site (hors racine de cette app)
       fs: { allow: [repoRoot] },
     },
-    optimizeDeps: { exclude: ['lucide-react'] },
   };
 });

@@ -101,14 +101,8 @@ export const ProductEditorPage: React.FC<Props> = ({
 
   return (
     <EditorShell
-      title={
-        mode === 'edit'
-          ? `Modifier : ${initial.title}`
-          : mode === 'duplicate'
-          ? 'Nouveau produit (copie)'
-          : 'Nouveau produit'
-      }
-      subtitle={draft.title || 'Sans titre'}
+      kicker={mode === 'edit' ? 'Modifier un produit' : mode === 'duplicate' ? 'Nouveau produit (copie)' : 'Nouveau produit'}
+      title={draft.title || 'Sans titre'}
       path={editor.path}
       markdown={editor.markdown}
       errors={editor.errors}
@@ -119,7 +113,7 @@ export const ProductEditorPage: React.FC<Props> = ({
     >
       <Card>
         <SectionTitle icon={<Package size={15} />}>Identité</SectionTitle>
-        <div className="space-y-5 p-5">
+        <div className="space-y-5 p-4 sm:p-5">
           <Field label="Nom du produit" required>
             <Input
               value={draft.title}
@@ -140,7 +134,7 @@ export const ProductEditorPage: React.FC<Props> = ({
             <Input
               value={draft.slug}
               onChange={(e) => setSlug(e.target.value)}
-              className="font-mono text-xs"
+              className="num !text-xs"
               spellCheck={false}
             />
           </Field>
@@ -190,7 +184,7 @@ export const ProductEditorPage: React.FC<Props> = ({
 
       <Card>
         <SectionTitle icon={<Tags size={15} />}>Classement et compatibilité</SectionTitle>
-        <div className="space-y-5 p-5">
+        <div className="space-y-5 p-4 sm:p-5">
           <Field label="Tags" required hint="Type de produit, usage — alimente les filtres du site">
             <TagCombobox
               value={draft.tags}
@@ -220,7 +214,7 @@ export const ProductEditorPage: React.FC<Props> = ({
 
       <Card>
         <SectionTitle icon={<ShoppingCart size={15} />}>Achat</SectionTitle>
-        <div className="space-y-5 p-5">
+        <div className="space-y-5 p-4 sm:p-5">
           <Field
             label="Liens d'achat"
             hint="Le site route automatiquement Amazon, Domadoo, Geekbuying, Minix, Reolink, Bambu Lab et Meross vers un bouton dédié"
@@ -256,9 +250,9 @@ export const ProductEditorPage: React.FC<Props> = ({
             </Field>
           </div>
 
-          <div className="rounded-lg border border-slate-200 p-4">
+          <div className="rounded-lg border border-line p-4">
             <div className="flex items-center justify-between">
-              <span className="flex items-center gap-2 text-sm font-medium text-slate-700">
+              <span className="flex items-center gap-2 text-sm font-medium text-text">
                 <Ticket size={15} />
                 Code promo
               </span>
@@ -336,7 +330,7 @@ export const ProductEditorPage: React.FC<Props> = ({
 
       <Card>
         <SectionTitle icon={<ThumbsUp size={15} />}>Test</SectionTitle>
-        <div className="space-y-5 p-5">
+        <div className="space-y-5 p-4 sm:p-5">
           <VideoCodeField
             value={draft.videoCode}
             onChange={(code) => setField('videoCode', code)}
@@ -345,7 +339,7 @@ export const ProductEditorPage: React.FC<Props> = ({
             hint="Choisis la vidéo correspondante parmi celles du site"
           />
           {linkedVideo && (
-            <p className="-mt-2 text-xs text-slate-500">
+            <p className="-mt-2 text-xs text-muted">
               Liée à « {String(linkedVideo.frontmatter.title)} ».
             </p>
           )}
@@ -365,8 +359,8 @@ export const ProductEditorPage: React.FC<Props> = ({
                   onChange={(cons) => setField('cons', cons)}
                   placeholder="Cloud obligatoire"
                 />
-                <p className="flex items-center gap-1.5 pl-[26px] text-xs text-slate-400">
-                  <ThumbsDown size={12} />
+                <p className="flex items-center gap-1.5 pl-[26px] text-xs text-muted">
+                  <ThumbsDown size={12} className="text-bad" />
                   Affichés en rouge sur la fiche
                 </p>
               </div>
@@ -385,13 +379,13 @@ export const ProductEditorPage: React.FC<Props> = ({
 
       <Card>
         <SectionTitle icon={<FileText size={15} />}>Contenu additionnel</SectionTitle>
-        <div className="p-5">
+        <div className="p-4 sm:p-5">
           <Field label="Markdown" hint="Optionnel : liens, précisions, rappel du code promo">
             <Textarea
               value={draft.body}
               onChange={(e) => setField('body', e.target.value)}
               rows={8}
-              className="font-mono text-xs"
+              className="num !text-xs"
               spellCheck={false}
             />
           </Field>

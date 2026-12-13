@@ -1,9 +1,9 @@
 import React, { useState } from 'react';
-import { Check, Download, RefreshCw, Youtube } from 'lucide-react';
+import { Check, Download, RefreshCw, SquarePlay } from 'lucide-react';
 import type { ImportCandidate } from '../../domain/youtube/services/videoImport';
 import { formatSeconds } from '../../domain/youtube/services/videoImport';
 import { extractVideoCode, thumbnailUrl } from './VideoCodeField';
-import { Button, Card, Input, SectionTitle, Spinner } from './ui/primitives';
+import { Button, Card, Chip, IconButton, Input, SectionTitle, Spinner } from './ui/primitives';
 
 interface Props {
   candidates: ImportCandidate[];
@@ -64,8 +64,8 @@ const CodeImport: React.FC<Pick<Props, 'onPick' | 'onFetchCode'>> = ({ onPick, o
   };
 
   return (
-    <form onSubmit={submit} className="border-t border-slate-100 px-5 py-3">
-      <p className="mb-2 text-xs text-slate-500">
+    <form onSubmit={submit} className="border-t border-line-soft px-4 py-3 sm:px-5">
+      <p className="mb-2 text-xs text-muted">
         Vidéo absente de la liste ? Colle son code ou son lien.
       </p>
       <div className="flex gap-2">
@@ -77,16 +77,16 @@ const CodeImport: React.FC<Pick<Props, 'onPick' | 'onFetchCode'>> = ({ onPick, o
             setMissing([]);
           }}
           placeholder="dQw4w9WgXcQ ou https://youtu.be/…"
-          className="font-mono"
+          className="num"
         />
         <Button type="submit" variant="secondary" loading={loading} disabled={!value.trim() || loading}>
           {!loading && <Download size={15} />}
           Importer
         </Button>
       </div>
-      {error && <p className="mt-2 text-sm text-red-600">{error}</p>}
+      {error && <p className="mt-2 text-sm text-bad">{error}</p>}
       {missing.length > 0 && (
-        <p className="mt-2 text-sm text-amber-700">
+        <p className="mt-2 text-sm text-warn">
           Import partiel, YouTube n'a pas tout transmis : {missing.join(', ')} à compléter.
         </p>
       )}
@@ -111,19 +111,16 @@ export const RecentVideosPicker: React.FC<Props> = ({
   onFetchCode,
 }) => (
   <Card>
-    <div className="flex items-center justify-between border-b border-slate-100 pr-3">
-      <div className="flex-1 [&>h2]:border-0">
-        <SectionTitle icon={<Youtube size={15} />}>Importer depuis YouTube</SectionTitle>
-      </div>
-      <button
-        onClick={onReload}
-        disabled={loading}
-        className="rounded p-2 text-slate-400 hover:bg-slate-100 hover:text-slate-700 disabled:opacity-50"
-        title="Relire la chaîne"
-      >
-        <RefreshCw size={15} className={loading ? 'animate-spin' : undefined} />
-      </button>
-    </div>
+    <SectionTitle
+      icon={<SquarePlay size={15} />}
+      right={
+        <IconButton onClick={onReload} disabled={loading} title="Relire la chaîne" aria-label="Relire la chaîne">
+          <RefreshCw size={15} className={loading ? 'animate-spin' : undefined} />
+        </IconButton>
+      }
+    >
+      Importer depuis YouTube
+    </SectionTitle>
 
     <div className="p-3">
       {loading ? (
@@ -131,9 +128,9 @@ export const RecentVideosPicker: React.FC<Props> = ({
           <Spinner label="Lecture de la chaîne YouTube…" />
         </div>
       ) : error ? (
-        <p className="px-2 py-3 text-sm text-red-600">{error}</p>
+        <p className="px-2 py-3 text-sm text-bad">{error}</p>
       ) : candidates.length === 0 ? (
-        <p className="px-2 py-3 text-sm text-slate-500">
+        <p className="px-2 py-3 text-sm text-muted">
           Aucune vidéo longue parmi les dernières publications de la chaîne.
         </p>
       ) : (
@@ -149,9 +146,9 @@ export const RecentVideosPicker: React.FC<Props> = ({
                   disabled={hasCard}
                   className={`flex w-full items-center gap-3 rounded-lg border p-2 text-left transition ${
                     isSelected
-                      ? 'border-brand bg-brand/5'
-                      : 'border-slate-200 hover:border-brand/50 hover:bg-slate-50'
-                  } disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:border-slate-200 disabled:hover:bg-transparent`}
+                      ? 'border-hud bg-hud/10 shadow-[0_0_14px_-6px_var(--hud)]'
+                      : 'border-line hover:border-hud/50 hover:bg-panel-2'
+                  } disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:border-line disabled:hover:bg-transparent`}
                 >
                   <img
                     src={thumbnailUrl(video.code, 'mq')}
@@ -160,14 +157,14 @@ export const RecentVideosPicker: React.FC<Props> = ({
                     className="h-12 w-[85px] shrink-0 rounded object-cover"
                   />
                   <span className="min-w-0 flex-1">
-                    <span className="line-clamp-2 text-sm font-medium text-slate-800">{video.title}</span>
-                    <span className="mt-0.5 flex flex-wrap items-center gap-x-2 text-xs text-slate-500">
+                    <span className="line-clamp-2 text-sm font-medium text-text">{video.title}</span>
+                    <span className="num mt-0.5 flex flex-wrap items-center gap-x-2 text-xs text-muted">
                       <span>{formatDate(video.publishedAt)}</span>
                       {video.durationSeconds !== null && <span>· {formatSeconds(video.durationSeconds)}</span>}
-                      {hasCard && <span className="chip bg-slate-100 text-slate-600">Fiche existante</span>}
+                      {hasCard && <Chip>Fiche existante</Chip>}
                     </span>
                   </span>
-                  {isSelected && <Check size={16} className="shrink-0 text-brand" />}
+                  {isSelected && <Check size={16} className="shrink-0 text-hud" />}
                 </button>
               </li>
             );

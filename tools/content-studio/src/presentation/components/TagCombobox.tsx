@@ -75,12 +75,12 @@ export const TagCombobox: React.FC<Props> = ({
   return (
     <div ref={containerRef} className="relative">
       <div
-        className="flex min-h-[42px] flex-wrap items-center gap-1.5 rounded-lg border border-slate-300 bg-white px-2 py-1.5
-                   focus-within:border-brand focus-within:ring-2 focus-within:ring-brand/20"
+        className="flex min-h-[40px] flex-wrap items-center gap-1.5 rounded-md border border-line bg-panel-2 px-2 py-1.5
+                   focus-within:border-hud focus-within:shadow-[0_0_0_3px_color-mix(in_srgb,var(--hud)_15%,transparent)]"
         onClick={() => inputRef.current?.focus()}
       >
         {value.map((tag) => (
-          <span key={tag} className="chip bg-brand-light text-brand-dark">
+          <span key={tag} className="chip border-hud/40 bg-hud/10 text-hud">
             {tag}
             <button
               type="button"
@@ -88,7 +88,7 @@ export const TagCombobox: React.FC<Props> = ({
                 e.stopPropagation();
                 remove(tag);
               }}
-              className="rounded-full p-0.5 hover:bg-brand/20"
+              className="rounded-full p-0.5 hover:bg-hud/20"
               aria-label={`Retirer ${tag}`}
             >
               <X size={12} />
@@ -107,12 +107,12 @@ export const TagCombobox: React.FC<Props> = ({
           onBlur={() => window.setTimeout(() => setOpen(false), 120)}
           onKeyDown={onKeyDown}
           placeholder={value.length ? '' : placeholder}
-          className="min-w-[120px] flex-1 border-0 bg-transparent px-1 py-0.5 text-sm outline-none placeholder:text-slate-400"
+          className="min-w-[120px] flex-1 !border-0 !bg-transparent !px-1 !py-0.5 text-sm !shadow-none outline-none"
         />
       </div>
 
       {open && options.length > 0 && (
-        <ul className="scroll-thin absolute z-30 mt-1 max-h-60 w-full overflow-auto rounded-lg border border-slate-200 bg-white py-1 shadow-lg">
+        <ul className="scroll-thin absolute z-30 mt-1 max-h-60 w-full overflow-auto rounded-md border border-line bg-overlay py-1 shadow-[0_16px_40px_-16px_var(--shadow)]">
           {options.map((option, index) => {
             const isCreate = option.startsWith('__create__');
             const label = isCreate ? option.slice(10) : option;
@@ -124,12 +124,12 @@ export const TagCombobox: React.FC<Props> = ({
                   onMouseEnter={() => setHighlight(index)}
                   onClick={() => add(label)}
                   className={`flex w-full items-center gap-2 px-3 py-1.5 text-left text-sm ${
-                    index === highlight ? 'bg-brand-light text-brand-dark' : 'text-slate-700'
+                    index === highlight ? 'bg-hud/10 text-hud' : 'text-text/85'
                   }`}
                 >
                   {isCreate && <Plus size={13} className="shrink-0" />}
                   <span className="truncate">{label}</span>
-                  {isCreate && <span className="ml-auto text-xs text-slate-400">nouvelle valeur</span>}
+                  {isCreate && <span className="label ml-auto !text-[9px]">nouvelle valeur</span>}
                 </button>
               </li>
             );

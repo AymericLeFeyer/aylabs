@@ -61,13 +61,13 @@ export const ImageField: React.FC<{
         />
       </Field>
 
-      <div className="flex h-[86px] w-[130px] shrink-0 items-center justify-center overflow-hidden rounded-lg border border-dashed border-slate-300 bg-slate-50 sm:mt-6">
+      <div className="flex h-[86px] w-[130px] shrink-0 items-center justify-center overflow-hidden rounded-lg border border-dashed border-line bg-panel-2 sm:mt-6">
         {status === 'ok' ? (
-          <img src={value} alt="Aperçu" className="h-full w-full object-contain" />
+          <img src={value} alt="Aperçu" className="h-full w-full bg-white object-contain" />
         ) : status === 'loading' ? (
-          <Loader2 size={18} className="animate-spin text-slate-400" />
+          <Loader2 size={18} className="animate-spin text-hud" />
         ) : (
-          <ImageOff size={18} className="text-slate-300" />
+          <ImageOff size={18} className="text-faint" />
         )}
       </div>
     </div>

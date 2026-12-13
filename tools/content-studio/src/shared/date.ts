@@ -72,3 +72,22 @@ export const normalizeDuration = (raw: string): string => {
     .map((p, i) => (i === 0 ? String(Number(p)) : p.padStart(2, '0')))
     .join(':');
 };
+
+/**
+ * Instant de mise en ligne d'une fiche (date + heure, minuit sans heure), dans le
+ * fuseau du navigateur comme `isScheduled`. `NaN` si la date est illisible.
+ */
+export const releaseTime = (pubDate: string, pubTime = ''): number => {
+  const iso = toIsoDate(pubDate);
+  if (!iso) return Number.NaN;
+  const [y, m, d] = iso.split('-').map(Number);
+  const time = normalizeTime(pubTime);
+  return new Date(y, m - 1, d, time ? Number(time.slice(0, 2)) : 0, time ? Number(time.slice(3, 5)) : 0).getTime();
+};
+
+/** Durée "mm:ss" ou "h:mm:ss" en secondes, `null` si illisible. */
+export const durationSeconds = (raw: string): number | null => {
+  const parts = raw.trim().split(':').map(Number);
+  if (parts.length < 2 || parts.some((p) => !Number.isFinite(p))) return null;
+  return parts.reduce((total, part) => total * 60 + part, 0);
+};

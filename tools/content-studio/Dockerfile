@@ -9,7 +9,6 @@ COPY tools/content-studio/package.json tools/content-studio/package-lock.json ./
 RUN npm ci
 
 COPY tools/content-studio/tsconfig*.json tools/content-studio/vite.config.ts ./
-COPY tools/content-studio/tailwind.config.js tools/content-studio/postcss.config.js ./
 COPY tools/content-studio/index.html ./
 COPY tools/content-studio/public ./public
 COPY tools/content-studio/server ./server

@@ -40,14 +40,20 @@ export const useCatalog = (pending: PendingChange[]) => {
   const [catalog, setCatalog] = useState<Catalog>(() => loader.local());
   const [syncing, setSyncing] = useState(false);
   const [syncError, setSyncError] = useState<string | null>(null);
+  const [syncedAt, setSyncedAt] = useState<number | null>(null);
 
-  const sync = useCallback(async () => {
+  /** Relit GitHub ; renvoie le message d'erreur s'il y en a un (l'état est mis à jour dans tous les cas). */
+  const sync = useCallback(async (): Promise<string | null> => {
     setSyncing(true);
     setSyncError(null);
     try {
       setCatalog(await loader.synced());
+      setSyncedAt(Date.now());
+      return null;
     } catch (e) {
-      setSyncError(e instanceof Error ? e.message : 'Synchronisation impossible');
+      const message = e instanceof Error ? e.message : 'Synchronisation impossible';
+      setSyncError(message);
+      return message;
     } finally {
       setSyncing(false);
     }
@@ -81,6 +87,7 @@ export const useCatalog = (pending: PendingChange[]) => {
     slugs,
     syncing,
     syncError,
+    syncedAt,
     sync,
     repository,
   };

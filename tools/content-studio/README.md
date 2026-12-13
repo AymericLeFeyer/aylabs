@@ -1,11 +1,64 @@
 # AyLabs Content Studio
 
+[![Vibe Design](https://img.shields.io/badge/Vibe%20Design-1.5.2-0ea5e9)](https://github.com/AymericLeFeyer/vibe-design)
+
 Outil de gestion du contenu du site : création, édition et duplication des fiches
-**vidéos** et **produits**. « Enregistrer » met la fiche **en attente** ; le bouton
-**N en attente** de la barre du haut commite toutes les modifications d'un coup sur
-`main` — un seul commit, donc un seul déploiement du site.
+**vidéos** et **produits**. « Enregistrer » met la fiche **en attente** ; la page
+**En attente** (menu de gauche, ou l'icône de commit en haut sur téléphone) commite
+toutes les modifications d'un coup sur `main` — un seul commit, donc un seul
+déploiement du site.
 
 > Les tutoriels ne sont pas gérés par cet outil.
+
+## Interface
+
+React 19, react-router, TanStack Query, Tailwind 4 et **Vibe Design** (le design system
+commun des apps : thème « salle de contrôle », sombre et clair). Architecture inchangée :
+`domain/` (règles pures), `application/` (cas d'usage), `infrastructure/` (GitHub, YouTube,
+localStorage), `presentation/` (pages, composants, hooks). Couleurs de données propres au
+Studio dans `src/index.css` : vidéos (bleu), produits (vert d'eau), audience (rose),
+modifications en attente (orange).
+
+| Route | Page |
+|---|---|
+| `/` | **Centre de contrôle** |
+| `/videos`, `/produits` | listes des fiches (recherche, filtres `?filtre=en-ligne\|bientot\|en-attente\|a-completer`) |
+| `/videos/nouvelle`, `/videos/<slug>`, `/videos/<slug>/copie` | éditeur vidéo (création, édition, duplication) ; idem `/produits/nouveau`… |
+| `/en-attente` | modifications en attente et commit groupé |
+| `/masquees` | vidéos masquées des statistiques du Media Kit |
+
+⌘S / Ctrl+S enregistre la fiche ouverte.
+
+### Centre de contrôle
+
+- **Banc de montage** (le scan) : un moniteur de programme montre la prochaine vidéo
+  programmée, sinon la dernière sortie ; dessous, une timeline de montage sur environ
+  trois mois. Piste **V1** : une fiche vidéo par sortie (en pointillés à droite de la tête
+  de lecture : programmées « Bientôt ») ; **A1** : les vues YouTube de chaque vidéo en
+  forme d'onde ; **P1** : un losange par test produit, relié à la vidéo du test. Drapeaux
+  orange : fiches en attente de commit ; point jaune : fiche incomplète. Les étiquettes
+  (Publiées, À l'antenne, Bientôt, Audience, Produits, À compléter, En attente) s'allument
+  au survol et ouvrent le détail au clic ; un clic sur un clip ouvre la fiche.
+- **En bref** : rythme de publication, vidéos programmées, audience, fiches à compléter,
+  catalogue produits (codes promo expirés), modifications en attente.
+- **Indices** (0–100, le calcul s'affiche au clic) :
+  - *Régularité* : part des 12 dernières semaines glissantes avec au moins une sortie ;
+  - *Complétude* : moyenne, sur toutes les fiches, des critères remplis (vidéo : code
+    YouTube valide, description ≥ 80 caractères, tag, durée ; produit : image,
+    description, vidéo du test liée, lien d'achat reconnu, points positifs et négatifs,
+    verdict) ;
+  - *Élan* : 50 × moyenne des vues des 5 dernières vidéos (sorties depuis 7 jours au
+    moins) ÷ médiane du fichier de stats, mêmes vidéos que le Media Kit.
+- Tendances : sorties par semaine, vues des dernières vidéos, chaîne, produits testés
+  depuis moins d'un an.
+
+Les chiffres YouTube viennent de `public/youtube-stats.json` (lu via le relais GitHub) ;
+la date du dernier relevé est celle du dernier commit de ce fichier (`GET commits?path=`,
+lecture seule déjà permise par le relais). Aucune route serveur n'a été ajoutée.
+
+Le favicon `public/logo.svg` (clap et page) est servi sans authentification à
+`/logo.svg`, comme tous les fichiers statiques ; `apple-touch-icon.png` en est le rendu
+180 × 180.
 
 ## Démarrer en local
 
@@ -105,12 +158,12 @@ dans le corps du message.
 
 ## Vidéos masquées (statistiques du Media Kit)
 
-Le bouton **Vidéos masquées** de la barre du haut ouvre la banlist des
+La page **Vidéos masquées** (menu de gauche, « Plus » sur téléphone) ouvre la banlist des
 statistiques. Elle sert à écarter des Shorts, des rediffusions de live ou toute
 vidéo qui fausserait la moyenne affichée sur le Media Kit du site.
 
-- La liste montre les vidéos de `public/youtube-stats.json` (les 15 dernières,
-  alimentées par n8n), miniature et vues à l'appui.
+- La liste montre les vidéos de `public/youtube-stats.json` (les 50 dernières,
+  alimentées par aylabs-fetcher), miniature et vues à l'appui.
 - Cocher une vidéo la masque ; le panneau de droite recalcule aussitôt ce que le
   site affichera. **Enregistrer** met la banlist en attente, avec le reste.
 - Le site retire les vidéos cochées, puis garde les **10 plus récentes** de ce

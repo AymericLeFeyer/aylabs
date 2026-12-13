@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from 'react';
-import { Search, Youtube } from 'lucide-react';
+import { Search, SquarePlay } from 'lucide-react';
 import type { ContentFile } from '../../domain/content/entities/ContentItem';
 import { formatFr } from '../../shared/date';
 import { Button, Field, Input, Modal } from './ui/primitives';
@@ -77,16 +77,16 @@ export const VideoCodeField: React.FC<Props> = ({
             onChange={(e) => handleChange(e.target.value)}
             placeholder="XMsyoy2Ketw"
             spellCheck={false}
-            className="font-mono"
+            className="num"
           />
           <Button type="button" variant="secondary" onClick={() => setPickerOpen(true)} className="shrink-0">
-            <Youtube size={15} className="text-red-500" />
+            <SquarePlay size={15} />
             Parcourir
           </Button>
         </div>
       </Field>
 
-      <div className="flex h-[86px] w-[130px] shrink-0 items-center justify-center overflow-hidden rounded-lg border border-dashed border-slate-300 bg-slate-50 sm:mt-6">
+      <div className="flex h-[86px] w-[130px] shrink-0 items-center justify-center overflow-hidden rounded-lg border border-dashed border-line bg-panel-2 sm:mt-6">
         {value && YOUTUBE_ID.test(value) && !thumbError ? (
           <a href={`https://youtu.be/${value}`} target="_blank" rel="noreferrer" title="Ouvrir sur YouTube">
             <img
@@ -97,7 +97,7 @@ export const VideoCodeField: React.FC<Props> = ({
             />
           </a>
         ) : (
-          <Youtube size={20} className="text-slate-300" />
+          <SquarePlay size={20} className="text-faint" />
         )}
       </div>
 
@@ -107,19 +107,19 @@ export const VideoCodeField: React.FC<Props> = ({
         title={`Choisir parmi les ${videos.length} vidéos du site`}
         width="max-w-3xl"
       >
-        <div className="border-b border-slate-100 p-4">
+        <div className="border-b border-line-soft p-4">
           <div className="relative">
-            <Search size={16} className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" />
+            <Search size={15} className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-faint" />
             <Input
               autoFocus
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Rechercher un titre, un tag..."
-              className="pl-9"
+              className="!pl-9"
             />
           </div>
         </div>
-        <ul className="scroll-thin max-h-[55vh] divide-y divide-slate-100 overflow-auto">
+        <ul className="scroll-thin max-h-[55vh] divide-y divide-line-soft overflow-auto">
           {results.map((video) => {
             const code = String(video.frontmatter.code ?? '');
             return (
@@ -131,29 +131,29 @@ export const VideoCodeField: React.FC<Props> = ({
                     setThumbError(false);
                     setPickerOpen(false);
                   }}
-                  className="flex w-full items-center gap-3 px-4 py-2.5 text-left hover:bg-slate-50"
+                  className="flex w-full items-center gap-3 px-4 py-2.5 text-left hover:bg-panel-2"
                 >
                   <img
                     src={thumbnailUrl(code, 'mq')}
                     alt=""
                     loading="lazy"
-                    className="h-12 w-[85px] shrink-0 rounded bg-slate-200 object-cover"
+                    className="h-12 w-[85px] shrink-0 rounded bg-panel-2 object-cover"
                   />
                   <span className="min-w-0 flex-1">
-                    <span className="block truncate text-sm font-medium text-slate-800">
+                    <span className="block truncate text-sm font-medium text-text">
                       {String(video.frontmatter.title ?? video.slug)}
                     </span>
-                    <span className="block text-xs text-slate-500">
+                    <span className="num block text-xs text-muted">
                       {formatFr(String(video.frontmatter.pubDate ?? ''))} · {String(video.frontmatter.duration ?? '')}
                     </span>
                   </span>
-                  <code className="shrink-0 rounded bg-slate-100 px-2 py-1 text-xs text-slate-500">{code}</code>
+                  <code className="num hidden shrink-0 rounded bg-panel-2 px-2 py-1 text-xs text-muted sm:block">{code}</code>
                 </button>
               </li>
             );
           })}
           {results.length === 0 && (
-            <li className="px-4 py-8 text-center text-sm text-slate-500">Aucune vidéo ne correspond</li>
+            <li className="px-4 py-8 text-center text-sm text-muted">Aucune vidéo ne correspond</li>
           )}
         </ul>
       </Modal>

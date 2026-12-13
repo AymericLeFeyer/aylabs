@@ -1,4 +1,4 @@
-import type { ChannelVideo, HiddenVideo } from '../entities/ChannelVideo';
+import type { ChannelStats, ChannelVideo, HiddenVideo } from '../entities/ChannelVideo';
 
 /** Fenêtre utilisée par le site pour ses moyennes, une fois la banlist appliquée. */
 export const STATS_WINDOW = 10;
@@ -20,6 +20,18 @@ export const parseChannelVideos = (raw: string): ChannelVideo[] => {
     .sort(
       (a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime()
     );
+};
+
+/** Chiffres de la chaîne (`stats`), `null` si le fichier n'en a pas. */
+export const parseChannelStats = (raw: string): ChannelStats | null => {
+  const data = JSON.parse(raw) as { stats?: Partial<ChannelStats> };
+  const s = data.stats;
+  if (!s || typeof s !== 'object') return null;
+  return {
+    subscriberCount: Number(s.subscriberCount) || 0,
+    viewCount: Number(s.viewCount) || 0,
+    videoCount: Number(s.videoCount) || 0,
+  };
 };
 
 export const parseHiddenVideos = (raw: string): HiddenVideo[] => {

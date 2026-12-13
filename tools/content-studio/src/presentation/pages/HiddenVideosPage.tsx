@@ -1,25 +1,17 @@
-import React from 'react';
-import { ArrowLeft, Check, Eye, EyeOff, FileQuestion, RefreshCw, Save } from 'lucide-react';
+import { useCallback } from 'react';
+import { Check, Eye, EyeOff, FileQuestion, RefreshCw, Save } from 'lucide-react';
+import { toast } from 'sonner';
+import { Empty, HudStat, PageHeader, cx, fmt } from 'vibe-design';
 import type { PendingChange } from '../../domain/changes/entities/PendingChange';
-import { formatFr } from '../../shared/date';
-import { useHiddenVideos } from '../hooks/useHiddenVideos';
 import { STATS_WINDOW } from '../../domain/stats/services/hiddenVideos';
-import { Button, Card, SectionTitle, Spinner } from '../components/ui/primitives';
-
-interface Props {
-  onBack: () => void;
-  /** Codes YouTube des fiches du dépôt : sans fiche, la vidéo ne compte pas. */
-  knownCodes: Set<string>;
-  /** Banlist enregistrée mais pas encore commitée, s'il y en a une. */
-  pending?: PendingChange;
-  onStage: (change: PendingChange) => void;
-}
-
-const formatCount = (value: number) =>
-  new Intl.NumberFormat('fr-FR').format(value);
+import { STATS_FILES } from '../../shared/config';
+import { formatFr } from '../../shared/date';
+import { Banner, Button, Card, Chip, SectionTitle, Spinner } from '../components/ui/primitives';
+import { useStudio } from '../context/StudioContext';
+import { useHiddenVideos } from '../hooks/useHiddenVideos';
 
 /** PT12M34S -> 12:34 ; les durées viennent de l'API YouTube au format ISO 8601. */
-const formatDuration = (iso: string): string => {
+export const formatIsoDuration = (iso: string): string => {
   const match = /PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?/.exec(iso ?? '');
   if (!match) return '';
   const [, h, m, s] = match;
@@ -31,156 +23,114 @@ const formatDuration = (iso: string): string => {
   return hours ? `${hours}:${mm}:${ss}` : `${mm}:${ss}`;
 };
 
-export const HiddenVideosPage: React.FC<Props> = ({ onBack, knownCodes, pending, onStage }) => {
-  const {
-    videos,
-    hiddenCodes,
-    retained,
-    preview,
-    loading,
-    saving,
-    error,
-    savedAt,
-    toggle,
-    save,
-    reload,
-  } = useHiddenVideos(knownCodes, pending, onStage);
+/** Banlist des statistiques du Media Kit : cocher une vidéo l'écarte des moyennes affichées par le site. */
+export function HiddenVideosPage() {
+  const { knownCodes, pending } = useStudio();
+  const { stage } = pending;
+  const onStage = useCallback(
+    (change: PendingChange) => {
+      stage(change);
+      toast.success('Banlist enregistrée', { description: 'En attente de commit, avec le reste.' });
+    },
+    [stage]
+  );
+  const { videos, hiddenCodes, retained, preview, loading, saving, error, savedAt, toggle, save, reload } = useHiddenVideos(
+    knownCodes,
+    pending.byPath(STATS_FILES.hidden),
+    onStage
+  );
 
   const retainedCodes = new Set(retained.map((video) => video.id));
   const withoutCard = videos.filter((video) => !knownCodes.has(video.id)).length;
 
   return (
-    <div className="mx-auto max-w-6xl px-6 py-8">
-      <header className="mb-6 flex flex-wrap items-end justify-between gap-4">
-        <div>
-          <Button variant="ghost" onClick={onBack} className="-ml-2 mb-2">
-            <ArrowLeft size={15} />
-            Retour
-          </Button>
-          <h1 className="text-xl font-semibold text-slate-800">Vidéos masquées</h1>
-          <p className="mt-1 max-w-2xl text-sm text-slate-500">
-            Seules les vidéos qui ont une fiche sur le site entrent dans les
-            statistiques du Media Kit — les shorts et les lives sans fiche en sont
-            écartés d'office. Les vidéos cochées sont exclues en plus, et le site
-            garde les {STATS_WINDOW} plus récentes de ce qui reste.
-          </p>
-        </div>
+    <div className="space-y-4">
+      <PageHeader
+        kicker="Statistiques du Media Kit"
+        title="Vidéos masquées"
+        right={
+          <>
+            <Button variant="secondary" onClick={() => void reload()} disabled={loading || saving}>
+              <RefreshCw size={15} className={loading ? 'animate-spin' : undefined} />
+              Recharger
+            </Button>
+            <Button onClick={() => void save()} loading={saving} disabled={loading}>
+              <Save size={15} />
+              Enregistrer
+            </Button>
+          </>
+        }
+      />
+      <p className="max-w-3xl text-sm text-muted">
+        Seules les vidéos qui ont une fiche sur le site entrent dans les statistiques du Media Kit : les shorts et les lives sans fiche en sont écartés d’office. Les
+        vidéos cochées sont exclues en plus, et le site garde les {STATS_WINDOW} plus récentes de ce qui reste.
+      </p>
 
-        <div className="flex items-center gap-2">
-          <Button variant="secondary" onClick={reload} disabled={loading || saving}>
-            <RefreshCw size={15} className={loading ? 'animate-spin' : undefined} />
-            Recharger
-          </Button>
-          <Button onClick={save} loading={saving} disabled={loading}>
-            <Save size={15} />
-            Enregistrer
-          </Button>
-        </div>
-      </header>
-
-      {error && (
-        <div className="mb-4 rounded-lg border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700">
-          {error}
-        </div>
-      )}
+      {error && <Banner tone="bad">{error}</Banner>}
 
       {savedAt && !error && (
-        <div className="mb-4 flex items-center gap-2 rounded-lg border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm text-emerald-700">
-          <Check size={15} />
-          Banlist enregistrée à {savedAt.toLocaleTimeString('fr-FR')}, en attente de
-          commit. Le site en tiendra compte à la prochaine image publiée.
-        </div>
+        <Banner tone="good" icon={<Check size={15} />}>
+          Banlist enregistrée à {savedAt.toLocaleTimeString('fr-FR')}, en attente de commit. Le site en tiendra compte à la prochaine image publiée.
+        </Banner>
       )}
 
       {loading ? (
         <Spinner label="Lecture de youtube-stats.json…" />
       ) : videos.length === 0 ? (
-        <Card className="p-6 text-sm text-slate-500">
-          Aucune vidéo dans <code>public/youtube-stats.json</code>. Le workflow n8n
-          ne l'a peut-être pas encore alimenté.
-        </Card>
+        <Empty>
+          Aucune vidéo dans <code className="num mx-1">public/youtube-stats.json</code> : aylabs-fetcher ne l’a peut-être pas encore alimenté.
+        </Empty>
       ) : (
-        <div className="grid gap-6 lg:grid-cols-[2fr,1fr]">
+        <div className="grid items-start gap-4 lg:grid-cols-[2fr_1fr] [&>*]:min-w-0">
           <Card>
-            <SectionTitle icon={<EyeOff size={15} />}>
-              {videos.length} dernières vidéos
-            </SectionTitle>
-            <ul className="divide-y divide-slate-100">
+            <SectionTitle icon={<EyeOff size={15} />}>{videos.length} dernières vidéos</SectionTitle>
+            <ul className="divide-y divide-line-soft">
               {videos.map((video) => {
                 const hasCard = knownCodes.has(video.id);
                 const isHidden = hiddenCodes.has(video.id);
                 const isRetained = retainedCodes.has(video.id);
                 const isOut = isHidden || !hasCard;
                 return (
-                  <li
-                    key={video.id}
-                    className={`flex items-center gap-3 px-5 py-3 ${
-                      isOut ? 'bg-slate-50' : ''
-                    }`}
-                  >
+                  <li key={video.id} className={cx('flex items-center gap-3 px-3 py-2.5 sm:px-4', isOut && 'bg-panel-2/50')}>
                     <input
                       type="checkbox"
                       id={`hide-${video.id}`}
                       checked={isHidden}
                       onChange={() => toggle(video.id, video.title)}
-                      /* Sans fiche, la vidéo est déjà écartée — mais on laisse
-                         décocher une vieille entrée de banlist. */
+                      /* Sans fiche, la vidéo est déjà écartée — mais on laisse décocher une vieille entrée de banlist. */
                       disabled={!hasCard && !isHidden}
-                      className="h-4 w-4 shrink-0 accent-brand disabled:opacity-40"
-                      title={
-                        hasCard
-                          ? undefined
-                          : 'Déjà écartée : aucune fiche ne porte ce code YouTube'
-                      }
+                      className="!h-4 !w-4 shrink-0 !p-0 accent-[var(--hud)] disabled:opacity-40"
+                      title={hasCard ? undefined : 'Déjà écartée : aucune fiche ne porte ce code YouTube'}
                     />
                     <img
                       src={`https://img.youtube.com/vi/${video.id}/mqdefault.jpg`}
                       alt=""
-                      className={`h-10 w-[70px] shrink-0 rounded object-cover ${
-                        isOut ? 'opacity-40 grayscale' : ''
-                      }`}
+                      loading="lazy"
+                      className={cx('h-10 w-[70px] shrink-0 rounded object-cover', isOut && 'opacity-40 grayscale')}
                     />
-                    <label
-                      htmlFor={`hide-${video.id}`}
-                      className="min-w-0 flex-1 cursor-pointer"
-                    >
-                      <span
-                        className={`block truncate text-sm ${
-                          isOut
-                            ? 'text-slate-400 line-through'
-                            : 'font-medium text-slate-800'
-                        }`}
-                      >
-                        {video.title}
-                      </span>
-                      <span className="mt-0.5 flex flex-wrap gap-x-3 text-xs text-slate-500">
+                    <label htmlFor={`hide-${video.id}`} className="min-w-0 flex-1 cursor-pointer">
+                      <span className={cx('block truncate text-sm', isOut ? 'text-faint line-through' : 'font-medium text-text')}>{video.title}</span>
+                      <span className="num mt-0.5 flex flex-wrap gap-x-3 text-xs text-muted">
                         <span>{formatFr(video.publishedAt.slice(0, 10))}</span>
-                        <span>{formatDuration(video.duration)}</span>
-                        <span>{formatCount(video.viewCount)} vues</span>
+                        <span>{formatIsoDuration(video.duration)}</span>
+                        <span>{fmt(video.viewCount)} vues</span>
                       </span>
                     </label>
 
                     {!hasCard ? (
-                      <span
-                        className="flex shrink-0 items-center gap-1 rounded-full bg-amber-100 px-2.5 py-1 text-xs font-medium text-amber-700"
-                        title="Aucune fiche dans src/content/videos avec ce code YouTube"
-                      >
-                        <FileQuestion size={12} />
+                      <Chip color="var(--warn)" title="Aucune fiche dans src/content/videos avec ce code YouTube">
+                        <FileQuestion size={11} />
                         sans fiche
-                      </span>
+                      </Chip>
                     ) : isHidden ? (
-                      <span className="shrink-0 rounded-full bg-slate-200 px-2.5 py-1 text-xs font-medium text-slate-600">
-                        masquée
-                      </span>
+                      <Chip>masquée</Chip>
                     ) : isRetained ? (
-                      <span className="flex shrink-0 items-center gap-1 rounded-full bg-brand/10 px-2.5 py-1 text-xs font-medium text-brand">
-                        <Eye size={12} />
+                      <Chip color="var(--hud)">
+                        <Eye size={11} />
                         comptée
-                      </span>
+                      </Chip>
                     ) : (
-                      <span className="shrink-0 px-2.5 py-1 text-xs text-slate-400">
-                        hors fenêtre
-                      </span>
+                      <span className="label shrink-0 !text-[9px]">hors fenêtre</span>
                     )}
                   </li>
                 );
@@ -188,44 +138,24 @@ export const HiddenVideosPage: React.FC<Props> = ({ onBack, knownCodes, pending,
             </ul>
           </Card>
 
-          <Card className="h-fit">
+          <Card className="lg:sticky lg:top-8">
             <SectionTitle icon={<Eye size={15} />}>Ce que verra le site</SectionTitle>
-            <dl className="space-y-4 px-5 py-4">
-              <div>
-                <dt className="text-xs text-slate-500">Vidéos comptées</dt>
-                <dd className="text-2xl font-semibold text-slate-800">
-                  {retained.length}
-                  <span className="ml-1 text-sm font-normal text-slate-400">
-                    sur {videos.length}
-                  </span>
-                </dd>
-              </div>
-              <div>
-                <dt className="text-xs text-slate-500">Vues moyennes par vidéo</dt>
-                <dd className="text-2xl font-semibold text-slate-800">
-                  {formatCount(preview.averageViews)}
-                </dd>
-              </div>
-              <div>
-                <dt className="text-xs text-slate-500">Taux d'engagement</dt>
-                <dd className="text-2xl font-semibold text-slate-800">
-                  {preview.engagementRate} %
-                </dd>
-              </div>
-            </dl>
-            <p className="border-t border-slate-100 px-5 py-3 text-xs text-slate-500">
+            <div className="grid grid-cols-3 gap-3 px-4 py-4 sm:px-5 lg:grid-cols-1">
+              <HudStat label="Vidéos comptées" value={<>{retained.length}<span className="ml-1 text-sm font-normal text-muted">/ {videos.length}</span></>} color="var(--hud)" />
+              <HudStat label="Vues moyennes" value={fmt(preview.averageViews)} color="var(--c-audience)" />
+              <HudStat label="Engagement" value={`${fmt(preview.engagementRate, 1)} %`} />
+            </div>
+            <p className="border-t border-line-soft px-4 py-3 text-xs text-muted sm:px-5">
               {withoutCard > 0 && (
                 <>
-                  {withoutCard} vidéo{withoutCard > 1 ? 's' : ''} sans fiche
-                  {withoutCard > 1 ? ' sont écartées' : ' est écartée'} d'office.{' '}
+                  {withoutCard} vidéo{withoutCard > 1 ? 's' : ''} sans fiche {withoutCard > 1 ? 'sont écartées' : 'est écartée'} d’office.{' '}
                 </>
               )}
-              Aperçu calculé ici avec la même règle que le site. Les chiffres
-              publiés ne bougeront qu'après la prochaine construction de l'image.
+              Aperçu calculé ici avec la même règle que le site. Les chiffres publiés ne bougeront qu’après la prochaine construction de l’image.
             </p>
           </Card>
         </div>
       )}
     </div>
   );
-};
+}

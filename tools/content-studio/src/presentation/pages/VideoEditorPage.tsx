@@ -109,10 +109,8 @@ export const VideoEditorPage: React.FC<Props> = ({
 
   return (
     <EditorShell
-      title={
-        mode === 'edit' ? `Modifier : ${initial.title}` : mode === 'duplicate' ? 'Nouvelle vidéo (copie)' : 'Nouvelle vidéo'
-      }
-      subtitle={draft.title || 'Sans titre'}
+      kicker={mode === 'edit' ? 'Modifier une vidéo' : mode === 'duplicate' ? 'Nouvelle vidéo (copie)' : 'Nouvelle vidéo'}
+      title={draft.title || 'Sans titre'}
       path={editor.path}
       markdown={editor.markdown}
       errors={editor.errors}
@@ -135,7 +133,7 @@ export const VideoEditorPage: React.FC<Props> = ({
 
       <Card>
         <SectionTitle icon={<Video size={15} />}>Vidéo</SectionTitle>
-        <div className="space-y-5 p-5">
+        <div className="space-y-5 p-4 sm:p-5">
           <Field label="Titre" required hint="Repris tel quel sur la page vidéo et dans le SEO">
             <Input
               value={draft.title}
@@ -156,7 +154,7 @@ export const VideoEditorPage: React.FC<Props> = ({
             <Input
               value={draft.slug}
               onChange={(e) => setSlug(e.target.value)}
-              className="font-mono text-xs"
+              className="num !text-xs"
               spellCheck={false}
             />
           </Field>
@@ -180,7 +178,7 @@ export const VideoEditorPage: React.FC<Props> = ({
             }
           />
           {duplicateCode && (
-            <p className="-mt-2 text-xs text-amber-700">
+            <p className="-mt-2 text-xs text-warn">
               Ce code est déjà utilisé par la fiche « {String(duplicateCode.frontmatter.title)} ».
             </p>
           )}
@@ -209,7 +207,7 @@ export const VideoEditorPage: React.FC<Props> = ({
                 onChange={(e) => setField('duration', e.target.value)}
                 onBlur={handleDurationBlur}
                 placeholder="10:18"
-                className="font-mono"
+                className="num"
               />
             </Field>
           </div>
@@ -218,7 +216,7 @@ export const VideoEditorPage: React.FC<Props> = ({
 
       <Card>
         <SectionTitle icon={<Tags size={15} />}>Classement</SectionTitle>
-        <div className="p-5">
+        <div className="p-4 sm:p-5">
           <Field
             label="Tags"
             required
@@ -236,7 +234,7 @@ export const VideoEditorPage: React.FC<Props> = ({
 
       <Card>
         <SectionTitle icon={<FileText size={15} />}>Contenu de la page</SectionTitle>
-        <div className="p-5">
+        <div className="p-4 sm:p-5">
           <Field
             label="Markdown"
             hint="Optionnel : liens, chapitrage, configuration YAML... Rendu sous la vidéo."
@@ -245,7 +243,7 @@ export const VideoEditorPage: React.FC<Props> = ({
               value={draft.body}
               onChange={(e) => setField('body', e.target.value)}
               rows={12}
-              className="font-mono text-xs"
+              className="num !text-xs"
               spellCheck={false}
             />
           </Field>

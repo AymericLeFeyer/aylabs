@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { ChevronDown, ChevronUp, ExternalLink, Plus, Trash2 } from 'lucide-react';
 import { defaultGenericLabel, detectPlatform, isKnownPlatform, joinBuyLink, splitBuyLink } from '../../domain/content/services/buyLinks';
-import { Button, Input } from './ui/primitives';
+import { Button, Chip, Input } from './ui/primitives';
 
 interface Props {
   value: string[];
@@ -49,7 +49,7 @@ export const ListEditor: React.FC<Props> = ({
               type="button"
               onClick={() => move(index, -1)}
               disabled={index === 0}
-              className="rounded p-0.5 text-slate-300 hover:bg-slate-100 hover:text-slate-600 disabled:opacity-30"
+              className="rounded p-0.5 text-faint hover:bg-panel-2 hover:text-hud disabled:opacity-30"
               aria-label="Monter"
             >
               <ChevronUp size={13} />
@@ -58,7 +58,7 @@ export const ListEditor: React.FC<Props> = ({
               type="button"
               onClick={() => move(index, 1)}
               disabled={index === value.length - 1}
-              className="rounded p-0.5 text-slate-300 hover:bg-slate-100 hover:text-slate-600 disabled:opacity-30"
+              className="rounded p-0.5 text-faint hover:bg-panel-2 hover:text-hud disabled:opacity-30"
               aria-label="Descendre"
             >
               <ChevronDown size={13} />
@@ -74,7 +74,7 @@ export const ListEditor: React.FC<Props> = ({
           <button
             type="button"
             onClick={() => onChange(value.filter((_, i) => i !== index))}
-            className="mt-2 rounded p-1 text-slate-300 hover:bg-red-50 hover:text-red-600"
+            className="mt-2 rounded p-1 text-faint hover:bg-bad/10 hover:text-bad"
             aria-label="Supprimer"
           >
             <Trash2 size={14} />
@@ -117,22 +117,20 @@ const LinkRow: React.FC<{ item: string; onChange: (next: string) => void }> = ({
       />
       {url && (
         <div className="mt-1 flex flex-wrap items-center gap-2 text-xs">
-          <span className={`chip ${known ? 'bg-emerald-50 text-emerald-700' : 'bg-amber-50 text-amber-700'}`}>
-            {detectPlatform(url)}
-          </span>
+          <Chip color={known ? 'var(--good)' : 'var(--warn)'}>{detectPlatform(url)}</Chip>
           {!known && (
             <input
               value={label}
               onChange={(e) => onChange(joinBuyLink(url, e.target.value))}
               placeholder={`Label affiché (défaut : ${defaultGenericLabel(url)})`}
-              className="min-w-[200px] flex-1 rounded border border-amber-200 bg-amber-50/50 px-2 py-1 text-xs text-slate-700 placeholder:text-amber-600/60 focus:border-amber-400 focus:outline-none"
+              className="min-w-[200px] flex-1 !border-warn/40 !px-2 !py-1 text-xs"
             />
           )}
           <a
             href={url}
             target="_blank"
             rel="noreferrer"
-            className="ml-auto inline-flex items-center gap-1 text-slate-400 hover:text-brand"
+            className="ml-auto inline-flex items-center gap-1 text-muted hover:text-hud"
           >
             Tester <ExternalLink size={11} />
           </a>

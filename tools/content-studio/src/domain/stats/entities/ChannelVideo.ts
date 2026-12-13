@@ -26,3 +26,19 @@ export interface HiddenVideosFile {
   /** SHA du blob distant, requis pour réécrire le fichier. Absent s'il n'existe pas encore. */
   sha?: string;
 }
+
+/** Chiffres de la chaîne, tels que `aylabs-fetcher` les écrit dans `public/youtube-stats.json`. */
+export interface ChannelStats {
+  subscriberCount: number;
+  viewCount: number;
+  videoCount: number;
+}
+
+/** Instantané du fichier de stats : chaîne, vidéos récentes, banlist, date du dernier relevé. */
+export interface ChannelOverview {
+  stats: ChannelStats | null;
+  videos: ChannelVideo[];
+  hidden: HiddenVideo[];
+  /** Date (ms) du dernier commit de `youtube-stats.json`, `null` si inconnue. */
+  updatedAt: number | null;
+}
