@@ -14,6 +14,7 @@ import { HelmetProvider } from "react-helmet-async";
 import { Support } from "./pages/Support";
 import { Deals } from "./pages/Deals";
 import { Events } from "./pages/Events";
+import { Rankings } from "./pages/Rankings";
 import { SalonRobotik2026 } from "./pages/SalonRobotik2026";
 import { SalonRobotik2026Expo } from "./pages/SalonRobotik2026Expo";
 
@@ -35,6 +36,8 @@ function App() {
             <Route path="/reseaux" element={<Contact />} />
             <Route path="/deals" element={<Deals />} />
             <Route path="/support" element={<Support />} />
+            <Route path="/classements" element={<Rankings />} />
+            <Route path="/classements/:year" element={<Rankings />} />
             <Route path="/events" element={<Events />} />
             <Route path="/events/salon-robotik-2026" element={<SalonRobotik2026 />} />
             <Route path="/events/salon-robotik-2026/expo" element={<SalonRobotik2026Expo />} />

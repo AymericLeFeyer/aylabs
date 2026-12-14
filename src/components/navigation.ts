@@ -11,6 +11,7 @@ import {
   Clapperboard,
   ShoppingBag,
   CalendarDays,
+  Trophy,
   type LucideIcon,
 } from "lucide-react";
 import { SERVICES_URL } from "../utils/links";
@@ -77,6 +78,13 @@ export const navGroups: NavGroup[] = [
         to: "/deals",
         icon: ShoppingCart,
         match: ["/deals"],
+      },
+      {
+        label: "Classements",
+        hint: "Mes tier lists annuelles",
+        to: "/classements",
+        icon: Trophy,
+        match: ["/classements"],
       },
     ],
   },

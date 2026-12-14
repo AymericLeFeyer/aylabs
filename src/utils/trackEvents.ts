@@ -34,6 +34,7 @@ export type Placement =
   | "video-header"
   | "video-countdown"
   | "views-chart"
+  | "rankings"
   | "article";
 
 const hostOf = (url: string): string => {

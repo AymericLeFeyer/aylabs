@@ -1,0 +1,226 @@
+{
+  "year": 2025,
+  "title": "Tier list 2025",
+  "rows": [
+    {
+      "label": "S",
+      "color": "#b80f0f",
+      "items": [
+        {
+          "slug": "frient-keyboard",
+          "title": "Frient Clavier d'alarme",
+          "image": "https://cdn1.domadoo.fr/16853-large_default/frient-clavier-a-codes-intelligent-zigbee-30-lecteur-rfid-keyzb-110.jpg"
+        },
+        {
+          "slug": "nuki-smart-lock-pro-4",
+          "title": "Nuki Smart Lock Pro 4e Génération",
+          "image": "https://cdn1.domadoo.fr/28363-large_default/nuki-serrure-connectee-btwi-fi-nuki-smart-lock-pro-4e-gen-blanc.jpg"
+        },
+        {
+          "slug": "reolink-r340b",
+          "title": "Reolink R340B",
+          "image": "https://home-cdn.reolink.us/wp-content/uploads/2024/10/100127511728523671.949.jpg.webp"
+        },
+        {
+          "slug": "loratap-sc500zb",
+          "title": "LoraTap SC500ZB",
+          "image": "https://m.media-amazon.com/images/I/61mGeyaFeEL._SL1500_.jpg"
+        },
+        {
+          "slug": "ikea-inspelning",
+          "title": "IKEA INSPELNING",
+          "image": "https://www.ikea.com/fr/fr/images/products/inspelning-fiche-connecte-compteur-denergie__1244742_pe921269_s5.jpg"
+        },
+        {
+          "slug": "lixee-z-linky",
+          "title": "Lixee ZLinky V2",
+          "image": "https://cdn2.domadoo.fr/30796-large_default/lixee-module-tic-vers-zigbee-30-pour-compteur-linky-v2-v4000-0014.jpg"
+        },
+        {
+          "slug": "detecteur-de-fumee-frient-smszb-120",
+          "title": "Détecteur de fumée Frient SMSZB-120",
+          "image": "https://cdn1.domadoo.fr/16042-large_default/frient-detecteur-de-fumee-intelligent-zigbee-30-smszb-120.jpg"
+        },
+        {
+          "slug": "roller-shade-driver-e1",
+          "title": "Roller Shade Driver E1",
+          "image": "https://cdn1.domadoo.fr/19199-large_default/aqara-motorisation-intelligente-pour-store-enrouleur-a-chainette-zigbee-30-znjlbl01lm.jpg"
+        },
+        {
+          "slug": "slzb-06m",
+          "title": "SLZB-06M",
+          "image": "https://m.media-amazon.com/images/I/31r1OPFw5BL.jpg"
+        }
+      ]
+    },
+    {
+      "label": "A",
+      "color": "#d23737",
+      "items": [
+        {
+          "slug": "spot-philips-hue-gu10-white-color",
+          "title": "Spot Philips Hue GU10 White & Color",
+          "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/61Yp9bKH-jL._AC_SL1500_.jpg"
+        },
+        {
+          "slug": "ruban-led-philips-hue-lightstrip-plus",
+          "title": "Ruban LED Philips Hue Lightstrip Plus",
+          "image": "https://m.media-amazon.com/images/I/71qYyT9XZmL._AC_SL1500_.jpg"
+        },
+        {
+          "slug": "aqara-cube",
+          "title": "Aqara Cube",
+          "image": "https://cdn1.domadoo.fr/23732-large_default/aqara-controleur-intelligent-zigbee-30-aqara-cube-t1-pro-ctp-r01.jpg"
+        },
+        {
+          "slug": "detecteur-de-monoxyde-de-carbone-heiman-hs1ca-e",
+          "title": "Détecteur de monoxyde de carbone HEIMAN HS1CA-E",
+          "image": "https://cdn1.domadoo.fr/19133-large_default/heiman-capteur-co-monoxyde-de-carbone-zigbee-30.jpg"
+        },
+        {
+          "slug": "heiman-hs1cge",
+          "title": "Détecteur de gaz HEIMAN HS1CG-E",
+          "image": "https://cdn1.domadoo.fr/19115-large_default/heiman-capteur-de-gaz-zigbee-30.jpg"
+        },
+        {
+          "slug": "zb-mini-l2",
+          "title": "ZB Mini L2",
+          "image": "https://cdn1.domadoo.fr/28055-large_default/sonoff-2x-commutateurs-intelligents-sans-neutre.jpg"
+        },
+        {
+          "slug": "reolink-e1-zoom",
+          "title": "Reolink E1 Zoom",
+          "image": "https://home-cdn.reolink.us/wp-content/assets/2019/10/e1-zoom-400.png"
+        },
+        {
+          "slug": "telecommande-philips-hue-dimmer-switch",
+          "title": "Télécommande Philips Hue Dimmer Switch",
+          "image": "https://m.media-amazon.com/images/I/51WsUn2ZbfL._AC_SL1500_.jpg"
+        },
+        {
+          "slug": "owon-pc321z",
+          "title": "Owon PC-321-Z",
+          "image": "https://cdn1.domadoo.fr/23291-large_default/owon-compteur-de-consommation-electrique-zigbee-ha-monophasetri.jpg"
+        },
+        {
+          "slug": "bouton-sans-fil-aqara",
+          "title": "Bouton sans fil Aqara",
+          "image": "https://m.media-amazon.com/images/I/61acp1MCsiL._AC_SL1500_.jpg"
+        },
+        {
+          "slug": "nodon-sem-4-1-00",
+          "title": "NodOn SEM-4-1-00",
+          "image": "https://cdn2.domadoo.fr/33675-large_default/nodon-compteur-denergie-zigbee-sem-4-1-00.jpg"
+        },
+        {
+          "slug": "nodon-fil-pilote",
+          "title": "NodOn Module Chauffage Fil Pilote",
+          "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/712zlObWflL._AC_SL1500_.jpg"
+        }
+      ]
+    },
+    {
+      "label": "B",
+      "color": "#c8880e",
+      "items": [
+        {
+          "slug": "snzb-06p",
+          "title": "Détecteur de présence SNZB-06P",
+          "image": "https://cdn2.domadoo.fr/27435-large_default/sonoff-capteur-de-presence-humaine-zigbee-30-technologie-radar.jpg"
+        },
+        {
+          "slug": "aqara-g4",
+          "title": "Sonnette Aqara G4",
+          "image": "https://cdn2.domadoo.fr/24681-large_default/aqara-sonnette-video-intelligente-wi-fi-aqara-video-doorbell-g4-svd-c03.jpg"
+        },
+        {
+          "slug": "ikea-badring",
+          "title": "IKEA BADRING",
+          "image": "https://www.ikea.com/sg/en/images/products/badring-water-leakage-sensor-smart__1209600_pe909550_s5.jpg"
+        },
+        {
+          "slug": "snzb-04p",
+          "title": "Détecteur d’ouverture SNZB-04P",
+          "image": "https://cdn1.domadoo.fr/30332-large_default/sonoff-capteur-de-porte-ou-fenetre-zigbee-30-snzb-04p.jpg"
+        },
+        {
+          "slug": "ns-panel-pro-120",
+          "title": "Sonoff NSPanel Pro 120",
+          "image": "https://cdn1.domadoo.fr/30912-large_default/sonoff-panneau-de-controle-pour-maison-intelligente-nspanel-pro-gris-clair.jpg"
+        },
+        {
+          "slug": "aqara-wsdcgq11lm",
+          "title": "Aqara capteur de température et d’humidité",
+          "image": "https://cdn2.domadoo.fr/11447-large_default/aqara-capteur-de-temperature-et-d-humidite-zigbee-wsdcgq11lm.jpg"
+        },
+        {
+          "slug": "snzb-02d",
+          "title": "Capteur de température SNZB-02D",
+          "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51nWfZEze6L._SL1500_.jpg"
+        },
+        {
+          "slug": "sonoff-zigbee-3e",
+          "title": "Dongle Sonoff Zigbee 3E",
+          "image": "https://cdn1.domadoo.fr/22637-large_default/sonoff-cle-usb-zigbee-30-antenne-externe-v2.jpg"
+        },
+        {
+          "slug": "sonoff-trvzb",
+          "title": "Sonoff Valve thermostatique de radiateur Zigbee TRVZB",
+          "image": "https://sonoff.tech/cdn/shop/files/TRV.png?v=1751008560&width=800"
+        },
+        {
+          "slug": "nodon-stph-4-1-00",
+          "title": "NodOn STPH-4-1-00",
+          "image": "https://cdn2.domadoo.fr/31863-large_default/nodon-capteur-de-temperature-et-humidite-zigbee-panneau-solaire-stph-4-1-00.jpg"
+        },
+        {
+          "slug": "switchbot-air-table",
+          "title": "SwitchBot Air Purifier avec Table",
+          "image": "https://eu.switch-bot.com/cdn/shop/files/Air_Purifier_Global_Amazon_Images_1600x1600__1x_168bd13b-5fe5-4d8f-8f30-ecad3b250088.png?v=1741055701"
+        }
+      ]
+    },
+    {
+      "label": "C",
+      "color": "#5cb82c",
+      "items": [
+        {
+          "slug": "nous-a1z",
+          "title": "Prise NOUS A1Z",
+          "image": "https://cdn1.domadoo.fr/21121-large_default/nous-prise-intelligente-zigbee-30-mesure-de-consommation.jpg"
+        },
+        {
+          "slug": "detecteur-de-mouvement-aqara",
+          "title": "Détecteur de mouvement Aqara",
+          "image": "https://cdn1.domadoo.fr/20871-large_default/aqara-detecteur-de-mouvement-et-luminosite-zigbee-30-p1-rtcgq14lm.jpg"
+        },
+        {
+          "slug": "detecteur-d-ouverture-xiaomi-mccgq01lm",
+          "title": "Détecteur d'ouverture Xiaomi MCCGQ01LM",
+          "image": "https://cdn1.domadoo.fr/26354-large_default/aqara-detecteur-d-ouverture-portefenetre-zigbee-30-door-and-window-sensor-t1-mccgq12lm.jpg"
+        },
+        {
+          "slug": "detecteur-d-ouverture-aqara",
+          "title": "Détecteur d'ouverture Aqara",
+          "image": "https://cdn1.domadoo.fr/26354-large_default/aqara-detecteur-d-ouverture-portefenetre-zigbee-30-door-and-window-sensor-t1-mccgq12lm.jpg"
+        },
+        {
+          "slug": "snzb-02",
+          "title": "Capteur de température SNZB-02",
+          "image": "https://cdn2.domadoo.fr/15349-large_default/sonoff-capteur-de-temperature-et-d-humidite-zigbee-30-snzb-02.jpg"
+        }
+      ]
+    },
+    {
+      "label": "D",
+      "color": "#3f9a22",
+      "items": [
+        {
+          "slug": "capteur-de-vibration-aqara",
+          "title": "Capteur de vibration Aqara",
+          "image": "https://cdn1.domadoo.fr/35966-large_default/aqara-capteur-de-vibration-zigbee-30-aqara-vibration-sensor-t1-djt12lm.jpg"
+        }
+      ]
+    }
+  ]
+}

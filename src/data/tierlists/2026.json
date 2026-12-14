@@ -1,0 +1,226 @@
+{
+  "year": 2026,
+  "title": "Tier list 2026",
+  "rows": [
+    {
+      "label": "S",
+      "color": "#ff7f7f",
+      "items": [
+        {
+          "slug": "slzb-mr1u",
+          "title": "SLZB-MR1U",
+          "image": "https://cdn2.domadoo.fr/38048-large_default/smlight-adaptateur-usb-ethernet-poe-zigbee-et-thread-cc2652p-efr32mg21-slzb-mr1u.jpg"
+        },
+        {
+          "slug": "shelly-wall-display-xl",
+          "title": "Shelly Wall Display XL",
+          "image": "https://www.domadoo.fr/38756-large_default/shelly-ecran-tactile-mural-101-shelly-wall-display-xl-silver.jpg"
+        },
+        {
+          "slug": "nuki-smart-lock-ultra",
+          "title": "Nuki Smart Lock ULTRA",
+          "image": "https://www.domadoo.fr/33667-large_default/nuki-smart-lock-ultra-serrure-intelligente-matter-alexa-google-home-homekit-smartthings-homey.jpg"
+        },
+        {
+          "slug": "detecteur-de-fuite-d-eau-x-sense",
+          "title": "Détecteur de fuite d'eau X-SENSE",
+          "image": "https://fr.x-sense.com/cdn/shop/files/sws0a-1pack.webp?v=1779250671"
+        },
+        {
+          "slug": "reolink-e1-zoom",
+          "title": "Reolink E1 Zoom",
+          "image": "https://home-cdn.reolink.us/wp-content/assets/2019/10/e1-zoom-400.png"
+        },
+        {
+          "slug": "pack-detecteurs-de-fumee-x-sense",
+          "title": "Détecteurs de fumée X-SENSE",
+          "image": "https://m.media-amazon.com/images/I/71aEYxz85TL._AC_SL1500_.jpg"
+        },
+        {
+          "slug": "loratap-sc500zb",
+          "title": "LoraTap SC500ZB",
+          "image": "https://m.media-amazon.com/images/I/61mGeyaFeEL._SL1500_.jpg"
+        },
+        {
+          "slug": "snzb-02d",
+          "title": "Capteur de température SNZB-02D",
+          "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51nWfZEze6L._SL1500_.jpg"
+        },
+        {
+          "slug": "nuki-fob",
+          "title": "Nuki Fob",
+          "image": "https://www.domadoo.fr/10890-large_default/nuki-fob-telecommande-porte-cle-bluetooth-pour-smart-lock-nuki.jpg"
+        },
+        {
+          "slug": "reolink-r340w",
+          "title": "Reolink R340W",
+          "image": "https://home-cdn.reolink.us/wp-content/uploads/2025/09/170919281758100768.007.jpg.webp"
+        },
+        {
+          "slug": "snzb-04p",
+          "title": "Détecteur d’ouverture SNZB-04P",
+          "image": "https://cdn1.domadoo.fr/30332-large_default/sonoff-capteur-de-porte-ou-fenetre-zigbee-30-snzb-04p.jpg"
+        },
+        {
+          "slug": "lixee-z-linky",
+          "title": "Lixee ZLinky V2",
+          "image": "https://cdn2.domadoo.fr/30796-large_default/lixee-module-tic-vers-zigbee-30-pour-compteur-linky-v2-v4000-0014.jpg"
+        },
+        {
+          "slug": "roller-shade-driver-e1",
+          "title": "Roller Shade Driver E1",
+          "image": "https://cdn1.domadoo.fr/19199-large_default/aqara-motorisation-intelligente-pour-store-enrouleur-a-chainette-zigbee-30-znjlbl01lm.jpg"
+        },
+        {
+          "slug": "grillplats-ikea",
+          "title": "GRILLPLATS Ikea",
+          "image": "https://www.ikea.com/fr/fr/images/products/grillplats-fiche-connecte__1486058_pe1002288_s5.jpg?f=u"
+        }
+      ]
+    },
+    {
+      "label": "A",
+      "color": "#ffbf7f",
+      "items": [
+        {
+          "slug": "nodon-fil-pilote",
+          "title": "NodOn Module Chauffage Fil Pilote",
+          "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/712zlObWflL._AC_SL1500_.jpg"
+        },
+        {
+          "slug": "hue-essential-gu10",
+          "title": "Hue Essential GU10",
+          "image": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/81nNCsWFscL._AC_SL1500_.jpg"
+        },
+        {
+          "slug": "sonoff-orb-zbrbs",
+          "title": "Interrupteur volets roulants Orb-ZBRBS",
+          "image": "https://cdn2.domadoo.fr/38436-large_default/sonoff-module-volet-roulant-zigbee-interrupteur-orb-zbrbs.jpg"
+        },
+        {
+          "slug": "aqara-wsdcgq11lm",
+          "title": "Aqara capteur de température et d’humidité",
+          "image": "https://cdn2.domadoo.fr/11447-large_default/aqara-capteur-de-temperature-et-d-humidite-zigbee-wsdcgq11lm.jpg"
+        },
+        {
+          "slug": "smlight-smhub-nano-mr",
+          "title": "SMLIGHT SMHUB Nano MR",
+          "image": "https://cdn2.domadoo.fr/47975-large_default/smlight-nano-mr6-hub-linux-zigbee2mqtt-node-red-matterbridge.jpg"
+        },
+        {
+          "slug": "sonoff-airguard-th",
+          "title": "Sonoff AirGuard TH",
+          "image": "https://cdn2.domadoo.fr/40885-large_default/sonoff-capteur-temperature-et-humidite-zigbee-avec-ecran-airguard-snzb-02dr2.jpg"
+        },
+        {
+          "slug": "thermo-hygrometre-connecte-x-sense",
+          "title": "Thermo-hygromètre connecté X-SENSE",
+          "image": "https://fr.x-sense.com/cdn/shop/files/sth51-spu-cover.webp?v=1779449020"
+        },
+        {
+          "slug": "reolink-solar-floodlight-cam",
+          "title": "Reolink Solar Floodlight Cam",
+          "image": "https://home-cdn.reolink.us/shop/public/media/1775708634418-A0sY.jpg"
+        },
+        {
+          "slug": "sonoff-cam-glassview",
+          "title": "Sonoff CAM GlassView",
+          "image": "https://sonoff.tech/cdn/shop/files/CAM-S3W_3fa350c0-6301-4086-a3b3-bb48d86c05a8.avif?v=1787222612&width=800"
+        },
+        {
+          "slug": "owon-pc321z",
+          "title": "Owon PC-321-Z",
+          "image": "https://cdn1.domadoo.fr/23291-large_default/owon-compteur-de-consommation-electrique-zigbee-ha-monophasetri.jpg"
+        },
+        {
+          "slug": "zb-mini-l2",
+          "title": "ZB Mini L2",
+          "image": "https://cdn1.domadoo.fr/28055-large_default/sonoff-2x-commutateurs-intelligents-sans-neutre.jpg"
+        }
+      ]
+    },
+    {
+      "label": "B",
+      "color": "#ffdf7f",
+      "items": [
+        {
+          "slug": "shelly-power-strip-4",
+          "title": "Shelly Multiprise Power Strip Gen 4",
+          "image": "https://cdn1.domadoo.fr/38410-large_default/shelly-multiprise-matter-zigbee-wifi-power-strip-gen4-blanc.jpg"
+        },
+        {
+          "slug": "snzb-09p",
+          "title": "Sonoff SenseGuard Indoor Siren",
+          "image": "https://www.domadoo.fr/48731-large_default/sonoff-snzb-09p-sirene-interieure-zigbee-105-db-10-tonalites-senseguard.jpg"
+        },
+        {
+          "slug": "detecteur-de-chaleur",
+          "title": "Détecteur de chaleur X-SENSE",
+          "image": "https://fr.x-sense.com/cdn/shop/files/xh02-m-1pack.webp?v=1779250511"
+        },
+        {
+          "slug": "ikea-inspelning",
+          "title": "IKEA INSPELNING",
+          "image": "https://www.ikea.com/fr/fr/images/products/inspelning-fiche-connecte-compteur-denergie__1244742_pe921269_s5.jpg"
+        },
+        {
+          "slug": "sonoff-orb-socket-wifi",
+          "title": "Sonoff ORB Socket Matter Wi-Fi",
+          "image": "https://cdn2.domadoo.fr/41293-large_default/sonoff-prise-encastree-matter-over-wifi-serie-fusion-orb-socket.jpg"
+        },
+        {
+          "slug": "nodon-sem-4-1-00",
+          "title": "NodOn SEM-4-1-00",
+          "image": "https://cdn2.domadoo.fr/33675-large_default/nodon-compteur-denergie-zigbee-sem-4-1-00.jpg"
+        },
+        {
+          "slug": "frient-keyboard",
+          "title": "Frient Clavier d'alarme",
+          "image": "https://cdn1.domadoo.fr/16853-large_default/frient-clavier-a-codes-intelligent-zigbee-30-lecteur-rfid-keyzb-110.jpg"
+        },
+        {
+          "slug": "snzb-06p",
+          "title": "Détecteur de présence SNZB-06P",
+          "image": "https://cdn2.domadoo.fr/27435-large_default/sonoff-capteur-de-presence-humaine-zigbee-30-technologie-radar.jpg"
+        }
+      ]
+    },
+    {
+      "label": "C",
+      "color": "#bfff7f",
+      "items": [
+        {
+          "slug": "ikea-badring",
+          "title": "IKEA BADRING",
+          "image": "https://www.ikea.com/sg/en/images/products/badring-water-leakage-sensor-smart__1209600_pe909550_s5.jpg"
+        },
+        {
+          "slug": "nous-a1z",
+          "title": "Prise NOUS A1Z",
+          "image": "https://cdn1.domadoo.fr/21121-large_default/nous-prise-intelligente-zigbee-30-mesure-de-consommation.jpg"
+        }
+      ]
+    },
+    {
+      "label": "D",
+      "color": "#7fbfff",
+      "items": [
+        {
+          "slug": "detecteur-connecte-et-interconnecte-de-fumee-et-de-monoxyde-de-carbone",
+          "title": "Détecteur connecté et interconnecté de fumée et de monoxyde de carbone X-SENSE",
+          "image": "https://fr.x-sense.com/cdn/shop/files/sc07-mr-1pack.webp?v=1779242642"
+        },
+        {
+          "slug": "ulanzi-tc001-awtrix-3",
+          "title": "Ulanzi TC001 (Awtrix 3)",
+          "image": "https://m.media-amazon.com/images/I/51wNiychaWL._AC_SL1500_.jpg"
+        },
+        {
+          "slug": "sanyipace-su02b",
+          "title": "Sanyipace SU02B",
+          "image": "https://sanyipacetoilet.com/cdn/shop/files/20260930-140027.webp?v=1790750095&width=1780"
+        }
+      ]
+    }
+  ]
+}

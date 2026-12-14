@@ -170,6 +170,19 @@ route dans `App.tsx` :
   stand, groupé par `EXPO_GROUPS` (`src/data/salonRobotik2026.ts`, des **slugs de
   fiches produit**), rendu en `ProductCard`. Une fiche absente est ignorée.
 
+## Classements — `/classements`
+
+Entrée **Classements** du volet **Produits** (ajoutée le 2026-12-14) : les tier lists annuelles,
+en lecture seule. `/classements` montre la plus récente, `/classements/<année>` une année précise.
+
+- Données : `src/data/tierlists/<année>.json`, copiées depuis les exports du dépôt
+  `aylabs-tierlists` (`history/12-<année>.json`, onglet Domotique seulement, champs
+  `slug`/`title`/`image`). Une nouvelle année = un JSON ici + sa vidéo dans `TIERLIST_VIDEOS`
+  (`src/data/tierlists.ts`). Chaque `slug` doit avoir sa fiche produit.
+- Un clic sur un produit ouvre `/produit/<slug>` dans un **nouvel onglet**.
+- Encart vidéo en haut (suivi `youtube_click`, `placement: "rankings"`), et bouton
+  « Classement <année précédente> » qui affiche l'ancienne ligne de chaque produit.
+
 ## Structure
 
 ```
