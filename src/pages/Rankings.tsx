@@ -3,7 +3,7 @@ import { Link, Navigate, useParams } from "react-router-dom";
 import { History, Play } from "lucide-react";
 import { SEO } from "../components/SEO";
 import { PageHeader } from "../components/PageHeader";
-import { TIERLISTS, TIERLIST_VIDEOS, inkOn, ranksOf, type TierItem } from "../data/tierlists";
+import { TIERLISTS, TIERLIST_VIDEOS, inkOn, ranksOf, tierColor, type TierItem } from "../data/tierlists";
 import { trackYoutubeClick } from "../utils/trackEvents";
 
 /** Vignette d'un produit : ouvre sa fiche dans un nouvel onglet. */
@@ -148,7 +148,7 @@ export const Rankings: React.FC = () => {
             <div key={row.label} className="flex min-h-[120px] border-b border-gray-200 last:border-b-0">
               <div
                 className="flex w-16 shrink-0 items-center justify-center font-display text-3xl font-bold sm:w-24"
-                style={{ background: row.color, color: inkOn(row.color) }}
+                style={{ background: tierColor(row), color: inkOn(tierColor(row)) }}
               >
                 {row.label}
               </div>

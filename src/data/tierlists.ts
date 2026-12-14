@@ -20,6 +20,18 @@ export interface TierList {
   rows: TierRow[];
 }
 
+/** Couleur de chaque ligne, la même pour toutes les années (palette de l'outil aylabs-tierlists). */
+export const TIER_COLORS: Record<string, string> = {
+  S: "#ff7f7f",
+  A: "#ffbf7f",
+  B: "#ffdf7f",
+  C: "#bfff7f",
+  D: "#7fbfff",
+};
+
+/** Couleur affichée d'une ligne : la palette commune, sinon celle de l'export. */
+export const tierColor = (row: { label: string; color: string }): string => TIER_COLORS[row.label] ?? row.color;
+
 /** Vidéo de chaque tier list, rappelée en haut de son classement. */
 export const TIERLIST_VIDEOS: Record<number, { code: string; title: string }> = {
   2026: { code: "DNNOeTE-UR4", title: "Tier list domotique 2026" },
@@ -36,7 +48,7 @@ export function ranksOf(list: TierList | undefined): Map<string, { label: string
   const out = new Map<string, { label: string; color: string }>();
   list?.rows.forEach((row) =>
     row.items.forEach((item) => {
-      if (item.slug) out.set(item.slug, { label: row.label, color: row.color });
+      if (item.slug) out.set(item.slug, { label: row.label, color: tierColor(row) });
     }),
   );
   return out;

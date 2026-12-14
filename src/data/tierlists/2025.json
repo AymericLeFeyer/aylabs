@@ -4,7 +4,7 @@
   "rows": [
     {
       "label": "S",
-      "color": "#b80f0f",
+      "color": "#ff7f7f",
       "items": [
         {
           "slug": "frient-keyboard",
@@ -55,7 +55,7 @@
     },
     {
       "label": "A",
-      "color": "#d23737",
+      "color": "#ffbf7f",
       "items": [
         {
           "slug": "spot-philips-hue-gu10-white-color",
@@ -121,7 +121,7 @@
     },
     {
       "label": "B",
-      "color": "#c8880e",
+      "color": "#ffdf7f",
       "items": [
         {
           "slug": "snzb-06p",
@@ -182,7 +182,7 @@
     },
     {
       "label": "C",
-      "color": "#5cb82c",
+      "color": "#bfff7f",
       "items": [
         {
           "slug": "nous-a1z",
@@ -213,7 +213,7 @@
     },
     {
       "label": "D",
-      "color": "#3f9a22",
+      "color": "#7fbfff",
       "items": [
         {
           "slug": "capteur-de-vibration-aqara",
