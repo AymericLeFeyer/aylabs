@@ -1,9 +1,11 @@
 ---
 title: "Capteur de température SNZB-02D"
-image: "https://cdn1.domadoo.fr/25146-large_default/sonoff-capteur-de-temperature-et-d-humidite-zigbee-30-avec-ecran.jpg"
+image: "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/51nWfZEze6L._SL1500_.jpg"
 description: "Capteur Zigbee 3.0 avec écran LCD de 2,5 pouces, mesurant température et humidité avec une précision de ±0,2°C et ±2% HR."
 tags:
   - "Capteur de température"
+protocols:
+  - "Zigbee"
 compatible:
   - "Home Assistant"
   - "ZHA"
@@ -16,8 +18,6 @@ buyLinks:
 pubDate: "Jan 20 2025"
 category: "Domotique"
 price: 13.99
-protocols:
-  - "Zigbee"
 pros:
   - "Écran LCD de 2,5 pouces pour une lecture facile"
   - "Précision de ±0,2°C pour la température"
