@@ -75,6 +75,11 @@
           "slug": "grillplats-ikea",
           "title": "GRILLPLATS Ikea",
           "image": "https://www.ikea.com/fr/fr/images/products/grillplats-fiche-connecte__1486058_pe1002288_s5.jpg?f=u"
+        },
+        {
+          "slug": "sanyipace-su02b",
+          "title": "Sanyipace SU02B",
+          "image": "https://sanyipacetoilet.com/cdn/shop/files/20260930-140027.webp?v=1790750095&width=1780"
         }
       ]
     },
@@ -214,11 +219,6 @@
           "slug": "ulanzi-tc001-awtrix-3",
           "title": "Ulanzi TC001 (Awtrix 3)",
           "image": "https://m.media-amazon.com/images/I/51wNiychaWL._AC_SL1500_.jpg"
-        },
-        {
-          "slug": "sanyipace-su02b",
-          "title": "Sanyipace SU02B",
-          "image": "https://sanyipacetoilet.com/cdn/shop/files/20260930-140027.webp?v=1790750095&width=1780"
         }
       ]
     }
