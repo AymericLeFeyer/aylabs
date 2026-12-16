@@ -2,7 +2,7 @@
   "stats": {
     "subscriberCount": 15400,
     "viewCount": 1473217,
-    "videoCount": 169,
+    "videoCount": 170,
     "channelTitle": "AyLabs",
     "channelDescription": "La tech à la maison 🏠\n\nInformatique, domotique, homelab, développement, impression 3D… 🤓 J'aime découvrir de nouvelles choses et les partager ici, en vrai, chez moi ✨\n\nSur la chaîne :\n🏡 Domotique : Home Assistant, Zigbee, automatisations, tableaux de bord\n🖥️ Homelab : Proxmox, NAS, services auto-hébergés\n💻 Développement : outils, scripts et apps que je crée\n🖨️ Impression 3D et tests de matériel\n\nMes avis sur les produits restent libres, même quand une vidéo est sponsorisée : si quelque chose ne va pas, je le dis.\n\n",
     "thumbnails": {
@@ -27,12 +27,53 @@
   },
   "videos": [
     {
+      "id": "vyfxwVPopeI",
+      "title": "Tier list 2026 : ce qui vous attend",
+      "publishedAt": "2026-12-16T15:55:56Z",
+      "viewCount": 0,
+      "likeCount": 0,
+      "commentCount": 0,
+      "duration": "PT48S",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/vyfxwVPopeI/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/vyfxwVPopeI/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/vyfxwVPopeI/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/vyfxwVPopeI/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/vyfxwVPopeI/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        "qhd": {
+          "url": "https://i.ytimg.com/vi/vyfxwVPopeI/qhddefault.jpg",
+          "width": 2560,
+          "height": 1440
+        }
+      }
+    },
+    {
       "id": "qBpf_PXGuxk",
       "title": "Brancher une IA à Home Assistant sans lui donner les clés de la maison",
       "publishedAt": "2026-12-13T16:00:30Z",
-      "viewCount": 10017,
-      "likeCount": 230,
-      "commentCount": 29,
+      "viewCount": 10177,
+      "likeCount": 235,
+      "commentCount": 30,
       "duration": "PT20M52S",
       "thumbnails": {
         "default": {
@@ -66,7 +107,7 @@
       "id": "qm7KZcLY4rs",
       "title": "Une IA chez moi, mais pas open bar",
       "publishedAt": "2026-12-13T15:55:44Z",
-      "viewCount": 1061,
+      "viewCount": 1087,
       "likeCount": 12,
       "commentCount": 0,
       "duration": "PT55S",
@@ -107,7 +148,7 @@
       "id": "UH6sC1qN5WU",
       "title": "Mon dashboard Home Assistant refait par l'IA (juju35)",
       "publishedAt": "2026-12-09T16:00:13Z",
-      "viewCount": 17474,
+      "viewCount": 17582,
       "likeCount": 370,
       "commentCount": 73,
       "duration": "PT27M6S",
@@ -143,7 +184,7 @@
       "id": "0VDOY_4c3PE",
       "title": "Ton Home Assistant mérite mieux",
       "publishedAt": "2026-12-09T15:56:03Z",
-      "viewCount": 2095,
+      "viewCount": 2107,
       "likeCount": 18,
       "commentCount": 2,
       "duration": "PT45S",
@@ -225,9 +266,9 @@
       "id": "-ZNnSusIAYI",
       "title": "Une sirène Zigbee à 25 € pour Home Assistant : ce que j'en pense vraiment",
       "publishedAt": "2026-12-05T16:00:18Z",
-      "viewCount": 13512,
+      "viewCount": 13513,
       "likeCount": 222,
-      "commentCount": 35,
+      "commentCount": 36,
       "duration": "PT9M18S",
       "thumbnails": {
         "default": {
@@ -343,7 +384,7 @@
       "id": "7BuA2QcNQlQ",
       "title": "Mon premier salon : je vous raconte mes galères (Salon Robotik 2026)",
       "publishedAt": "2026-12-02T16:00:02Z",
-      "viewCount": 4144,
+      "viewCount": 4146,
       "likeCount": 88,
       "commentCount": 20,
       "duration": "PT23M58S",
@@ -420,7 +461,7 @@
       "id": "HBYySegxy0M",
       "title": "UGREEN MagFlow Pro : une batterie fine qui chauffe beaucoup moins",
       "publishedAt": "2026-12-02T14:02:51Z",
-      "viewCount": 3762,
+      "viewCount": 3766,
       "likeCount": 42,
       "commentCount": 0,
       "duration": "PT1M4S",
@@ -502,7 +543,7 @@
       "id": "0qcGxWy3zsY",
       "title": "J'améliore la sécurité de mon domicile, tout en restant connecté ! (Détecteurs X-SENSE)",
       "publishedAt": "2026-11-28T16:00:18Z",
-      "viewCount": 7399,
+      "viewCount": 7403,
       "likeCount": 111,
       "commentCount": 22,
       "duration": "PT20M54S",
@@ -620,7 +661,7 @@
       "id": "dVAPjhlZ7vk",
       "title": "Ma valise cabine se compresse grâce à une fermeture ! (Level8 Adventure Carry-On 20\")",
       "publishedAt": "2026-11-25T16:00:28Z",
-      "viewCount": 1746,
+      "viewCount": 1750,
       "likeCount": 14,
       "commentCount": 7,
       "duration": "PT9M28S",
@@ -692,8 +733,8 @@
       "id": "zyS5HpjwoVE",
       "title": "Je remplace le WiFi de ma Box par du WiFi Mesh (TP-Link Deco BE68) : speed tests avant et après",
       "publishedAt": "2026-11-21T16:00:33Z",
-      "viewCount": 57462,
-      "likeCount": 290,
+      "viewCount": 57591,
+      "likeCount": 291,
       "commentCount": 50,
       "duration": "PT16M38S",
       "thumbnails": {
@@ -851,7 +892,7 @@
       "id": "_dRbFxcLUsg",
       "title": "Caméra extérieure sans fil, sans travaux : mon test Reolink Solar Floodlight",
       "publishedAt": "2026-11-18T16:00:19Z",
-      "viewCount": 3311,
+      "viewCount": 3317,
       "likeCount": 66,
       "commentCount": 11,
       "duration": "PT9M4S",
@@ -1000,7 +1041,7 @@
       "id": "ihGFagaoNyM",
       "title": "Une caméra qui filme à travers la vitre, ça marche vraiment ? (Sonoff CAM GlassView)",
       "publishedAt": "2026-11-11T16:00:20Z",
-      "viewCount": 7900,
+      "viewCount": 7902,
       "likeCount": 109,
       "commentCount": 9,
       "duration": "PT10M37S",
@@ -1200,7 +1241,7 @@
       "id": "HUo2IEjUHx8",
       "title": "Ce petit robot est tout mignon ! (Eilik)",
       "publishedAt": "2026-11-04T15:59:32Z",
-      "viewCount": 1103,
+      "viewCount": 1104,
       "likeCount": 15,
       "commentCount": 1,
       "duration": "PT1M",
@@ -1364,7 +1405,7 @@
       "id": "O0nKMDDeQBE",
       "title": "Je construis une IA 100 % locale pour ma maison (Ayko #1)",
       "publishedAt": "2026-10-31T16:00:22Z",
-      "viewCount": 26229,
+      "viewCount": 26243,
       "likeCount": 481,
       "commentCount": 75,
       "duration": "PT24M23S",
@@ -1441,7 +1482,7 @@
       "id": "gw3r1oDzNUU",
       "title": "Unboxing Robot Eilik",
       "publishedAt": "2026-10-30T09:04:52Z",
-      "viewCount": 579,
+      "viewCount": 580,
       "likeCount": 12,
       "commentCount": 0,
       "duration": "PT1M32S",
@@ -1872,8 +1913,8 @@
       "id": "On434-R2M5M",
       "title": "Mon HOMELAB Proxmox après 2 ans d'utilisation",
       "publishedAt": "2026-10-10T15:00:13Z",
-      "viewCount": 19388,
-      "likeCount": 369,
+      "viewCount": 19408,
+      "likeCount": 370,
       "commentCount": 53,
       "duration": "PT27M32S",
       "thumbnails": {
@@ -1944,50 +1985,9 @@
           "height": 746
         }
       }
-    },
-    {
-      "id": "g1Xjwpv1i4E",
-      "title": "LiberNovo Maxis Electric",
-      "publishedAt": "2026-10-01T15:06:33Z",
-      "viewCount": 655,
-      "likeCount": 8,
-      "commentCount": 1,
-      "duration": "PT2M2S",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/g1Xjwpv1i4E/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/g1Xjwpv1i4E/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/g1Xjwpv1i4E/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/g1Xjwpv1i4E/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/g1Xjwpv1i4E/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        },
-        "shortsAspectRatio": {
-          "url": "https://i.ytimg.com/vi/g1Xjwpv1i4E/sardefault.jpg",
-          "width": 941,
-          "height": 1672
-        }
-      }
     }
   ],
-  "averageViews": 4363,
+  "averageViews": 4360,
   "engagementRate": 1.6,
-  "recentVideosCount": 24
+  "recentVideosCount": 25
 }
