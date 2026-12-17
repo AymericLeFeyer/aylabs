@@ -11,7 +11,7 @@ Créer, modifier et dupliquer les fiches vidéos et produits, puis tout publier 
 ![React 19](https://img.shields.io/badge/React-19-149eca?logo=react&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-2b4593?logo=typescript&logoColor=white)
 ![OAuth GitHub](https://img.shields.io/badge/acc%C3%A8s-OAuth%20GitHub-24292f?logo=github&logoColor=white)
-[![Vibe Design](https://img.shields.io/badge/Vibe%20Design-1.6.0-0ea5e9)](https://github.com/AymericLeFeyer/vibe-design)
+[![Vibe Design](https://img.shields.io/badge/Vibe%20Design-1.9.0-0ea5e9)](https://github.com/AymericLeFeyer/vibe-design)
 
 <br/>
 
