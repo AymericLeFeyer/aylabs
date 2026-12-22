@@ -7,6 +7,7 @@ tags:
 videoCode: "rlbv_z1AOFQ"
 buyLinks:
   - "https://link.amazon/B0aEKvGfp"
+  - "Ultrahuman | https://ultrahumanhealthcare.pxf.io/1G0Rj6"
 pubDate: "Dec 23 2026"
 category: "Périphériques"
 price: 225
