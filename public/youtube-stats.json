@@ -27,11 +27,47 @@
   },
   "videos": [
     {
+      "id": "rlbv_z1AOFQ",
+      "title": "J'améliore ma santé grâce à la technologie ! (Ultrahuman Ring Air)",
+      "publishedAt": "2026-12-23T16:00:03Z",
+      "viewCount": 529,
+      "likeCount": 19,
+      "commentCount": 2,
+      "duration": "PT29M38S",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/rlbv_z1AOFQ/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/rlbv_z1AOFQ/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/rlbv_z1AOFQ/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/rlbv_z1AOFQ/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/rlbv_z1AOFQ/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        }
+      }
+    },
+    {
       "id": "IfPUmzqzaZU",
       "title": "Pourquoi je dors si mal ?",
       "publishedAt": "2026-12-23T15:55:54Z",
-      "viewCount": 4,
-      "likeCount": 0,
+      "viewCount": 177,
+      "likeCount": 6,
       "commentCount": 0,
       "duration": "PT55S",
       "thumbnails": {
@@ -71,8 +107,8 @@
       "id": "DNNOeTE-UR4",
       "title": "Mes objets connectés préférés - La tierlist ! (2026)",
       "publishedAt": "2026-12-16T16:00:16Z",
-      "viewCount": 14694,
-      "likeCount": 179,
+      "viewCount": 14785,
+      "likeCount": 180,
       "commentCount": 32,
       "duration": "PT32M48S",
       "thumbnails": {
@@ -148,7 +184,7 @@
       "id": "qBpf_PXGuxk",
       "title": "Brancher une IA à Home Assistant sans lui donner les clés de la maison",
       "publishedAt": "2026-12-13T16:00:30Z",
-      "viewCount": 13993,
+      "viewCount": 14037,
       "likeCount": 295,
       "commentCount": 35,
       "duration": "PT20M52S",
@@ -184,7 +220,7 @@
       "id": "qm7KZcLY4rs",
       "title": "Une IA chez moi, mais pas open bar",
       "publishedAt": "2026-12-13T15:55:44Z",
-      "viewCount": 1257,
+      "viewCount": 1258,
       "likeCount": 16,
       "commentCount": 0,
       "duration": "PT55S",
@@ -225,7 +261,7 @@
       "id": "UH6sC1qN5WU",
       "title": "Mon dashboard Home Assistant refait par l'IA (juju35)",
       "publishedAt": "2026-12-09T16:00:13Z",
-      "viewCount": 19885,
+      "viewCount": 20034,
       "likeCount": 402,
       "commentCount": 78,
       "duration": "PT27M6S",
@@ -261,7 +297,7 @@
       "id": "0VDOY_4c3PE",
       "title": "Ton Home Assistant mérite mieux",
       "publishedAt": "2026-12-09T15:56:03Z",
-      "viewCount": 2225,
+      "viewCount": 2242,
       "likeCount": 20,
       "commentCount": 2,
       "duration": "PT45S",
@@ -343,7 +379,7 @@
       "id": "-ZNnSusIAYI",
       "title": "Une sirène Zigbee à 25 € pour Home Assistant : ce que j'en pense vraiment",
       "publishedAt": "2026-12-05T16:00:18Z",
-      "viewCount": 13950,
+      "viewCount": 13958,
       "likeCount": 226,
       "commentCount": 36,
       "duration": "PT9M18S",
@@ -461,7 +497,7 @@
       "id": "7BuA2QcNQlQ",
       "title": "Mon premier salon : je vous raconte mes galères (Salon Robotik 2026)",
       "publishedAt": "2026-12-02T16:00:02Z",
-      "viewCount": 4244,
+      "viewCount": 4246,
       "likeCount": 88,
       "commentCount": 20,
       "duration": "PT23M58S",
@@ -538,8 +574,8 @@
       "id": "HBYySegxy0M",
       "title": "UGREEN MagFlow Pro : une batterie fine qui chauffe beaucoup moins",
       "publishedAt": "2026-12-02T14:02:51Z",
-      "viewCount": 3911,
-      "likeCount": 43,
+      "viewCount": 3913,
+      "likeCount": 44,
       "commentCount": 0,
       "duration": "PT1M4S",
       "thumbnails": {
@@ -620,8 +656,8 @@
       "id": "0qcGxWy3zsY",
       "title": "J'améliore la sécurité de mon domicile, tout en restant connecté ! (Détecteurs X-SENSE)",
       "publishedAt": "2026-11-28T16:00:18Z",
-      "viewCount": 7721,
-      "likeCount": 114,
+      "viewCount": 7729,
+      "likeCount": 115,
       "commentCount": 22,
       "duration": "PT20M54S",
       "thumbnails": {
@@ -738,7 +774,7 @@
       "id": "dVAPjhlZ7vk",
       "title": "Ma valise cabine se compresse grâce à une fermeture ! (Level8 Adventure Carry-On 20\")",
       "publishedAt": "2026-11-25T16:00:28Z",
-      "viewCount": 1812,
+      "viewCount": 1814,
       "likeCount": 14,
       "commentCount": 7,
       "duration": "PT9M28S",
@@ -810,7 +846,7 @@
       "id": "zyS5HpjwoVE",
       "title": "Je remplace le WiFi de ma Box par du WiFi Mesh (TP-Link Deco BE68) : speed tests avant et après",
       "publishedAt": "2026-11-21T16:00:33Z",
-      "viewCount": 62033,
+      "viewCount": 62093,
       "likeCount": 318,
       "commentCount": 54,
       "duration": "PT16M38S",
@@ -969,7 +1005,7 @@
       "id": "_dRbFxcLUsg",
       "title": "Caméra extérieure sans fil, sans travaux : mon test Reolink Solar Floodlight",
       "publishedAt": "2026-11-18T16:00:19Z",
-      "viewCount": 3379,
+      "viewCount": 3384,
       "likeCount": 67,
       "commentCount": 11,
       "duration": "PT9M4S",
@@ -1041,7 +1077,7 @@
       "id": "NArAVtsL84s",
       "title": "[LIVE] Le choc des maisons connectées : Makernix vs AyLabs",
       "publishedAt": "2026-11-18T09:53:15Z",
-      "viewCount": 3159,
+      "viewCount": 3160,
       "likeCount": 26,
       "commentCount": 0,
       "duration": "PT2H57M41S",
@@ -1118,7 +1154,7 @@
       "id": "ihGFagaoNyM",
       "title": "Une caméra qui filme à travers la vitre, ça marche vraiment ? (Sonoff CAM GlassView)",
       "publishedAt": "2026-11-11T16:00:20Z",
-      "viewCount": 8003,
+      "viewCount": 8009,
       "likeCount": 112,
       "commentCount": 9,
       "duration": "PT10M37S",
@@ -1154,7 +1190,7 @@
       "id": "bYk6-yy3_qc",
       "title": "Une caméra qui filme à travers la vitre, ça marche vraiment ? (Sonoff CAM GlassView)",
       "publishedAt": "2026-11-11T15:57:41Z",
-      "viewCount": 882,
+      "viewCount": 883,
       "likeCount": 6,
       "commentCount": 1,
       "duration": "PT53S",
@@ -1318,7 +1354,7 @@
       "id": "HUo2IEjUHx8",
       "title": "Ce petit robot est tout mignon ! (Eilik)",
       "publishedAt": "2026-11-04T15:59:32Z",
-      "viewCount": 1199,
+      "viewCount": 1202,
       "likeCount": 16,
       "commentCount": 1,
       "duration": "PT1M",
@@ -1441,7 +1477,7 @@
       "id": "wY1vPVkXaXg",
       "title": "Biloute Corporation pour vulgariser les assistants vocaux",
       "publishedAt": "2026-11-01T09:04:46Z",
-      "viewCount": 1526,
+      "viewCount": 1528,
       "likeCount": 35,
       "commentCount": 5,
       "duration": "PT1M59S",
@@ -1482,8 +1518,8 @@
       "id": "O0nKMDDeQBE",
       "title": "Je construis une IA 100 % locale pour ma maison (Ayko #1)",
       "publishedAt": "2026-10-31T16:00:22Z",
-      "viewCount": 27430,
-      "likeCount": 504,
+      "viewCount": 27474,
+      "likeCount": 506,
       "commentCount": 75,
       "duration": "PT24M23S",
       "thumbnails": {
@@ -1518,7 +1554,7 @@
       "id": "J6TI1CDf4sc",
       "title": "Je construis une IA 100 % locale pour ma maison (Ayko #1)",
       "publishedAt": "2026-10-31T15:58:14Z",
-      "viewCount": 1967,
+      "viewCount": 1968,
       "likeCount": 23,
       "commentCount": 1,
       "duration": "PT48S",
@@ -1677,7 +1713,7 @@
       "id": "f8N0q_BaA3o",
       "title": "Ce que j'emporte quand je voyage (tech, bagages, accessoires...)",
       "publishedAt": "2026-10-24T15:00:15Z",
-      "viewCount": 4841,
+      "viewCount": 4843,
       "likeCount": 76,
       "commentCount": 2,
       "duration": "PT25M14S",
@@ -1831,7 +1867,7 @@
       "id": "chg3vM7dLBs",
       "title": "2 semaines au JAPON : ce que j'en ai pensé",
       "publishedAt": "2026-10-17T15:00:02Z",
-      "viewCount": 2627,
+      "viewCount": 2628,
       "likeCount": 35,
       "commentCount": 8,
       "duration": "PT2H2M9S",
@@ -1908,7 +1944,7 @@
       "id": "BLq3BfRxGp8",
       "title": "GLADYS ASSISTANT - Intégrations externes et personnalisées",
       "publishedAt": "2026-10-11T15:03:53Z",
-      "viewCount": 1410,
+      "viewCount": 1411,
       "likeCount": 28,
       "commentCount": 2,
       "duration": "PT2M28S",
@@ -1944,50 +1980,9 @@
           "height": 1672
         }
       }
-    },
-    {
-      "id": "_LRE-npVcuE",
-      "title": "Mon HOMELAB Proxmox après 2 ans d'utilisation",
-      "publishedAt": "2026-10-10T15:03:12Z",
-      "viewCount": 1159,
-      "likeCount": 16,
-      "commentCount": 0,
-      "duration": "PT41S",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/_LRE-npVcuE/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/_LRE-npVcuE/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/_LRE-npVcuE/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/_LRE-npVcuE/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/_LRE-npVcuE/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        },
-        "shortsAspectRatio": {
-          "url": "https://i.ytimg.com/vi/_LRE-npVcuE/sardefault.jpg",
-          "width": 423,
-          "height": 752
-        }
-      }
     }
   ],
   "averageViews": 4499,
   "engagementRate": 1.5,
-  "recentVideosCount": 20
+  "recentVideosCount": 21
 }
