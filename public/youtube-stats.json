@@ -2,7 +2,7 @@
   "stats": {
     "subscriberCount": 15600,
     "viewCount": 1526044,
-    "videoCount": 172,
+    "videoCount": 173,
     "channelTitle": "AyLabs",
     "channelDescription": "La tech à la maison 🏠\n\nInformatique, domotique, homelab, développement, impression 3D… 🤓 J'aime découvrir de nouvelles choses et les partager ici, en vrai, chez moi ✨\n\nSur la chaîne :\n🏡 Domotique : Home Assistant, Zigbee, automatisations, tableaux de bord\n🖥️ Homelab : Proxmox, NAS, services auto-hébergés\n💻 Développement : outils, scripts et apps que je crée\n🖨️ Impression 3D et tests de matériel\n\nMes avis sur les produits restent libres, même quand une vidéo est sponsorisée : si quelque chose ne va pas, je le dis.\n\n",
     "thumbnails": {
@@ -27,11 +27,52 @@
   },
   "videos": [
     {
+      "id": "gYJxEcRk23U",
+      "title": "La bague au doigt, puis l'appli",
+      "publishedAt": "2026-12-24T09:00:58Z",
+      "viewCount": 279,
+      "likeCount": 4,
+      "commentCount": 0,
+      "duration": "PT55S",
+      "thumbnails": {
+        "default": {
+          "url": "https://i.ytimg.com/vi/gYJxEcRk23U/default.jpg",
+          "width": 120,
+          "height": 90
+        },
+        "medium": {
+          "url": "https://i.ytimg.com/vi/gYJxEcRk23U/mqdefault.jpg",
+          "width": 320,
+          "height": 180
+        },
+        "high": {
+          "url": "https://i.ytimg.com/vi/gYJxEcRk23U/hqdefault.jpg",
+          "width": 480,
+          "height": 360
+        },
+        "standard": {
+          "url": "https://i.ytimg.com/vi/gYJxEcRk23U/sddefault.jpg",
+          "width": 640,
+          "height": 480
+        },
+        "maxres": {
+          "url": "https://i.ytimg.com/vi/gYJxEcRk23U/maxresdefault.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        "qhd": {
+          "url": "https://i.ytimg.com/vi/gYJxEcRk23U/qhddefault.jpg",
+          "width": 2560,
+          "height": 1440
+        }
+      }
+    },
+    {
       "id": "rlbv_z1AOFQ",
       "title": "J'améliore ma santé grâce à la technologie ! (Ultrahuman Ring Air)",
       "publishedAt": "2026-12-23T16:00:03Z",
-      "viewCount": 1370,
-      "likeCount": 34,
+      "viewCount": 1550,
+      "likeCount": 36,
       "commentCount": 10,
       "duration": "PT29M38S",
       "thumbnails": {
@@ -66,7 +107,7 @@
       "id": "IfPUmzqzaZU",
       "title": "Pourquoi je dors si mal ?",
       "publishedAt": "2026-12-23T15:55:54Z",
-      "viewCount": 281,
+      "viewCount": 308,
       "likeCount": 7,
       "commentCount": 0,
       "duration": "PT55S",
@@ -107,8 +148,8 @@
       "id": "DNNOeTE-UR4",
       "title": "Mes objets connectés préférés - La tierlist ! (2026)",
       "publishedAt": "2026-12-16T16:00:16Z",
-      "viewCount": 14937,
-      "likeCount": 181,
+      "viewCount": 14955,
+      "likeCount": 183,
       "commentCount": 32,
       "duration": "PT32M48S",
       "thumbnails": {
@@ -184,8 +225,8 @@
       "id": "qBpf_PXGuxk",
       "title": "Brancher une IA à Home Assistant sans lui donner les clés de la maison",
       "publishedAt": "2026-12-13T16:00:30Z",
-      "viewCount": 14188,
-      "likeCount": 295,
+      "viewCount": 14237,
+      "likeCount": 296,
       "commentCount": 35,
       "duration": "PT20M52S",
       "thumbnails": {
@@ -261,8 +302,8 @@
       "id": "UH6sC1qN5WU",
       "title": "Mon dashboard Home Assistant refait par l'IA (juju35)",
       "publishedAt": "2026-12-09T16:00:13Z",
-      "viewCount": 20183,
-      "likeCount": 402,
+      "viewCount": 20229,
+      "likeCount": 404,
       "commentCount": 78,
       "duration": "PT27M6S",
       "thumbnails": {
@@ -297,7 +338,7 @@
       "id": "0VDOY_4c3PE",
       "title": "Ton Home Assistant mérite mieux",
       "publishedAt": "2026-12-09T15:56:03Z",
-      "viewCount": 2255,
+      "viewCount": 2281,
       "likeCount": 20,
       "commentCount": 2,
       "duration": "PT45S",
@@ -379,7 +420,7 @@
       "id": "-ZNnSusIAYI",
       "title": "Une sirène Zigbee à 25 € pour Home Assistant : ce que j'en pense vraiment",
       "publishedAt": "2026-12-05T16:00:18Z",
-      "viewCount": 13985,
+      "viewCount": 13986,
       "likeCount": 226,
       "commentCount": 36,
       "duration": "PT9M18S",
@@ -574,7 +615,7 @@
       "id": "HBYySegxy0M",
       "title": "UGREEN MagFlow Pro : une batterie fine qui chauffe beaucoup moins",
       "publishedAt": "2026-12-02T14:02:51Z",
-      "viewCount": 3929,
+      "viewCount": 3932,
       "likeCount": 44,
       "commentCount": 0,
       "duration": "PT1M4S",
@@ -656,7 +697,7 @@
       "id": "0qcGxWy3zsY",
       "title": "J'améliore la sécurité de mon domicile, tout en restant connecté ! (Détecteurs X-SENSE)",
       "publishedAt": "2026-11-28T16:00:18Z",
-      "viewCount": 7747,
+      "viewCount": 7748,
       "likeCount": 115,
       "commentCount": 22,
       "duration": "PT20M54S",
@@ -846,8 +887,8 @@
       "id": "zyS5HpjwoVE",
       "title": "Je remplace le WiFi de ma Box par du WiFi Mesh (TP-Link Deco BE68) : speed tests avant et après",
       "publishedAt": "2026-11-21T16:00:33Z",
-      "viewCount": 62479,
-      "likeCount": 319,
+      "viewCount": 62558,
+      "likeCount": 321,
       "commentCount": 54,
       "duration": "PT16M38S",
       "thumbnails": {
@@ -1154,7 +1195,7 @@
       "id": "ihGFagaoNyM",
       "title": "Une caméra qui filme à travers la vitre, ça marche vraiment ? (Sonoff CAM GlassView)",
       "publishedAt": "2026-11-11T16:00:20Z",
-      "viewCount": 8012,
+      "viewCount": 8014,
       "likeCount": 112,
       "commentCount": 9,
       "duration": "PT10M37S",
@@ -1518,8 +1559,8 @@
       "id": "O0nKMDDeQBE",
       "title": "Je construis une IA 100 % locale pour ma maison (Ayko #1)",
       "publishedAt": "2026-10-31T16:00:22Z",
-      "viewCount": 27592,
-      "likeCount": 506,
+      "viewCount": 27608,
+      "likeCount": 507,
       "commentCount": 75,
       "duration": "PT24M23S",
       "thumbnails": {
@@ -1939,50 +1980,9 @@
           "height": 974
         }
       }
-    },
-    {
-      "id": "BLq3BfRxGp8",
-      "title": "GLADYS ASSISTANT - Intégrations externes et personnalisées",
-      "publishedAt": "2026-10-11T15:03:53Z",
-      "viewCount": 1411,
-      "likeCount": 28,
-      "commentCount": 2,
-      "duration": "PT2M28S",
-      "thumbnails": {
-        "default": {
-          "url": "https://i.ytimg.com/vi/BLq3BfRxGp8/default.jpg",
-          "width": 120,
-          "height": 90
-        },
-        "medium": {
-          "url": "https://i.ytimg.com/vi/BLq3BfRxGp8/mqdefault.jpg",
-          "width": 320,
-          "height": 180
-        },
-        "high": {
-          "url": "https://i.ytimg.com/vi/BLq3BfRxGp8/hqdefault.jpg",
-          "width": 480,
-          "height": 360
-        },
-        "standard": {
-          "url": "https://i.ytimg.com/vi/BLq3BfRxGp8/sddefault.jpg",
-          "width": 640,
-          "height": 480
-        },
-        "maxres": {
-          "url": "https://i.ytimg.com/vi/BLq3BfRxGp8/maxresdefault.jpg",
-          "width": 1280,
-          "height": 720
-        },
-        "shortsAspectRatio": {
-          "url": "https://i.ytimg.com/vi/BLq3BfRxGp8/sardefault.jpg",
-          "width": 941,
-          "height": 1672
-        }
-      }
     }
   ],
-  "averageViews": 4540,
+  "averageViews": 4526,
   "engagementRate": 1.5,
-  "recentVideosCount": 21
+  "recentVideosCount": 22
 }
