@@ -1,7 +1,7 @@
 {
   "stats": {
     "subscriberCount": 15700,
-    "viewCount": 1563642,
+    "viewCount": 1566118,
     "videoCount": 174,
     "channelTitle": "AyLabs",
     "channelDescription": "La tech à la maison 🏠\n\nInformatique, domotique, homelab, développement, impression 3D… 🤓 J'aime découvrir de nouvelles choses et les partager ici, en vrai, chez moi ✨\n\nSur la chaîne :\n🏡 Domotique : Home Assistant, Zigbee, automatisations, tableaux de bord\n🖥️ Homelab : Proxmox, NAS, services auto-hébergés\n💻 Développement : outils, scripts et apps que je crée\n🖨️ Impression 3D et tests de matériel\n\nMes avis sur les produits restent libres, même quand une vidéo est sponsorisée : si quelque chose ne va pas, je le dis.\n\n",
@@ -71,7 +71,7 @@
       "id": "rlbv_z1AOFQ",
       "title": "J'améliore ma santé grâce à la technologie ! (Ultrahuman Ring Air)",
       "publishedAt": "2026-12-23T16:00:03Z",
-      "viewCount": 3180,
+      "viewCount": 3181,
       "likeCount": 49,
       "commentCount": 10,
       "duration": "PT29M38S",
@@ -148,7 +148,7 @@
       "id": "DNNOeTE-UR4",
       "title": "Mes objets connectés préférés - La tierlist ! (2026)",
       "publishedAt": "2026-12-16T16:00:16Z",
-      "viewCount": 16875,
+      "viewCount": 16893,
       "likeCount": 200,
       "commentCount": 32,
       "duration": "PT32M48S",
@@ -225,7 +225,7 @@
       "id": "qBpf_PXGuxk",
       "title": "Brancher une IA à Home Assistant sans lui donner les clés de la maison",
       "publishedAt": "2026-12-13T16:00:30Z",
-      "viewCount": 16726,
+      "viewCount": 16736,
       "likeCount": 314,
       "commentCount": 37,
       "duration": "PT20M52S",
@@ -302,7 +302,7 @@
       "id": "UH6sC1qN5WU",
       "title": "Mon dashboard Home Assistant refait par l'IA (juju35)",
       "publishedAt": "2026-12-09T16:00:13Z",
-      "viewCount": 22719,
+      "viewCount": 22741,
       "likeCount": 426,
       "commentCount": 78,
       "duration": "PT27M6S",
@@ -420,7 +420,7 @@
       "id": "-ZNnSusIAYI",
       "title": "Une sirène Zigbee à 25 € pour Home Assistant : ce que j'en pense vraiment",
       "publishedAt": "2026-12-05T16:00:18Z",
-      "viewCount": 14300,
+      "viewCount": 14302,
       "likeCount": 230,
       "commentCount": 36,
       "duration": "PT9M18S",
@@ -887,8 +887,8 @@
       "id": "zyS5HpjwoVE",
       "title": "Je remplace le WiFi de ma Box par du WiFi Mesh (TP-Link Deco BE68) : speed tests avant et après",
       "publishedAt": "2026-11-21T16:00:33Z",
-      "viewCount": 70138,
-      "likeCount": 343,
+      "viewCount": 70201,
+      "likeCount": 345,
       "commentCount": 54,
       "duration": "PT16M38S",
       "thumbnails": {
@@ -1559,7 +1559,7 @@
       "id": "O0nKMDDeQBE",
       "title": "Je construis une IA 100 % locale pour ma maison (Ayko #1)",
       "publishedAt": "2026-10-31T16:00:22Z",
-      "viewCount": 29132,
+      "viewCount": 29141,
       "likeCount": 528,
       "commentCount": 77,
       "duration": "PT24M23S",
@@ -1982,7 +1982,7 @@
       }
     }
   ],
-  "averageViews": 4930,
+  "averageViews": 4933,
   "engagementRate": 1.4,
   "recentVideosCount": 16
 }
